@@ -12,7 +12,7 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-2-Clause"
 pkghomepage="https://libarchive.org"
 pkgdeps="musl,zstd,bzip2,xz,zlib,openssl"
-pkgprovides="bsdtar,bsdcpio,bsdunzip,cpio,unzip,tar"
+pkgprovides="bsdtar,bsdcpio,bsdunzip,unzip"
 pkgcheck=true
 pkgtriggers="man"
 
@@ -44,14 +44,5 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
-
-    ln -sf bsdunzip "$pkgdir/usr/bin/unzip"
-    ln -sf bsdunzip.1 "$pkgdir/usr/share/man/man1/unzip.1"
-
-    ln -sf bsdcpio "$pkgdir/usr/bin/cpio"
-    ln -sf bsdcpio.1 "$pkgdir/usr/share/man/man1/cpio.1"
-
-    ln -sf bsdtar "$pkgdir/usr/bin/tar"
-    ln -sf bsdtar.1 "$pkgdir/usr/share/man/man1/tar.1"
+    "${1:-fakeroot}" make install-strip DESTDIR="$pkgdir"
 }

@@ -1,0 +1,32 @@
+#!/bin/sh
+
+#shellcheck disable=SC2034
+#shellcheck disable=SC2154
+#shellcheck disable=SC2086
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libarchive-compat
+pkgver=3.8.9
+pkgdesc="symbolic links to tar, cpio, and unzip provided by libarchive"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-2-Clause"
+pkghomepage="https://libarchive.org"
+pkgdeps="libarchive"
+pkgprovides="tar,cpio"
+pkgtriggers="man"
+
+build() {
+    :
+}
+
+package() {
+    mkdir -p "$pkgdir/usr/bin" "$pkgdir/usr/share/man/man1"
+
+    ln -sf bsdcpio "$pkgdir/usr/bin/cpio"
+    ln -sf bsdcpio.1 "$pkgdir/usr/share/man/man1/cpio.1"
+
+    ln -sf bsdtar "$pkgdir/usr/bin/tar"
+    ln -sf bsdtar.1 "$pkgdir/usr/share/man/man1/tar.1"
+}
