@@ -11,18 +11,18 @@ ebsver=1
 pkgname=$NAME
 pkgver=$VERSION
 pkgsrc=
-pkgchecksum=sha256:
+pkgchecksum=
 pkgdesc=""
 pkgmaintainer=""
 pkglicense=""
 pkghomepage=""
-pkgcheck=true
 pkgdeps="musl"
-# pkgtriggers="man"
-# pkgprovides="lib$NAME"
+pkgtriggers="man"
+# pkgprovides="lib$LIBNAME"
 
 build() {
-    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
     make
 }
 
@@ -31,14 +31,49 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    make install DESTDIR="$pkgdir"
 }
 
 """
 
+BASE_MESON_FORMULA = """#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=$NAME
+pkgver=$VERSION
+pkgsrc=
+pkgchecksum=
+pkgdesc=""
+pkgmaintainer=""
+pkglicense=""
+pkghomepage=""
+pkgdeps="musl"
+pkgtriggers="man"
+# pkgprovides="lib$LIBNAME"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release --libdir=lib
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}
+
+"""
+
+
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
-        print(f"usage: {sys.argv[0]!s} name version", file=sys.stderr)
+    if len(sys.argv) < 3:
+        print(f"usage: {sys.argv[0]!s} name version [-m]", file=sys.stderr)
         sys.exit(1)
 
     name = sys.argv[1]
@@ -49,11 +84,22 @@ if __name__ == "__main__":
         print(f"! '{path!s}' already exists", file=sys.stderr)
         sys.exit(1)
 
-    (path.parent / "files").mkdir(parents=True, exist_ok=True)
+    path.parent.mkdir(parents=True, exist_ok=True)
 
     print(f"> creating {name!s}/{name!s}-{version!s}.ebs")
 
-    formula = Template(BASE_FORMULA).safe_substitute({"NAME": name, "VERSION": version})
+    if len(sys.argv) == 4 and sys.argv[3].strip().lower() == "-m":
+        base = BASE_MESON_FORMULA
+    else:
+        base = BASE_FORMUL
+        A
+    formula = Template(base).safe_substitute(
+        {
+            "NAME": name,
+            "VERSION": version,
+            "LIBNAME": name if not name.startswith("lib") else name.removeprefix("lib"),
+        }
+    )
 
     path.write_text(formula)
 

@@ -15,7 +15,9 @@ pkgdeps="musl,openssl"
 pkgtriggers="man"
 
 build() {
-    meson setup build ${MESONFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/var --buildtype=release
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release
     meson compile -C build
 }
 

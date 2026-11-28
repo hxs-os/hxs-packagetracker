@@ -31,6 +31,12 @@ To scaffold a formula, use:
 python3 scripts/scaffolder/scaffold.py <name> <version>
 ```
 
+To scaffold a meson-based formula, use:
+
+```sh
+python3 scripts/scaffolder/scaffold.py <name> <version> -m
+```
+
 ## Submitting Formulae
 
 View [CONTRIBUTING.md](CONTRIBUTING.md) for instructions on submitting formulae.
@@ -47,6 +53,7 @@ The `scripts/` directory contains `python3` scripts used to:
 
 - Scaffold formulae (`scripts/scaffolder/scaffold.py`)
 - Update `versions.json` (`scripts/updater/update-versions.py`)
+- Update `pkgchecksum=` (`script/updsum/update-checksums.py`)
 
 ### `meta-packages`
 
