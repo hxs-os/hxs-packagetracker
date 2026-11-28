@@ -1997,21 +1997,6 @@
     ]
   },
   {
-    "name": "toybox",
-    "version": "0.8.15",
-    "homepage": "https://landley.net/toybox/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/toybox/toybox-0.8.15.ebs",
-    "source": "https://landley.net/toybox/downloads/toybox-0.8.15.tar.gz",
-    "summary": "common Linux command-line utilities bundled in a single binary",
-    "license": "0BSD",
-    "license_ids": [
-      "0BSD"
-    ],
-    "maintainers": [
-      "me@juanvel400.com"
-    ]
-  },
-  {
     "name": "tree",
     "version": "2.3.2",
     "homepage": "https://github.com/Old-Man-Programmer/tree",
