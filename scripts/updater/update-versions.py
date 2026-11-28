@@ -9,7 +9,7 @@ from license_expression import ExpressionError, get_spdx_licensing
 spdx = get_spdx_licensing()
 
 # packages to filter
-PACKAGE_FILTERS = {"hbase"}
+PACKAGE_FILTERS = {"hbase", "libarchive-compat"}
 
 
 def vkey(v: str) -> list:
