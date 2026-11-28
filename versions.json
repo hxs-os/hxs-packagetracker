@@ -1116,6 +1116,21 @@
     ]
   },
   {
+    "name": "libuv",
+    "version": "1.53.0",
+    "homepage": "https://libuv.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libuv/libuv-1.53.0.ebs",
+    "source": "https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0-dist.tar.gz",
+    "summary": "a multi-platform support library with a focus on asynchronous I/O",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "libxkbcommon",
     "version": "1.13.2",
     "homepage": "https://xkbcommon.org/",
@@ -1916,6 +1931,21 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "sysklogd",
+    "version": "2.8.0",
+    "homepage": "https://github.com/troglobit/sysklogd/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sysklogd/sysklogd-2.8.0.ebs",
+    "source": "https://github.com/troglobit/sysklogd/releases/download/v2.8.0/sysklogd-2.8.0.tar.gz",
+    "summary": "logs system messages",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
     ],
     "maintainers": [
       "me@juanvel400.com"
