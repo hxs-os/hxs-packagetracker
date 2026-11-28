@@ -16,9 +16,13 @@ pkgdeps="musl"
 pkgprovides="libbz2"
 
 prepare() {
-    sed -i 's|$(PREFIX)/man|$(PREFIX)/share/man|g' Makefile
-    sed -i 's/gcc/$(CC)/g' Makefile-libbz2_so Makefile
-    sed -i 's/CFLAGS=-Wall/CFLAGS=-Wall -fPIC/' Makefile-libbz2_so
+    sed -e 's|$(PREFIX)/man|$(PREFIX)/share/man|g' \
+        -e 's/gcc/$(CC)/g' Makefile >Makefile.tmp &&
+        mv Makefile.tmp Makefile
+
+    sed -e 's/gcc/$(CC)/g' \
+        -e 's/CFLAGS=-Wall/CFLAGS=-Wall -fPIC/' Makefile-libbz2_so >Makefile-libbz2_so.tmp &&
+        mv Makefile-libbz2_so.tmp Makefile-libbz2_so
 }
 
 build() {
@@ -37,14 +41,17 @@ build() {
 }
 
 package() {
-    install -Dm755 bzip2 "$pkgdir/usr/bin/bzip2"
-    install -Dm755 bzip2recover "$pkgdir/usr/bin/bzip2recover"
+    install -d "$pkgdir/usr/bin" "$pkgdir/usr/lib" \
+        "$pkgdir/usr/include" "$pkgdir/usr/share/man/man1"
 
-    install -Dm644 libbz2.a "$pkgdir/usr/lib/libbz2.a"
-    install -Dm644 bzlib.h "$pkgdir/usr/include/bzlib.h"
+    install -s -m 755 bzip2 "$pkgdir/usr/bin/bzip2"
+    install -s -m 755 bzip2recover "$pkgdir/usr/bin/bzip2recover"
 
-    install -Dm644 bzip2.1 "$pkgdir/usr/share/man/man1/bzip2.1"
-    install -Dm755 libbz2.so.1.0.8 "$pkgdir/usr/lib/libbz2.so.1.0.8"
+    install -m 644 libbz2.a "$pkgdir/usr/lib/libbz2.a"
+    install -m 644 bzlib.h "$pkgdir/usr/include/bzlib.h"
+
+    install -m 644 bzip2.1 "$pkgdir/usr/share/man/man1/bzip2.1"
+    install -m 755 libbz2.so.1.0.8 "$pkgdir/usr/lib/libbz2.so.1.0.8"
 
     ln -sf libbz2.so.1.0.8 "$pkgdir/usr/lib/libbz2.so.1.0"
     ln -sf libbz2.so.1.0.8 "$pkgdir/usr/lib/libbz2.so.1"
