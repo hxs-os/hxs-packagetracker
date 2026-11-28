@@ -17,7 +17,8 @@ pkgdeps="musl"
 pkgtriggers="man,sysusers"
 
 build() {
-    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
     make
 }
 
@@ -28,9 +29,11 @@ check() {
 package() {
     "${1:-fakeroot}" make install DESTDIR="$pkgdir"
 
+    strip -s "$pkgdir/usr/sbin/dhcpcd" || true
+
     mkdir -p "$pkgdir/etc/init.d" "$pkgdir/usr/share/sysusers.d" \
         "$pkgdir/var/run/dhcpcd"
-    chown 0:0 "$pkgdir/var/run/openntpd"
+    chown 0:0 "$pkgdir/var/run/dhcpcd"
 
     cat <<'EOF' >"$pkgdir/etc/init.d/dhcpcd"
 #!/sbin/openrc-run
