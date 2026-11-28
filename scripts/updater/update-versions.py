@@ -62,6 +62,9 @@ def format_entry(d: dict) -> dict:
     if name.endswith(".static") or name in PACKAGE_FILTERS:
         return {}
 
+    if not d.get("pkgsrc", "").strip():
+        return {}
+
     emails = [maintainer_email(em) for em in d["pkgmaintainer"].split(",")]
     license = parse_license(d["pkglicense"])
 
