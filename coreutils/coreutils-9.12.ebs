@@ -17,8 +17,11 @@ pkgtriggers="man,info"
 pkgprovides="system:coreutils"
 
 build() {
-    FORCE_UNSAFE_CONFIGURE=1 ./configure ${CONFIGUREFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-        --without-selinux --with-openssl=no --disable-rpath --enable-no-install-program=hostname,kill,uptime,su
+    FORCE_UNSAFE_CONFIGURE=1 ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --without-selinux --with-openssl=no --disable-rpath \
+        --enable-no-install-program=kill,uptime,su --disable-libcap \
+        --disable-libsmack
     make
 }
 
