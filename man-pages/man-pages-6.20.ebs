@@ -11,7 +11,6 @@ pkgdesc="manual pages for Linux systems"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="Various"
 pkghomepage="https://www.kernel.org/doc/man-pages/"
-pkgcheck=false
 pkgtriggers="man"
 
 build() {

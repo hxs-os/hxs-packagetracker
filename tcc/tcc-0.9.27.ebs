@@ -11,7 +11,6 @@ pkgdesc="tiny c compiler"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="LGPL-2.1-or-later"
 pkghomepage="https://bellard.org/tcc/"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man,info"
 pkgprovides="libtcc"

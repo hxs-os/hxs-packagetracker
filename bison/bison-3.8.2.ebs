@@ -11,7 +11,6 @@ pkgdesc="general-purpose parser generator"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/bison"
-pkgcheck=true
 pkgdeps="musl,m4"
 pkgprovides="yacc"
 pkgtriggers="man,info"

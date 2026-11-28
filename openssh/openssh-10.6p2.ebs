@@ -11,7 +11,6 @@ pkgdesc="a suite of secure networking utilities based on the secure shell protoc
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD"
 pkghomepage="https://www.openssh.org/"
-pkgcheck=true
 pkgtriggers="man"
 pkgprovides="system:ssh"
 pkgdeps="musl,openssl,zlib"

@@ -11,7 +11,6 @@ pkgdesc="displays a tree view of a directory"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-2.0-or-later"
 pkghomepage="https://github.com/Old-Man-Programmer/tree"
-pkgcheck=false
 pkgdeps="musl"
 pkgtriggers="man"
 

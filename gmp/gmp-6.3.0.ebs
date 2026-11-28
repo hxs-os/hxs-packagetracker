@@ -11,7 +11,6 @@ pkgdesc="gnu multiple precision arithmetic library"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://gmplib.org/"
-pkgcheck=true
 pkgdeps="musl"
 pkgprovides="libgmp"
 pkgtriggers="man,info"

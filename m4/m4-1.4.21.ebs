@@ -11,7 +11,6 @@ pkgdesc="GNU m4 macro processor"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/m4"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man,info"
 

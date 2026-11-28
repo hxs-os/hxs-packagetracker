@@ -11,7 +11,6 @@ pkgdesc="core utilities for Python package metadata and version handling"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="Apache-2.0 OR BSD-2-Clause"
 pkghomepage="https://pypi.org/project/packaging/"
-pkgcheck=false
 pkgdeps="python"
 
 build() {

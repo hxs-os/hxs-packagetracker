@@ -11,7 +11,6 @@ pkgdesc="wallpaper tool for wayland compositors"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://github.com/swaywm/swaybg"
-pkgcheck=true
 pkgdeps="musl,cairo,wayland,wayland-protocols"
 pkgtriggers="man"
 

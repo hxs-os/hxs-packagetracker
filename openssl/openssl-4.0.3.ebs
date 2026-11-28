@@ -11,7 +11,6 @@ pkgdesc="robust, commercial-grade, full-featured, TLS toolkit"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="Apache-2.0"
 pkghomepage="https://openssl-library.org/"
-pkgcheck=true
 pkgprovides="system:ssl"
 pkgdeps="musl,zlib"
 pkgtriggers="man"

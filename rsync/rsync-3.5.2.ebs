@@ -11,7 +11,6 @@ pkgdesc="a file copying tool for both remote and local files"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://rsync.samba.org/"
-pkgcheck=true
 pkgdeps="musl,openssl,popt,zlib"
 pkgtriggers="man"
 

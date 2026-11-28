@@ -13,7 +13,6 @@ pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/bc/"
 pkgdeps="musl"
 pkgtriggers="man,info"
-pkgcheck=true
 
 build() {
     CFLAGS="${CFLAGS:--std=gnu17}" ./configure ${CONFIGUREFLAGS:-} \

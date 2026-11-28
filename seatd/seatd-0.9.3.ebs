@@ -11,7 +11,6 @@ pkgdesc="a minimal seat management daemon"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://sr.ht/~kennylevinsen/seatd/"
-pkgcheck=true
 pkgdeps="musl"
 pkgprovides="libseat"
 

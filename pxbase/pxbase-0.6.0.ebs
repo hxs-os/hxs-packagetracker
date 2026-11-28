@@ -11,7 +11,6 @@ pkgdesc="posix core user utilities implementation"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://sr.ht/~juanvel400/pxbase"
-pkgcheck=false
 pkgprovides="system:coreutils"
 pkgdeps="musl"
 pkgtriggers="man"

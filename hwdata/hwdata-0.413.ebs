@@ -11,7 +11,6 @@ pkgdesc="hardware configuration and identification data"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-2.0-or-later AND LicenseRef-XFree86-1.0"
 pkghomepage="https://github.com/vcrhonek/hwdata"
-pkgcheck=true
 pkgdeps="musl"
 
 build() {

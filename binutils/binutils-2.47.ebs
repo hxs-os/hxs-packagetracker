@@ -14,7 +14,6 @@ pkgdesc="GNU collection of binary tools"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/binutils"
-pkgcheck=true
 pkgdeps="musl,zlib"
 pkgtriggers="man,info"
 

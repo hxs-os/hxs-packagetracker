@@ -11,7 +11,6 @@ pkgdesc="a compact, hackable compositor for wayland"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://codeberg.org/dwl/dwl"
-pkgcheck=true
 pkgdeps="musl,wlroots,libinput,wayland,wayland-protocols"
 
 build() {

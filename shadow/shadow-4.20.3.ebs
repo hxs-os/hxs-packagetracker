@@ -11,7 +11,6 @@ pkgdesc="utilities for user and group administration"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://github.com/shadow-maint/shadow"
-pkgcheck=false
 pkgdeps="musl"
 pkgtriggers="man,sysusers"
 pkgprovides="triggers:sysusers"

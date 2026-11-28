@@ -11,7 +11,6 @@ pkgdesc="a modular wayland compositor library"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://gitlab.freedesktop.org/wlroots/wlroots/"
-pkgcheck=true
 pkgdeps="musl,wayland,wayland-protocols,libdrm,libinput,libxkbcommon,eudev,pixman,seatd,libdisplay-info,hwdata"
 pkgprovides="libwlroots"
 

@@ -11,7 +11,6 @@ pkgdesc="super simple wallpaper application for wayland compositors"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://codeberg.org/dnkl/wbg"
-pkgcheck=true
 pkgdeps="musl,libpng,tllist,fcft,libjpeg"
 pkgtriggers="man"
 

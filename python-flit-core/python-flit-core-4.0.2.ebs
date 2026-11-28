@@ -11,7 +11,6 @@ pkgdesc="a minimal PEP 517 build backend"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://pypi.org/project/flit-core/"
-pkgcheck=false
 pkgdeps="python"
 
 build() {

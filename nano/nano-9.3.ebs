@@ -11,7 +11,6 @@ pkgdesc="a free replacement for the Pico text editor"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.nano-editor.org/"
-pkgcheck=false
 pkgdeps="musl,ncurses"
 pkgtriggers="man"
 

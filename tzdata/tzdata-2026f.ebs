@@ -11,7 +11,6 @@ pkgdesc="time zone database"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="LicenseRef-Public-Domain"
 pkghomepage="https://www.iana.org/time-zones"
-pkgcheck=false
 
 prepare() {
     # until ebs supports multiple sources

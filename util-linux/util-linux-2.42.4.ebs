@@ -11,7 +11,6 @@ pkgdesc="low-level system utilities for a Linux system"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkghomepage="https://github.com/util-linux/util-linux"
 pkglicense="GPL-2.0-or-later"
-pkgcheck=false
 pkgdeps="ncurses,musl"
 pkgprovides="system:baseutils"
 pkgtriggers="man"

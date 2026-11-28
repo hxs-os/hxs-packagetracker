@@ -11,7 +11,6 @@ pkgdesc="tools to manage the Linux console"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-2.0-or-later"
 pkghomepage="https://github.com/legionus/kbd"
-pkgcheck=true
 pkgdeps="musl,zstd,xz,bzip2,zlib"
 pkgtriggers="man"
 

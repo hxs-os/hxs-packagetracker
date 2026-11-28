@@ -11,7 +11,6 @@ pkgdesc="portable implementation of vi, derived from openbsd"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://github.com/johnsonjh/OpenVi"
-pkgcheck=false
 pkgdeps="musl,ncurses"
 pkgprovides="vi,ex"
 pkgtriggers="man"

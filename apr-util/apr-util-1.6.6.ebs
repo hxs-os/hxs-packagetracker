@@ -11,7 +11,6 @@ pkgdesc="apache portable runtime utilities"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="Apache-2.0"
 pkghomepage="https://apr.apache.org/"
-pkgcheck=true
 pkgdeps="musl,openssl,apr,expat"
 
 build() {

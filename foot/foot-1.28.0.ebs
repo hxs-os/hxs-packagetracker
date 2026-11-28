@@ -11,7 +11,6 @@ pkgdesc="a fast, lightweight and minimalistic wayland terminal emulator"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://codeberg.org/dnkl/foot"
-pkgcheck=true
 pkgdeps="musl,wayland,wayland-protocols,pixman,libxkbcommon,fcft,tllist,utf8proc"
 
 build() {

@@ -11,7 +11,6 @@ pkgdesc="Python package build system and distribution utilities"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://pypi.org/project/setuptools/"
-pkgcheck=false
 pkgdeps="python"
 
 build() {

@@ -11,7 +11,6 @@ pkgdesc="a modern display server protocol"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://wayland.freedesktop.org/"
-pkgcheck=true
 pkgdeps="musl,libffi,expat,libxml2"
 pkgprovides="libwayland"
 

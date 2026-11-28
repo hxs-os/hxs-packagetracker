@@ -13,7 +13,6 @@ pkglicense="BSD-2-Clause"
 pkghomepage="https://libarchive.org"
 pkgdeps="musl,zstd,bzip2,xz,zlib,openssl"
 pkgprovides="bsdtar,bsdcpio,bsdunzip,unzip"
-pkgcheck=true
 pkgtriggers="man"
 
 build() {

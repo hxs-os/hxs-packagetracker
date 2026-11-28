@@ -11,7 +11,6 @@ pkgdesc="a pretty system information tool written in POSIX sh"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://github.com/dylanaraps/pfetch"
-pkgcheck=false
 
 prepare() {
     patch -p1 <"$filesdir/0001-hxs-support.patch"

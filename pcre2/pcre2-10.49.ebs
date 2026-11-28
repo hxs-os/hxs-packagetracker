@@ -11,7 +11,6 @@ pkgdesc="a library implementing regular expression pattern matching"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause WITH PCRE2-exception"
 pkghomepage="http://www.pcre2.org/"
-pkgcheck=true
 pkgdeps="musl"
 pkgprovides="libpcre2"
 pkgtriggers="man"

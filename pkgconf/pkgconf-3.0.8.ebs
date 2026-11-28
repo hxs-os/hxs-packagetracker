@@ -11,7 +11,6 @@ pkgdesc="package compiler and linker metadata toolkit"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="pkgconf"
 pkghomepage="https://github.com/pkgconf/pkgconf"
-pkgcheck=false
 pkgprovides="pkg-config"
 pkgdeps="musl"
 pkgtriggers="man"

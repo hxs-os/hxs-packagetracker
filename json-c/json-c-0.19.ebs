@@ -11,7 +11,6 @@ pkgdesc="a JSON implementation in C"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://github.com/json-c/json-c/wiki"
-pkgcheck=true
 pkgdeps="musl"
 pkgprovides="libjson-c"
 

@@ -11,7 +11,6 @@ pkgdesc="input device management and event handling library"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://wayland.freedesktop.org/libinput/doc/latest/"
-pkgcheck=true
 pkgdeps="musl,libevdev,mtdev,eudev"
 pkgtriggers="man"
 

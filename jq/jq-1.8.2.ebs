@@ -11,7 +11,6 @@ pkgdesc="command-line JSON processor"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://jqlang.org/"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man"
 pkgprovides="libjq"

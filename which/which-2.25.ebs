@@ -11,7 +11,6 @@ pkgdesc="shows the full path of commands"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://carlowood.github.io/which/"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man,info"
 

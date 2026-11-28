@@ -12,7 +12,6 @@ pkgdesc="Mozilla CA certificate bundle"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MPL-2.0"
 pkghomepage="https://curl.se/docs/caextract.html"
-pkgcheck=false
 pkgprovides="ssl-certificates"
 
 build() {

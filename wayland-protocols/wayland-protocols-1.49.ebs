@@ -11,7 +11,6 @@ pkgdesc="package containing protocols not available in the wayland package"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://wayland.freedesktop.org/"
-pkgcheck=true
 pkgdeps="musl,wayland"
 
 build() {

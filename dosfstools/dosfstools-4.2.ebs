@@ -11,7 +11,6 @@ pkgdesc="tools to use with FAT filesystems"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://github.com/dosfstools/dosfstools/"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man"
 

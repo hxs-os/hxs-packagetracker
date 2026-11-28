@@ -11,7 +11,6 @@ pkgdesc="basic directory searching utilities"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/findutils"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man,info"
 

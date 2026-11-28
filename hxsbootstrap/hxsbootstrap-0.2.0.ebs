@@ -11,7 +11,6 @@ pkgdesc="a simple set of scripts to bootstrap an HxS system"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://sr.ht/~juanvel400/hxsbootstrap"
-pkgcheck=false
 pkgtriggers="man"
 
 build() {

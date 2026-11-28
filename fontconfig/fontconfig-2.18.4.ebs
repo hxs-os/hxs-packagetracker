@@ -11,7 +11,6 @@ pkgdesc="font configuration and customization library"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://wiki.freedesktop.org/Software/fontconfig/"
-pkgcheck=true
 pkgdeps="musl,freetype,libxml2"
 
 build() {

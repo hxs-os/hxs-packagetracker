@@ -11,7 +11,6 @@ pkgdesc="a Network Time Protocol implementation from OpenBSD"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="ISC"
 pkghomepage="https://www.openntpd.org/"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man"
 pkgprovides="svc:openrc:ntpd,system:ntpd"

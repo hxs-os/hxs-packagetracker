@@ -11,7 +11,6 @@ pkgdesc="fast real-time compression algorithm"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause OR GPL-2.0-only"
 pkghomepage="https://facebook.github.io/zstd"
-pkgcheck=true
 pkgdeps="musl"
 pkgprovides="libzstd"
 pkgtriggers="man"

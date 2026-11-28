@@ -11,7 +11,6 @@ pkgdesc="terminal multiplexer"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="ISC"
 pkghomepage="https://tmux.app/"
-pkgcheck=true
 pkgdeps="musl,libevent,utf8proc"
 pkgtriggers="man"
 

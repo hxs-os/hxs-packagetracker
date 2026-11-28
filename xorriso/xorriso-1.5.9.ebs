@@ -11,7 +11,6 @@ pkgdesc="creates Rock Ridge ISO 9660 filesystems"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/xorriso/"
-pkgcheck=true
 pkgdeps="musl,libedit"
 pkgtriggers="man,info"
 

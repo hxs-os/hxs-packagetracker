@@ -11,7 +11,6 @@ pkgdesc="a wrapper library for evdev devices"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://wiki.freedesktop.org/Software/libevdev/"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man"
 

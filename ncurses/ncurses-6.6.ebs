@@ -11,7 +11,6 @@ pkgdesc="software emulation of curses"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://invisible-island.net/ncurses/ncurses.html"
-pkgcheck=false
 pkgdeps="musl"
 pkgtriggers="man"
 

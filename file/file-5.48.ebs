@@ -11,7 +11,6 @@ pkgdesc="file type identification utility"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-2-Clause-Darwin"
 pkghomepage="https://www.darwinsys.com/file/"
-pkgcheck=true
 pkgdeps="musl"
 pkgprovides="libmagic"
 pkgtriggers="man"

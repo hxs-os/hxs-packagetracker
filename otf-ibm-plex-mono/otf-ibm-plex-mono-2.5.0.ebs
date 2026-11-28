@@ -11,7 +11,6 @@ pkgdesc="the IBM Plex typeface"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="OFL-1.1"
 pkghomepage="https://www.ibm.com/plex/"
-pkgcheck=false
 pkgdeps="musl,fontconfig"
 pkgprovides="fonts:otf:ibm-plex-mono"
 

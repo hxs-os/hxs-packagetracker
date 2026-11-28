@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://www.thrysoee.dk/editline/"
 pkgdeps="ncurses,musl"
-pkgcheck=true
 pkgtriggers="man"
 
 build() {

@@ -11,7 +11,6 @@ pkgdesc="tools to use with ext2/3/4 filesystems"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-2.0-or-later"
 pkghomepage="https://e2fsprogs.sourceforge.net/"
-pkgcheck=true
 pkgdeps="musl,util-linux"
 pkgtriggers="man"
 

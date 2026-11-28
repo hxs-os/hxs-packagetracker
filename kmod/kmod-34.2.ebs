@@ -11,7 +11,6 @@ pkgdesc="utilities to load and manage Linux kernel modules"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://git.kernel.org/pub/scm/utils/kernel/kmod/kmod.git"
-pkgcheck=true
 pkgdeps="musl"
 pkgtriggers="man"
 

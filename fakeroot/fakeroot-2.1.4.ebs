@@ -11,7 +11,6 @@ pkgdesc="gives a fake root environment for package building"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://wiki.debian.org/FakeRoot"
-pkgcheck=false
 pkgdeps="musl"
 pkgtriggers="man"
 pkgprovides="libfakeroot"

@@ -11,7 +11,6 @@ pkgdesc="free and open-source file pager"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later OR Less"
 pkghomepage="https://www.greenwoodsoftware.com/less/"
-pkgcheck=true
 pkgtriggers="man"
 pkgprovides="more"
 pkgdeps="ncurses"

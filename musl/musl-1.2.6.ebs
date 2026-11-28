@@ -11,7 +11,6 @@ pkgdesc="MIT-licensed implementation of the C standard library"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://musl.libc.org"
-pkgcheck=false
 pkgprovides="system:libc"
 
 prepare() {

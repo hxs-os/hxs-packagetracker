@@ -11,7 +11,6 @@ pkgdesc="generic pci access library"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://gitlab.freedesktop.org/xorg/lib/libpciaccess"
-pkgcheck=true
 pkgdeps="musl,zlib"
 
 build() {
