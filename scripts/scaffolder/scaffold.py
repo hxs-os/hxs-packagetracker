@@ -5,10 +5,6 @@ from string import Template
 
 BASE_FORMULA = """#!/bin/sh
 
-#shellcheck disable=SC2034
-#shellcheck disable=SC2154
-#shellcheck disable=SC2086
-
 #ebs.formulae
 ebsver=1
 
