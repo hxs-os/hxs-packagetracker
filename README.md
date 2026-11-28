@@ -39,6 +39,19 @@ View [CONTRIBUTING.md](CONTRIBUTING.md) for instructions on submitting formulae.
 
 The [`versions.json`](versions.json) file contains an automatically-generated index of all formula in PackageTracker.
 
+## Miscellaneous Directories
+
+### `scripts/`
+
+The `scripts/` directory contains `python3` scripts used to:
+
+- Scaffold formulae (`scripts/scaffolder/scaffold.py`)
+- Update `versions.json` (`scripts/updater/update-versions.py`)
+
+### `meta-packages`
+
+The `meta-packages/` directory contains formulae used to build meta-packages, that is, packages that contain essentially no content but installing other packages through dependency resolution.
+
 ## License
 
 Formulae and Scripts are licensed under [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](LICENSE).

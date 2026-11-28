@@ -1,0 +1,20 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=base-devel
+pkgver=0.1.0
+pkgdesc="a meta package that installs packages required to build packages"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="0BSD"
+pkghomepage="https://github.com/hxs-os/hxs-packagetracker"
+pkgdeps="linux-headers,pkgconf,flex,bison,m4,patch,make,binutils,gcc"
+
+build() {
+    :
+}
+
+package() {
+    :
+}
