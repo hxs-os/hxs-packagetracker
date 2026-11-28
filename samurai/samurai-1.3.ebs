@@ -21,7 +21,7 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir" PREFIX="/usr"
+    make install DESTDIR="$pkgdir" PREFIX="/usr"
     strip -s "$pkgdir/usr/bin/samu"
     ln -sf samu "$pkgdir/usr/bin/ninja"
 }

@@ -26,5 +26,5 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install-strip DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
 }

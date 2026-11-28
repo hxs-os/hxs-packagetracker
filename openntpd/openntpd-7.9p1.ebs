@@ -27,7 +27,7 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    make install DESTDIR="$pkgdir"
 
     mkdir -p "$pkgdir/usr/share/sysusers.d" "$pkgdir/var/run/openntpd"
     chown 0:0 "$pkgdir/var/run/openntpd"

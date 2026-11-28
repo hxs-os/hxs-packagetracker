@@ -23,5 +23,5 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    make install DESTDIR="$pkgdir"
 }

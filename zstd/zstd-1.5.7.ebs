@@ -25,5 +25,5 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir" prefix=/usr
+    make install DESTDIR="$pkgdir" prefix=/usr
 }

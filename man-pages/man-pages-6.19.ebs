@@ -19,5 +19,5 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make -R SHELL=/bin/sh GIT=false prefix=/usr install DESTDIR="$pkgdir"
+    make -R SHELL=/bin/sh GIT=false prefix=/usr install DESTDIR="$pkgdir"
 }

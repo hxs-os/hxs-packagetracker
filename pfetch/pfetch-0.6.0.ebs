@@ -22,11 +22,11 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" install -d -m 755 "$pkgdir/usr/bin" \
+    install -d -m 755 "$pkgdir/usr/bin" \
         "$pkgdir/usr/share/licenses/pfetch" "$pkgdir/usr/share/doc/pfetch"
 
-    "${1:-fakeroot}" install -m 755 pfetch "$pkgdir/usr/bin/pfetch"
-    "${1:-fakeroot}" install -m 644 LICENSE.md "$pkgdir/usr/share/licenses/pfetch/LICENSE.md"
-    "${1:-fakeroot}" install -m 644 README.md "$filesdir/0001-hxs-support.patch" \
+    install -m 755 pfetch "$pkgdir/usr/bin/pfetch"
+    install -m 644 LICENSE.md "$pkgdir/usr/share/licenses/pfetch/LICENSE.md"
+    install -m 644 README.md "$filesdir/0001-hxs-support.patch" \
         "$pkgdir/usr/share/doc/pfetch"
 }

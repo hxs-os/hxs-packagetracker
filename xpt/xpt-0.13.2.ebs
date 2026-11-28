@@ -17,7 +17,9 @@ pkgprovides="system:xpt,libxpt"
 pkgtriggers="man"
 
 build() {
-    meson setup build ${MESONFLAGS:-} -Dbuildtype=release -Dprefix=/usr -Ddoc=enabled -Dtests=enabled -Dwerror=false -Dlibdir=/usr/lib
+    meson setup build ${MESONFLAGS:-} \
+        --buildtype=release --prefix=/usr -Ddoc=enabled \
+        -Dtests=enabled -Dwerror=false --libdir=/usr/lib
 }
 
 check() {
@@ -25,5 +27,5 @@ check() {
 }
 
 package() {
-    DESTDIR="$pkgdir" "${1:-fakeroot}" meson install -C build --strip
+    meson install -C build --strip --destdir "$pkgdir"
 }

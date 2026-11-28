@@ -45,7 +45,7 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make -C build install-strip DESTDIR="$pkgdir"
+    make -C build install-strip DESTDIR="$pkgdir"
     ln -sf gcc "$pkgdir/usr/bin/cc"
     rm -f "$pkgdir/usr/share/info/dir"
 }

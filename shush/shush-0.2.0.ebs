@@ -20,8 +20,8 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir" PREFIX="/usr" INSTALL_MAN=true
+    make install DESTDIR="$pkgdir" PREFIX="/usr" INSTALL_MAN=true
 
-    "${1:-fakeroot}" mkdir -p "$pkgdir/usr/share/shells.d"
+    mkdir -p "$pkgdir/usr/share/shells.d"
     printf "/usr/bin/shush\n/bin/shush\n" >"$pkgdir/usr/share/shells.d/shush"
 }

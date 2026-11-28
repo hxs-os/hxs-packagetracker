@@ -26,7 +26,7 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    make install DESTDIR="$pkgdir"
 
     install -d "$pkgdir/usr/share/licenses/openssh"
     install -m 644 LICENCE "$pkgdir/usr/share/licenses/openssh/LICENCE"

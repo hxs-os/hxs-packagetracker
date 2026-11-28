@@ -19,5 +19,5 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" pip3 install --no-index --no-deps --ignore-installed --no-compile --find-links dist --prefix=/usr --root "$pkgdir" wheel
+    pip3 install --no-index --no-deps --ignore-installed --no-compile --find-links dist --prefix=/usr --root "$pkgdir" wheel
 }

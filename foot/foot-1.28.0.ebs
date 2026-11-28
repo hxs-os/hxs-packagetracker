@@ -27,7 +27,7 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" meson install -C build --strip --destdir "$pkgdir"
+    meson install -C build --strip --destdir "$pkgdir"
 
     # avoid collisions with ncurses
     rm -f "$pkgdir/usr/share/terminfo/f/foot" "$pkgdir/usr/share/terminfo/f/foot-direct"

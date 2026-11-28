@@ -20,5 +20,5 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install EFIDIR=HxS DESTDIR="$pkgdir" PREFIX="/usr"
+    make install EFIDIR=HxS DESTDIR="$pkgdir" PREFIX="/usr"
 }

@@ -25,5 +25,5 @@ check() {
 }
 
 package() {
-    DESTDIR="$pkgdir" "${1:-fakeroot}" meson install -C build --strip
+    DESTDIR="$pkgdir" meson install -C build --strip
 }

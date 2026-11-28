@@ -27,7 +27,7 @@ package() {
     install -d -m 755 "$pkgdir/usr/bin" \
         "$pkgdir/usr/share/man/man1"
 
-    install -m 755 mksh "$pkgdir/usr/bin/mksh"
+    install -s -m 755 mksh "$pkgdir/usr/bin/mksh"
     install -m 644 lksh.1 mksh.1 "$pkgdir/usr/share/man/man1"
 
     mkdir -p "$pkgdir/usr/share/shells.d"

@@ -27,7 +27,7 @@ check() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
 
     mkdir -p "$pkgdir/usr/share/shells.d"
     printf "/usr/bin/bash\n/bin/bash\n" >"$pkgdir/usr/share/shells.d/bash"

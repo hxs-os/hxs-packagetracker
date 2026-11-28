@@ -25,7 +25,7 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    make install DESTDIR="$pkgdir"
     strip --strip-all "$pkgdir/usr/lib/libc.so"
     strip --strip-debug "$pkgdir/usr/lib/libc.a"
 }

@@ -21,7 +21,7 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir" PREFIX=/usr
+    make install DESTDIR="$pkgdir" PREFIX=/usr
 
     ln -sf "ovi" "$pkgdir/usr/bin/vi"
     ln -sf "oex" "$pkgdir/usr/bin/ex"

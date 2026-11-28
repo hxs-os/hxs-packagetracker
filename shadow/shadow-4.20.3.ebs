@@ -36,8 +36,8 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install-strip DESTDIR="$pkgdir"
-    "${1:-fakeroot}" make -C man install-man DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
+    make -C man install-man DESTDIR="$pkgdir"
 
     mkdir -p "$pkgdir/usr/share/xpt/triggers" \
         "$pkgdir/usr/share/sysusers.d"

@@ -19,5 +19,5 @@ build() {
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir" prefix=/usr sysconfdir=/etc
+    make install DESTDIR="$pkgdir" prefix=/usr sysconfdir=/etc
 }
