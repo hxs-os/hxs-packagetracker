@@ -9,25 +9,29 @@ pkgsrc=https://deb.debian.org/debian/pool/main/f/fakeroot/fakeroot_$pkgver.orig.
 pkgchecksum=sha256:0822bd5a9f0cf19d2ba0546b88b0432d4d3d9917db62c57b74044ccadba06e49
 pkgdesc="gives a fake root environment for package building"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
-pkglicense="BSD-3-Clause"
+pkglicense="GPL-3.0-or-later"
 pkghomepage="https://wiki.debian.org/FakeRoot"
 pkgcheck=false
 pkgdeps="musl"
 pkgtriggers="man"
+pkgprovides="libfakeroot"
 
 prepare() {
-    ./bootstrap ${BOOTSTRAPFLAGS:-}
+    patch -Np1 <"$filesdir/musl-time64.patch"
 }
 
 build() {
-    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr
-    make
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release -Dsh=/bin/sh \
+        -Ddocs=true -Dipc=sysv
+    meson compile -C build
 }
 
 check() {
-    make check
+    meson test -C build
 }
 
 package() {
-    "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+    "${1:-fakeroot}" meson install -C build --strip --destdir "$pkgdir"
 }
