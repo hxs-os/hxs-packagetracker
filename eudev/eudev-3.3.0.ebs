@@ -14,6 +14,7 @@ pkghomepage="https://github.com/eudev-project/eudev"
 pkgcheck=true
 pkgdeps="musl,kmod,util-linux"
 pkgtriggers="man"
+pkgprovides="svc:openrc:udev,svc:openrc:udev-trigger"
 
 build() {
     ./configure ${CONFIGUREFLAGS:-} --prefix=/usr \
@@ -29,4 +30,42 @@ check() {
 
 package() {
     "${1:-fakeroot}" make install DESTDIR="$pkgdir"
+
+    mkdir -p "$pkgdir/etc/init.d"
+
+    cat <<'EOF' >"$pkgdir/etc/init.d/udev"
+#!/sbin/openrc-run
+
+description="a standalone and dynamic device manager"
+
+command="/usr/sbin/udevd"
+command_background=true
+pidfile="/run/${RC_SVCNAME}.pid"
+
+depend() {
+    provide dev
+}
+EOF
+
+    cat <<'EOF' >"$pkgdir/etc/init.d/udev-trigger"
+#!/sbin/openrc-run
+
+description="process already-present devices through udev"
+
+depend() {
+    need udev
+}
+
+start() {
+    ebegin "triggering udev events"
+    udevadm trigger --action=add && udevadm settle
+    eend $?
+}
+
+stop() {
+    :
+}
+EOF
+
+    chmod +x "$pkgdir/etc/init.d/udev" "$pkgdir/etc/init.d/udev-trigger"
 }
