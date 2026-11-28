@@ -1,0 +1,48 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=sysklogd
+pkgver=2.8.0
+pkgsrc=https://github.com/troglobit/sysklogd/releases/download/v$pkgver/sysklogd-$pkgver.tar.gz
+pkgchecksum=sha256:67f49c6b2e9d75ce15202db815112719f4af0db8901032f0c3a0cec1b9f65551
+pkgdesc="logs system messages"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://github.com/troglobit/sysklogd/"
+pkgdeps="musl"
+pkgtriggers="man"
+pkgprovides="svc:openrc:sysklogd,system:logging"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+
+    mkdir -p "$pkgdir/etc/init.d"
+    cat <<'EOF' >"$pkgdir/etc/init.d/syslogd"
+#!/sbin/openrc-run
+
+description="logs system messages"
+
+command="/usr/sbin/syslogd"
+command_args="-m 0"
+command_background=true
+pidfile="/run/${RC_SVCNAME}.pid"
+
+depend() {
+    provide syslog
+}
+
+EOF
+    chmod +x "$pkgdir/etc/init.d/syslogd"
+}

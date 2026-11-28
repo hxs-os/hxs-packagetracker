@@ -28,5 +28,5 @@ check() {
 
 package() {
     make install-strip DESTDIR="$pkgdir"
-    rm "$pkgdir/usr/share/info/dir"
+    rm -f "$pkgdir/usr/share/info/dir"
 }

@@ -15,8 +15,10 @@ pkgdeps="musl"
 pkgtriggers="man,info"
 
 build() {
-    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/etc \
-        --disable-rpath --enable-year2038
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/etc \
+        --disable-rpath --enable-year2038 --disable-logger \
+        --disable-hostname
     make
 }
 
@@ -25,5 +27,6 @@ check() {
 }
 
 package() {
-    make install DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
+    rm -f "$pkgdir/usr/share/info/dir"
 }

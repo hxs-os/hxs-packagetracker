@@ -25,5 +25,5 @@ check() {
 
 package() {
     make install DESTDIR="$pkgdir"
-    rm "$pkgdir/usr/share/info/dir"
+    rm -f "$pkgdir/usr/share/info/dir"
 }

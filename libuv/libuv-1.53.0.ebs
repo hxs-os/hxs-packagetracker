@@ -1,0 +1,28 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libuv
+pkgver=1.53.0
+pkgsrc=https://dist.libuv.org/dist/v$pkgver/libuv-v$pkgver-dist.tar.gz
+pkgchecksum=sha256:21425fa398be98b51181a1885df31428092d5435c4373a396351e427322e5f1b
+pkgdesc="a multi-platform support library with a focus on asynchronous I/O"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://libuv.org/"
+pkgdeps="musl"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}

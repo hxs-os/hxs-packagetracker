@@ -91,8 +91,7 @@ if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[3].strip().lower() == "-m":
         base = BASE_MESON_FORMULA
     else:
-        base = BASE_FORMUL
-        A
+        base = BASE_FORMULA
     formula = Template(base).safe_substitute(
         {
             "NAME": name,

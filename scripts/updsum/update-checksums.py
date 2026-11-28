@@ -47,6 +47,7 @@ def rebuild_formula(p: Path, checksum: str) -> str:
             break
         if line.startswith("pkgchecksum="):
             ck_i = i
+            break
         elif line.startswith("pkgsrc="):
             src_i = i
         else:
@@ -86,6 +87,7 @@ def main():
         for line in reb.splitlines():
             print(f"dry run: {line!s}")
     else:
+        print(f"> writing {reb}")
         p.write_text(reb)
     return 0
 

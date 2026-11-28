@@ -20,7 +20,7 @@ build() {
         --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
         --without-selinux --with-openssl=no --disable-rpath \
         --enable-no-install-program=kill,uptime,su --disable-libcap \
-        --disable-libsmack
+        --enable-install-program=hostname --disable-libsmack
     make
 }
 
