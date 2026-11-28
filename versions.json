@@ -397,9 +397,9 @@
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fakeroot/fakeroot-2.1.4.ebs",
     "source": "https://deb.debian.org/debian/pool/main/f/fakeroot/fakeroot_2.1.4.orig.tar.xz",
     "summary": "gives a fake root environment for package building",
-    "license": "BSD-3-Clause",
+    "license": "GPL-3.0-or-later",
     "license_ids": [
-      "BSD-3-Clause"
+      "GPL-3.0-or-later"
     ],
     "maintainers": [
       "me@juanvel400.com"
