@@ -211,6 +211,21 @@
     ]
   },
   {
+    "name": "cpio",
+    "version": "2.15",
+    "homepage": "https://www.gnu.org/software/cpio/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/cpio/cpio-2.15.ebs",
+    "source": "https://ftp.gnu.org/gnu/cpio/cpio-2.15.tar.gz",
+    "summary": "GNU utilities to manage cpio archives",
+    "license": "GPL-3.0-or-later",
+    "license_ids": [
+      "GPL-3.0-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "curl",
     "version": "8.22.0",
     "homepage": "https://curl.se",
@@ -1901,6 +1916,21 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "tar",
+    "version": "1.35",
+    "homepage": "https://www.gnu.org/software/tar/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tar/tar-1.35.ebs",
+    "source": "https://ftp.gnu.org/gnu/tar/tar-1.35.tar.xz",
+    "summary": "GNU tar",
+    "license": "GPL-3.0-or-later",
+    "license_ids": [
+      "GPL-3.0-or-later"
     ],
     "maintainers": [
       "me@juanvel400.com"
