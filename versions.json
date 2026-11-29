@@ -75,6 +75,21 @@
     ]
   },
   {
+    "name": "awk",
+    "version": "20261106",
+    "homepage": "https://github.com/onetrueawk/awk",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/awk/awk-20261106.ebs",
+    "source": "https://github.com/onetrueawk/awk/archive/refs/tags/20261106.tar.gz",
+    "summary": "one true awk",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "bash",
     "version": "5.3",
     "homepage": "https://www.gnu.org/software/bash/",
