@@ -1,0 +1,27 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=nasm
+pkgver=3.02
+pkgsrc=https://www.nasm.us/pub/nasm/releasebuilds/$pkgver/nasm-$pkgver.tar.xz
+pkgchecksum=sha256:87336eba53b4acfe917424ab5d500d2b0054d9f5148d35c2273ccf2cfb712f0d
+pkgdesc="netwide assembler"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-2-Clause"
+pkghomepage="https://www.nasm.us/"
+pkgdeps="musl,zlib"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-year2038
+    make
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+    strip -s "$pkgdir/usr/bin/nasm" \
+        "$pkgdir/usr/bin/ndisasm"
+}

@@ -29,5 +29,5 @@ check() {
 
 package() {
     make install DESTDIR="$pkgdir"
-    strip --strip-all "$pkgdir/usr/bin/ruby" "$pkgdir/usr/lib/libruby.so.$pkgver"
+    strip -s "$pkgdir/usr/bin/ruby" "$pkgdir/usr/lib/libruby.so.$pkgver"
 }
