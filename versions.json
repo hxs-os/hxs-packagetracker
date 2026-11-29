@@ -1226,6 +1226,39 @@
     ]
   },
   {
+    "name": "linux-firmware-intel",
+    "version": "20261124",
+    "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware-intel/linux-firmware-intel-20261124.ebs",
+    "source": "https://kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+    "summary": "firmware blobs for intel drivers",
+    "license": "LicenseRef-Firmware-iwlwifi AND LicenseRef-Firmware-i915 AND LicenseRef-Firmware-ibt",
+    "license_ids": [
+      "LicenseRef-Firmware-iwlwifi",
+      "LicenseRef-Firmware-i915",
+      "LicenseRef-Firmware-ibt"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "linux-firmware-realtek",
+    "version": "20261124",
+    "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware-realtek/linux-firmware-realtek-20261124.ebs",
+    "source": "https://kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
+    "summary": "firmware blobs for realtek",
+    "license": "LicenseRef-Firmware-r8169 AND LicenseRef-Firmware-rtlwifi",
+    "license_ids": [
+      "LicenseRef-Firmware-r8169",
+      "LicenseRef-Firmware-rtlwifi"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "linux-headers",
     "version": "7.3.4",
     "homepage": "https://kernel.org",
