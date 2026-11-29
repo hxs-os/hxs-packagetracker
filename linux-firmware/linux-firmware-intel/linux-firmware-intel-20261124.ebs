@@ -1,0 +1,41 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=linux-firmware-intel
+pkgver=20261124
+pkgsrc=https://kernel.org/pub/linux/kernel/firmware/linux-firmware-$pkgver.tar.xz
+pkgchecksum=sha256:2cabe10253005f55bf4bbc0ebb25c0964d66f7c4121ffa47853ff1e70ea1aa54
+pkgdesc="firmware blobs for intel drivers"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LicenseRef-Firmware-iwlwifi AND LicenseRef-Firmware-i915 AND LicenseRef-Firmware-ibt"
+pkghomepage="https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/"
+
+build() {
+    :
+}
+
+package() {
+    install -d \
+        "$pkgdir/usr/lib/firmware/i915" "$pkgdir/usr/lib/firmware/intel/iwlwifi" \
+        "$pkgdir/usr/share/licenses/$pkgname"
+
+    # graphics
+    install -m 644 ./i915/*.bin "$pkgdir/usr/lib/firmware/i915"
+
+    # bluetooth
+    install -m 644 ./intel/ibt-*.ddc "$pkgdir/usr/lib/firmware/intel"
+    install -m 644 ./intel/ibt-*.sfi "$pkgdir/usr/lib/firmware/intel"
+    install -m 644 ./intel/ibt-*.bseq "$pkgdir/usr/lib/firmware/intel"
+
+    # wifi
+    install -m 644 ./intel/iwlwifi/iwlwifi-*.ucode "$pkgdir/usr/lib/firmware/intel/iwlwifi"
+    install -m 644 ./intel/iwlwifi/iwlwifi-*.pnvm "$pkgdir/usr/lib/firmware/intel/iwlwifi"
+
+    # licenses
+    install -m 644 \
+        ./LICENSES/LICENSE.i915 ./LICENSES/LICENSE.intel \
+        ./LICENSES/LICENCE.iwlwifi_firmware \
+        "$pkgdir/usr/share/licenses/$pkgname"
+}
