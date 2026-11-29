@@ -1,0 +1,42 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=linux-firmware-realtek
+pkgver=20261124
+pkgsrc=https://kernel.org/pub/linux/kernel/firmware/linux-firmware-$pkgver.tar.xz
+pkgchecksum=sha256:2cabe10253005f55bf4bbc0ebb25c0964d66f7c4121ffa47853ff1e70ea1aa54
+pkgdesc="firmware blobs for realtek"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LicenseRef-Firmware-iwlwifi AND LicenseRef-Firmware-i915 AND LicenseRef-Firmware-ibt"
+pkghomepage="https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/"
+
+build() {
+    :
+}
+
+package() {
+    install -d \
+        "$pkgdir/usr/lib/firmware/rtl_bt" "$pkgdir/usr/lib/firmware/rtlwifi" \
+        "$pkgdir/usr/lib/firmware/rtl_nic" "$pkgdir/usr/lib/firmware/rtw88" \
+        "$pkgdir/usr/lib/firmware/rtw89" "$pkgdir/usr/share/licenses/$pkgname" \
+        "$pkgdir/usr/share/doc/$pkgname"
+
+    # eth
+    install -m 644 ./rtl_nic/*.fw "$pkgdir/usr/lib/firmware/rtl_nic"
+
+    # bluetooth
+    install -m 644 ./rtl_bt/*.bin "$pkgdir/usr/lib/firmware/rtl_bt"
+
+    # wifi
+    install -m 644 ./rtlwifi/*.bin "$pkgdir/usr/lib/firmware/rtlwifi"
+    install -m 644 ./rtw88/*.bin "$pkgdir/usr/lib/firmware/rtw88"
+    install -m 644 ./rtw89/*.bin "$pkgdir/usr/lib/firmware/rtw89"
+
+    # licenses & docs
+    install -m 644 \
+        ./LICENSES/LICENSE.r8169 ./LICENSES/LICENCE.rtlwifi_firmware.txt \
+        "$pkgdir/usr/share/licenses/$pkgname"
+    install -m 644 ./rtw88/README "$pkgdir/usr/share/doc/$pkgname"
+}
