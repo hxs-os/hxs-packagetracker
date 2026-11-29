@@ -1453,6 +1453,21 @@
     ]
   },
   {
+    "name": "nghttp2",
+    "version": "1.71.0",
+    "homepage": "https://nghttp2.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nghttp2/nghttp2-1.71.0.ebs",
+    "source": "https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.xz",
+    "summary": "HTTP/2 C library and tools",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "opendoas",
     "version": "6.8.2",
     "homepage": "https://github.com/Duncaen/OpenDoas/",
