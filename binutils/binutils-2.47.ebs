@@ -45,7 +45,7 @@ check() {
 }
 
 package() {
-    make install DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
     rm -f "$pkgdir/usr/share/info/dir"
     rm -rf "$pkgdir/usr/${TARGET_TRIPLE:-${_triple}}"
 }

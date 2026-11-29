@@ -22,6 +22,6 @@ package() {
     install -d "$pkgdir/usr/bin" \
         "$pkgdir/usr/share/man/man1"
 
-    install -m 755 tree "$pkgdir/usr/bin/tree"
+    install -s -m 755 tree "$pkgdir/usr/bin/tree"
     install -m 644 doc/tree.1 "$pkgdir/usr/share/man/man1/tree.1"
 }

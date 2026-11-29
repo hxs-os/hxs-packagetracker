@@ -15,8 +15,10 @@ pkgprovides="dash"
 pkgtriggers="shells,man"
 
 build() {
-    LDFLAGS="-static" ./configure ${CONFIGUREFLAGS:-} \
-        --prefix=/usr --disable-glob --enable-fnmatch
+    LDFLAGS="${LDFLAGS:-} -static" ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-static --enable-glob --enable-fnmatch \
+        --without-libedit
     make
 }
 
@@ -25,8 +27,7 @@ check() {
 }
 
 package() {
-    make install DESTDIR="$pkgdir"
-    strip --strip-unneeded "$pkgdir/usr/bin/dash"
+    make install-strip DESTDIR="$pkgdir"
 
     mkdir -p "$pkgdir/usr/share/shells.d"
     printf "/usr/bin/dash\n/bin/dash\n" >"$pkgdir/usr/share/shells.d/dash"

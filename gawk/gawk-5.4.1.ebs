@@ -13,6 +13,7 @@ pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/gawk"
 pkgdeps="musl"
 pkgtriggers="man,info"
+pkgprovides="awk"
 
 build() {
     ./configure ${CONFIGUREFLAGS:-} --prefix=/usr --disable-rpath --enable-year2038

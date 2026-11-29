@@ -12,11 +12,12 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="http://gondor.apana.org.au/~herbert/dash/"
 pkgtriggers="shells,man"
-pkgdeps="musl"
+pkgdeps="musl,libedit"
 
 build() {
     ./configure ${CONFIGUREFLAGS:-} \
-        --prefix=/usr --disable-glob --enable-fnmatch
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-glob --enable-fnmatch --with-libedit
     make
 }
 
@@ -25,7 +26,7 @@ check() {
 }
 
 package() {
-    make install DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
 
     mkdir -p "$pkgdir/usr/share/shells.d"
     printf "/usr/bin/dash\n/bin/dash\n" >"$pkgdir/usr/share/shells.d/dash"

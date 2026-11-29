@@ -15,14 +15,14 @@ pkgprovides="man,triggers:man"
 pkgtriggers="man"
 
 build() {
-    echo "PREFIX=/usr" > ./configure.local
-    echo "MANDIR=/usr/share/man" >> ./configure.local
-    echo "BINDIR=/usr/bin" >> ./configure.local
-    echo "SBINDIR=/usr/sbin" >> ./configure.local
-    echo "OSNAME=\"HxS\"" >> ./configure.local
-    echo "OSENUM=MANDOC_OS_OTHER" >> ./configure.local
-    echo "CFLAGS=\"${CFLAGS:--O2}\"" >> ./configure.local
-    echo "LDFLAGS=\"${LDFLAGS:-}\"" >> ./configure.local
+    echo "PREFIX=/usr" >./configure.local
+    echo "MANDIR=/usr/share/man" >>./configure.local
+    echo "BINDIR=/usr/bin" >>./configure.local
+    echo "SBINDIR=/usr/sbin" >>./configure.local
+    echo "OSNAME=\"HxS\"" >>./configure.local
+    echo "OSENUM=MANDOC_OS_OTHER" >>./configure.local
+    echo "CFLAGS=\"${CFLAGS:--O2}\"" >>./configure.local
+    echo "LDFLAGS=\"${LDFLAGS:--s}\"" >>./configure.local
     ./configure
     make
 }
