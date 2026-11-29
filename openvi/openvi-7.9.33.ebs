@@ -16,13 +16,25 @@ pkgprovides="vi,ex"
 pkgtriggers="man"
 
 build() {
-    make
+    LDFLAGS="${LDFLAGS:--lncursesw -ltinfow}" make
+}
+
+check() {
+    make check
 }
 
 package() {
-    make install DESTDIR="$pkgdir" PREFIX=/usr
+    install -d "$pkgdir/usr/share/man/man1" \
+        "$pkgdir/usr/share/man/man8" "$pkgdir/usr/bin" \
+        "$pkgdir/usr/libexec"
 
-    ln -sf "ovi" "$pkgdir/usr/bin/vi"
-    ln -sf "oex" "$pkgdir/usr/bin/ex"
-    ln -sf "oview" "$pkgdir/usr/bin/view"
+    install -s -m 755 bin/vi "$pkgdir/usr/bin/vi"
+    install -m 755 scripts/virecover "$pkgdir/usr/libexec/virecover"
+
+    install -m 644 scripts/virecover.8 "$pkgdir/usr/share/man/man8/virecover.8"
+    install -m 644 docs/USD.doc/vi.man/vi.1 "$pkgdir/usr/share/man/man1/vi.1"
+
+    ln -sf vi "$pkgdir/usr/bin/ex"
+    ln -sf vi "$pkgdir/usr/bin/view"
+
 }
