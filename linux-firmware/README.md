@@ -1,6 +1,6 @@
 # PackageTracker / `linux-firmware`
 
-The `linux-firmware` section contains formulae to build Linux firmware from [the upstream repository](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/).
+The `linux-firmware` directory contains formulae to build Linux firmware from [the upstream repository](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/).
 
 Due to the size of the source archive, it is recommended to use a persistent working directory, such as `/usr/src/linux-firmware`.
 

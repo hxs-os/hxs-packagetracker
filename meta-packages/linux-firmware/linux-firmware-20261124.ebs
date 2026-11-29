@@ -1,0 +1,20 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=linux-firmware
+pkgver=20261124
+pkgdesc="a meta-package that installs all linux-firmware-* packages"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="0BSD"
+pkghomepage="https://github.com/hxs-os/hxs-packagetracker"
+pkgdeps="linux-firmware-intel,linux-firmware-realtek"
+
+build() {
+    :
+}
+
+package() {
+    :
+}

@@ -9,7 +9,7 @@ pkgsrc=https://kernel.org/pub/linux/kernel/firmware/linux-firmware-$pkgver.tar.x
 pkgchecksum=sha256:2cabe10253005f55bf4bbc0ebb25c0964d66f7c4121ffa47853ff1e70ea1aa54
 pkgdesc="firmware blobs for realtek"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
-pkglicense="LicenseRef-Firmware-iwlwifi AND LicenseRef-Firmware-i915 AND LicenseRef-Firmware-ibt"
+pkglicense="LicenseRef-Firmware-r8169 AND LicenseRef-Firmware-rtlwifi"
 pkghomepage="https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/"
 
 build() {
