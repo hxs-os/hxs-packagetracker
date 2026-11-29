@@ -1,0 +1,31 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=nghttp2
+pkgver=1.71.0
+pkgsrc=https://github.com/nghttp2/nghttp2/releases/download/v$pkgver/nghttp2-$pkgver.tar.xz
+pkgchecksum=sha256:c0f55121d88650e4b9227aec28cebaf664d2417ca60fe70be0f8d38829f52116
+pkgdesc="HTTP/2 C library and tools"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://nghttp2.org/"
+pkgdeps="musl"
+pkgtriggers="man"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-lib-only
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+
+}
