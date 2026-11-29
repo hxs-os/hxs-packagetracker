@@ -1,0 +1,29 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=musl-bins
+pkgver=0.1.0
+pkgsrc=https://dl.juanvel400.com/musl-bins/musl-bins-$pkgver.tar.xz
+pkgchecksum=sha256:35f5cb747357903d9f8b3d813a35f9658950e1ee9f36fa51be3d68a8ece47301
+pkgdesc="a set of programs to work with the musl C library."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/musl-bins"
+pkgdeps="musl"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release --libdir=lib
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}
