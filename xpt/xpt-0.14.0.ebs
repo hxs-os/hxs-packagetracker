@@ -21,7 +21,7 @@ build() {
         --buildtype=release -Dtests=enabled -Ddoxygen=disabled \
         -Debt=enabled -Debt_only=disabled -Dlibxpt=enabled \
         -Dnetworking=enabled -Ddoc=enabled -Dshell_completions=enabled \
-        -Dstatic=false -Dxpt=enabled
+        -Dstatic=false -Dxpt=enabled --libdir=lib
     meson compile -C build
 }
 

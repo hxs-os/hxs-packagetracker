@@ -16,7 +16,9 @@ pkgdeps="musl"
 pkgtriggers="man"
 
 build() {
-    meson setup build ${MESONFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/var --buildtype=release
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release --libdir=lib
     meson compile -C build
 }
 

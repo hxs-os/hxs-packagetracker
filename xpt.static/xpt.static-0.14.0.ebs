@@ -19,7 +19,7 @@ build() {
         --buildtype=release -Dtests=enabled -Ddoxygen=disabled \
         -Debt=enabled -Debt_only=disabled -Dlibxpt=enabled \
         -Dnetworking=disabled -Ddoc=enabled -Dshell_completions=enabled \
-        -Dstatic=true -Dxpt=enabled -Ddefault_library=static
+        -Dstatic=true -Dxpt=enabled -Ddefault_library=static --libdir=lib
     meson compile -C build
 }
 

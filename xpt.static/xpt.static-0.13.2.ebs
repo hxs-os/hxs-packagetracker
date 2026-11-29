@@ -22,7 +22,8 @@ build() {
         -Dnetworking=disabled \
         -Dwerror=false \
         -Dstatic=true \
-        -Ddefault_library=static
+        -Ddefault_library=static \
+        --libdir=lib
 }
 
 check() {

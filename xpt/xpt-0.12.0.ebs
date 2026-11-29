@@ -16,7 +16,9 @@ pkgprovides="system:xpt,libxpt"
 pkgtriggers="man"
 
 build() {
-    meson setup build ${MESONFLAGS:-} -Dbuildtype=release -Dprefix=/usr -Ddoc=enabled -Dtests=enabled -Dwerror=false
+    meson setup build ${MESONFLAGS:-} \
+        -Dbuildtype=release -Dprefix=/usr -Ddoc=enabled \
+        -Dtests=enabled -Dwerror=false --libdir=lib
 }
 
 check() {
