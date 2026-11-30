@@ -1,0 +1,35 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=cmake
+pkgver=4.5.1
+pkgsrc=https://github.com/Kitware/CMake/releases/download/v$pkgver/cmake-$pkgver.tar.gz
+pkgchecksum=sha256:a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e
+pkgdesc="a powerful software build system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://cmake.org/"
+pkgdeps="musl,curl,zlib,libarchive,libuv,nghttp2,expat,rhash,jsoncpp,gcc"
+pkgtriggers="man"
+
+prepare() {
+    sed '/"lib64"/s/64//' Modules/GNUInstallDirs.cmake >Modules/GNUInstallDirs.cmake.tmp
+    mv Modules/GNUInstallDirs.cmake.tmp Modules/GNUInstallDirs.cmake
+}
+
+build() {
+    ./bootstrap ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --system-libs --mandir=/share/man \
+        --no-system-jsoncpp --no-system-librhash --no-system-cppdap
+    make
+}
+
+check() {
+    bin/ctest
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+}

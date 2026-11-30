@@ -1,0 +1,33 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=rhash
+pkgver=1.4.6
+pkgsrc=https://downloads.sourceforge.net/project/rhash/rhash/$pkgver/rhash-$pkgver-src.tar.gz
+pkgchecksum=sha256:9f6019cfeeae8ace7067ad22da4e4f857bb2cfa6c2deaa2258f55b2227ec937a
+pkgdesc="recursive hasher"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="0BSD"
+pkghomepage="https://rhash.sourceforge.io/"
+pkgdeps="musl"
+pkgtriggers="man"
+pkgprovides="librhash"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --disable-openssl \
+        --disable-gettext
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+    strip -s "$pkgdir/usr/bin/rhash"
+    strip -S "$pkgdir/usr/lib/librhash.so.$pkgver"
+}

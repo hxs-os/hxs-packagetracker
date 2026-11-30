@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=jsoncpp
+pkgver=1.9.8
+pkgsrc=https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/$pkgver.tar.gz
+pkgchecksum=sha256:51828cf3574281d2b79ec2a1c56a9e4c20cc1103711321ea96384cffb8d2d904
+pkgdesc="a C++ library for interacting with JSON"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://github.com/open-source-parsers/jsoncpp"
+pkgdeps="musl"
+pkgprovides="libjsoncpp"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release --libdir=lib -Dtests=true
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --destdir "$pkgdir" --strip
+}
