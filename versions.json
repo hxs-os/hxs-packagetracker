@@ -211,6 +211,21 @@
     ]
   },
   {
+    "name": "cmake",
+    "version": "4.5.1",
+    "homepage": "https://cmake.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/cmake/cmake-4.5.1.ebs",
+    "source": "https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz",
+    "summary": "a powerful software build system",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "coreutils",
     "version": "9.12",
     "homepage": "https://www.gnu.org/software/coreutils/",
@@ -889,6 +904,21 @@
     ]
   },
   {
+    "name": "jsoncpp",
+    "version": "1.9.8",
+    "homepage": "https://github.com/open-source-parsers/jsoncpp",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/jsoncpp/jsoncpp-1.9.8.ebs",
+    "source": "https://github.com/open-source-parsers/jsoncpp/archive/refs/tags/1.9.8.tar.gz",
+    "summary": "a C++ library for interacting with JSON",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "kbd",
     "version": "2.10.0",
     "homepage": "https://github.com/legionus/kbd",
@@ -1095,6 +1125,21 @@
     "license": "IJG",
     "license_ids": [
       "IJG"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "libnl",
+    "version": "3.12.0",
+    "homepage": "https://github.com/thom311/libnl",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libnl/libnl-3.12.0.ebs",
+    "source": "https://github.com/thom311/libnl/releases/download/libnl3_12_0/libnl-3.12.0.tar.gz",
+    "summary": "Netlink Library Suite",
+    "license": "LGPL-2.1-or-later",
+    "license_ids": [
+      "LGPL-2.1-or-later"
     ],
     "maintainers": [
       "me@juanvel400.com"
@@ -1471,6 +1516,21 @@
     ]
   },
   {
+    "name": "nasm",
+    "version": "3.02",
+    "homepage": "https://www.nasm.us/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nasm/nasm-3.02.ebs",
+    "source": "https://www.nasm.us/pub/nasm/releasebuilds/3.02/nasm-3.02.tar.xz",
+    "summary": "netwide assembler",
+    "license": "BSD-2-Clause",
+    "license_ids": [
+      "BSD-2-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "ncurses",
     "version": "6.6",
     "homepage": "https://invisible-island.net/ncurses/ncurses.html",
@@ -1827,6 +1887,21 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "rhash",
+    "version": "1.4.6",
+    "homepage": "https://rhash.sourceforge.io/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rhash/rhash-1.4.6.ebs",
+    "source": "https://downloads.sourceforge.net/project/rhash/rhash/1.4.6/rhash-1.4.6-src.tar.gz",
+    "summary": "recursive hasher",
+    "license": "0BSD",
+    "license_ids": [
+      "0BSD"
     ],
     "maintainers": [
       "me@juanvel400.com"
