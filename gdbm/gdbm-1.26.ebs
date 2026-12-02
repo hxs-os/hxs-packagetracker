@@ -1,0 +1,31 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=gdbm
+pkgver=1.26
+pkgsrc=https://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz
+pkgchecksum=sha256:6a24504a14de4a744103dcb936be976df6fbe88ccff26065e54c1c47946f4a5e
+pkgdesc="GNU dbm"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-3.0-or-later"
+pkghomepage="https://www.gnu.org.ua/software/gdbm/gdbm.html"
+pkgdeps="musl"
+pkgtriggers="man,info"
+pkgprovides="libgdbm"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --without-readline --disable-rpath --disable-nls
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}

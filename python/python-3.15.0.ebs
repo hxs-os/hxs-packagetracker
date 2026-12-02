@@ -26,8 +26,9 @@ check() {
 }
 
 package() {
-    make install DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
 
+    ln -sf python3 "$pkgdir/usr/bin/python"
     cat <<EOF >"$pkgdir/usr/lib/python3.15/EXTERNALLY-MANAGED"
 [externally-managed]
 Error=this Python installation is managed by HxS.
