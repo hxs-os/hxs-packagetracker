@@ -17,12 +17,17 @@ pkgmaintainer=""
 pkglicense=""
 pkghomepage=""
 pkgdeps="musl"
-pkgtriggers="man"
+# pkgtriggers="man"
 # pkgprovides="lib$LIBNAME"
 
+prepare() {
+    patch -Np0 <"$filesdir/0001-example.patch"
+}
+
 build() {
-    ./configure ${CONFIGUREFLAGS:-} \
-        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    ./configure ${CONFIGUREFLAGS:-} \\
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \\
+        --disable-rpath --enable-year2038
     make
 }
 
@@ -31,7 +36,7 @@ check() {
 }
 
 package() {
-    make install DESTDIR="$pkgdir"
+    make install-strip DESTDIR="$pkgdir"
 }
 
 """
@@ -50,13 +55,17 @@ pkgmaintainer=""
 pkglicense=""
 pkghomepage=""
 pkgdeps="musl"
-pkgtriggers="man"
+# pkgtriggers="man"
 # pkgprovides="lib$LIBNAME"
 
+prepare() {
+    patch -Np0 <"$filesdir/0001-example.patch"
+}
+
 build() {
-    meson setup build ${MESONFLAGS:-} \
-        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-        --buildtype=release --libdir=lib
+    meson setup build ${MESONFLAGS:-} \\
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \\
+        --libdir=lib --buildtype=release
     meson compile -C build
 }
 
