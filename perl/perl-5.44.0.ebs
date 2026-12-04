@@ -11,21 +11,21 @@ pkgdesc="Perl programming language"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-1.0-or-later"
 pkghomepage="https://www.perl.org"
-pkgdeps="musl"
+pkgdeps="musl,bzip2,zlib"
 pkgtriggers="man"
 
 build() {
-    sh Configure -des \
-        -D prefix=/usr \
-        -D vendorprefix=/usr \
-        -D useshrplib \
-        -D privlib=/usr/lib/perl5/$pkgver/core_perl \
-        -D archlib=/usr/lib/perl5/$pkgver/core_perl \
-        -D sitelib=/usr/lib/perl5/$pkgver/site_perl \
-        -D sitearch=/usr/lib/perl5/$pkgver/site_perl \
-        -D vendorlib=/usr/lib/perl5/$pkgver/vendor_perl \
-        -D vendorarch=/usr/lib/perl5/$pkgver/vendor_perl \
-        -Ud_eaccess
+    BUILD_ZLIB=True BUILD_BZIP2=0 \
+        sh Configure ${PERLCONFIGUREFLAGS:-} -de \
+        -Dprefix=/usr -Dvendorprefix=/usr -Duseshrplib \
+        -Dprivlib=/usr/lib/perl5/$pkgver/core_perl \
+        -Darchlib=/usr/lib/perl5/$pkgver/core_perl \
+        -Dsitelib=/usr/lib/perl5/$pkgver/site_perl \
+        -Dsitearch=/usr/lib/perl5/$pkgver/site_perl \
+        -Dvendorlib=/usr/lib/perl5/$pkgver/vendor_perl \
+        -Dvendorarch=/usr/lib/perl5/$pkgver/vendor_perl \
+        -Dman1dir=/usr/share/man/man1 -Dman3dir=/usr/share/man/man3 \
+        -Dpager="/usr/bin/less" -Ud_eaccess -Dosvers=7.3 -Dosname=linux
     make
 }
 
@@ -35,4 +35,14 @@ check() {
 
 package() {
     make install DESTDIR="$pkgdir"
+
+    find "$pkgdir/usr/lib" -type f -name "*.so*" -exec \
+        strip --strip-unneeded {} +
+    find "$pkgdir/usr/bin" -type f -exec sh -c '
+        for f do
+            case "$(head -c 4 "$f" 2>/dev/null)" in
+                "$(printf "\177ELF")") strip -s "$f" ;;
+            esac
+        done
+    ' _ {} +
 }
