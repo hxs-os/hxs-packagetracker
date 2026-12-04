@@ -1,0 +1,48 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=python
+pkgver=3.15.2
+pkgsrc=https://www.python.org/ftp/python/$pkgver/Python-$pkgver.tar.xz
+pkgchecksum=sha256:8b5536d280142ecf6cdfe15d12a21ba1c65e300bbf7b28a8d0cdb849575797de
+pkgdesc="Python programming language"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="PSF-2.0"
+pkghomepage="https://www.python.org"
+pkgdeps="musl,openssl,expat,libffi,zstd,sqlite3,zlib,xz,bzip2,libedit,ncurses"
+pkgtriggers="man"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --enable-shared --without-static-libpython \
+        --sysconfdir=/etc --localstatedir=/var --with-openssl=/usr \
+        --with-readline=editline
+    make
+}
+
+check() {
+    make test TESTOPTS="--timeout 120"
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+
+    strip -s "$pkgdir/usr/bin/python3.15"
+    find "$pkgdir/usr/lib" -type f -name "*.so*" -exec \
+        strip --strip-unneeded {} +
+
+    ln -sf python3 "$pkgdir/usr/bin/python"
+    cat <<EOF >"$pkgdir/usr/lib/python3.15/EXTERNALLY-MANAGED"
+[externally-managed]
+Error=this Python installation is managed by HxS.
+
+    install system-wide Python packages using 'xpt' and the HxS
+    package repositories.
+
+    if a package is unavailable or outdated, create a virtual environment with
+    'python -m venv /alpha/beta/gamma', or write an ebs(5) formula for the missing
+    package.
+EOF
+}
