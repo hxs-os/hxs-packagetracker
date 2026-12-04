@@ -618,6 +618,21 @@
     ]
   },
   {
+    "name": "gdbm",
+    "version": "1.26",
+    "homepage": "https://www.gnu.org.ua/software/gdbm/gdbm.html",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gdbm/gdbm-1.26.ebs",
+    "source": "https://ftp.gnu.org/gnu/gdbm/gdbm-1.26.tar.gz",
+    "summary": "GNU dbm",
+    "license": "GPL-3.0-or-later",
+    "license_ids": [
+      "GPL-3.0-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "gettext",
     "version": "1.0",
     "homepage": "https://www.gnu.org/software/gettext",
@@ -1818,10 +1833,10 @@
   },
   {
     "name": "python",
-    "version": "3.15.0",
+    "version": "3.15.2",
     "homepage": "https://www.python.org",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python/python-3.15.0.ebs",
-    "source": "https://www.python.org/ftp/python/3.15.0/Python-3.15.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python/python-3.15.2.ebs",
+    "source": "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz",
     "summary": "Python programming language",
     "license": "PSF-2.0",
     "license_ids": [
