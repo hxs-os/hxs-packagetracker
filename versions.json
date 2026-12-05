@@ -365,7 +365,7 @@
     "version": "1.22.6",
     "homepage": "https://www.gnu.org/software/ed/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ed/ed-1.22.6.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/e/ed/ed-1.22.6.tar.xz",
+    "source": "https://main.hxs.juanvel400.com/source/ed-1.22.6.tar.xz",
     "summary": "a line-oriented text editor",
     "license": "GPL-2.0-or-later",
     "license_ids": [
@@ -818,7 +818,7 @@
     "version": "0.3.0",
     "homepage": "https://sr.ht/~juanvel400/hxs-base",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.3.0.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/h/hxs-base/hxs-base-0.3.0.tar.gz",
+    "source": "https://main.hxs.juanvel400.com/source/hxs-base-0.3.0.tar.gz",
     "summary": "base files for an HxS system",
     "license": "BSD-3-Clause",
     "license_ids": [
@@ -848,7 +848,7 @@
     "version": "0.2.0",
     "homepage": "https://sr.ht/~juanvel400/hxsbootstrap",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxsbootstrap/hxsbootstrap-0.2.0.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/h/hxsbootstrap/hxsbootstrap-0.2.0.tar.xz",
+    "source": "https://main.hxs.juanvel400.com/source/hxsbootstrap-0.2.0.tar.xz",
     "summary": "a simple set of scripts to bootstrap an HxS system",
     "license": "BSD-3-Clause",
     "license_ids": [
@@ -1200,6 +1200,21 @@
     "license": "Libpng",
     "license_ids": [
       "Libpng"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "libpsl",
+    "version": "0.23.3",
+    "homepage": "https://rockdaboot.github.io/libpsl",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libpsl/libpsl-0.23.3.ebs",
+    "source": "https://github.com/rockdaboot/libpsl/releases/download/0.23.3/libpsl-0.23.3.tar.gz",
+    "summary": "C library for the Public Suffix List",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
     ],
     "maintainers": [
       "me@juanvel400.com"
@@ -1803,10 +1818,10 @@
   },
   {
     "name": "pkgconf",
-    "version": "3.0.8",
+    "version": "3.0.11",
     "homepage": "https://github.com/pkgconf/pkgconf",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pkgconf/pkgconf-3.0.8.ebs",
-    "source": "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.8/pkgconf-3.0.8.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pkgconf/pkgconf-3.0.11.ebs",
+    "source": "https://github.com/pkgconf/pkgconf/releases/download/pkgconf-3.0.11/pkgconf-3.0.11.tar.xz",
     "summary": "package compiler and linker metadata toolkit",
     "license": "pkgconf",
     "license_ids": [
@@ -2020,7 +2035,7 @@
     "version": "c546c3a",
     "homepage": "https://core.suckless.org/sbase/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sbase/sbase-c546c3a.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/s/sbase/sbase-c546c3a.tar.gz",
+    "source": "https://main.hxs.juanvel400.com/source/sbase-c546c3a.tar.gz",
     "summary": "collection of unix tools",
     "license": "MIT",
     "license_ids": [
@@ -2125,7 +2140,7 @@
     "version": "28c44b6",
     "homepage": "https://core.suckless.org/sinit/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sinit/sinit-28c44b6.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/s/sinit/sinit-28c44b6.tar.gz",
+    "source": "https://main.hxs.juanvel400.com/source/sinit-28c44b6.tar.gz",
     "summary": "suckless init",
     "license": "MIT",
     "license_ids": [
@@ -2305,7 +2320,7 @@
     "version": "e8249b4",
     "homepage": "https://core.suckless.org/ubase/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ubase/ubase-e8249b4.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/u/ubase/ubase-e8249b4.tar.gz",
+    "source": "https://main.hxs.juanvel400.com/source/ubase-e8249b4.tar.gz",
     "summary": "collection of unportable tools, similar in spirit to util-linux",
     "license": "MIT",
     "license_ids": [
