@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=ed
 pkgver=1.22.6
-pkgsrc=https://main.hxs.juanvel400.com/source/e/ed/ed-$pkgver.tar.xz
+pkgsrc=https://main.hxs.juanvel400.com/source/ed-$pkgver.tar.xz
 pkgchecksum=sha256:d993b4fcf6278b8265dd4883c592ac3b66707b43b3bc54edb7ff445a02ed981d
 pkgdesc="a line-oriented text editor"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"

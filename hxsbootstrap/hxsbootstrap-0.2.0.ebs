@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=hxsbootstrap
 pkgver=0.2.0
-pkgsrc=https://main.hxs.juanvel400.com/source/h/hxsbootstrap/hxsbootstrap-$pkgver.tar.xz
+pkgsrc=https://main.hxs.juanvel400.com/source/hxsbootstrap-$pkgver.tar.xz
 pkgchecksum=sha256:beefb26f018a92a7e14caa77b1c4770bffabf84695be8f2767776c9372fd0e54
 pkgdesc="a simple set of scripts to bootstrap an HxS system"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"

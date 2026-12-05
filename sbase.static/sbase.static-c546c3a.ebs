@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=sbase.static
 pkgver=c546c3a
-pkgsrc=https://main.hxs.juanvel400.com/source/s/sbase/sbase-$pkgver.tar.gz
+pkgsrc=https://main.hxs.juanvel400.com/source/sbase-$pkgver.tar.gz
 pkgchecksum=sha256:da9b7ce12c0e773c9885d52be118e94dd0075b4b2676bd9b536645351a4a6405
 pkgdesc="a static build of sbase, using the sbase-box multicall binary"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"

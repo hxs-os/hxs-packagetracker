@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=ubase
 pkgver=e8249b4
-pkgsrc=https://main.hxs.juanvel400.com/source/u/ubase/ubase-$pkgver.tar.gz
+pkgsrc=https://main.hxs.juanvel400.com/source/ubase-$pkgver.tar.gz
 pkgchecksum=sha256:32b21897cd6fe0ceeee731cbb10040e0b2285fa756a4fe5dd1572adb47ca4f62
 pkgdesc="collection of unportable tools, similar in spirit to util-linux"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"

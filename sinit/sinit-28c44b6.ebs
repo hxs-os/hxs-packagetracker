@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=sinit
 pkgver=28c44b6
-pkgsrc=https://main.hxs.juanvel400.com/source/s/sinit/sinit-$pkgver.tar.gz
+pkgsrc=https://main.hxs.juanvel400.com/source/sinit-$pkgver.tar.gz
 pkgchecksum=sha256:6797842bed5baf979c6cabe96b1af5a3eacdd4fe948c3075d601094f5081105d
 pkgdesc="suckless init"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"

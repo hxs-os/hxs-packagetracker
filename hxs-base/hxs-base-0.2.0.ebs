@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=hxs-base
 pkgver=0.2.0
-pkgsrc=https://main.hxs.juanvel400.com/source/h/hxs-base/hxs-base-$pkgver.tar.gz
+pkgsrc=https://main.hxs.juanvel400.com/source/hxs-base-$pkgver.tar.gz
 pkgchecksum=sha256:66c2a9191344468bc6a0bf1e4e5224325825f731942978365e92e4e2cfa1dd0d
 pkgdesc="base files for an HxS system"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
