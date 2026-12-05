@@ -1,0 +1,22 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=hxs-xpt-scripts
+pkgver=0.1.0
+pkgsrc=https://github.com/hxs-os/hxs-xpt-scripts/releases/download/v$pkgver/hxs-xpt-scripts-$pkgver.tar.xz
+pkgchecksum=sha256:f92518f90af53eab5a5b31c3bd85ed76c267d490520f6dcb3c941d578b3700cb
+pkgdesc="a set of scripts to use with xpt that do not fit in upstream"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://github.com/hxs-os/hxs-xpt-scripts"
+pkgtriggers="man"
+
+build() {
+    :
+}
+
+package() {
+    make install DESTDIR="$pkgdir" PREFIX="/usr"
+}
