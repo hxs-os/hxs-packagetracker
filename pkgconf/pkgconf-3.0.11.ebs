@@ -1,0 +1,34 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=pkgconf
+pkgver=3.0.11
+pkgsrc=https://github.com/pkgconf/pkgconf/releases/download/pkgconf-$pkgver/pkgconf-$pkgver.tar.xz
+pkgchecksum=sha256:d0cd841bc8e55b9da888106c00dc256d05b7d1d8e5a46f4be4eb4c5125bd2dc4
+pkgdesc="package compiler and linker metadata toolkit"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="pkgconf"
+pkghomepage="https://github.com/pkgconf/pkgconf"
+pkgprovides="pkg-config"
+pkgdeps="musl"
+pkgmakedeps="meson,ninja"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+
+    ln -sf pkgconf "$pkgdir/usr/bin/pkg-config"
+}

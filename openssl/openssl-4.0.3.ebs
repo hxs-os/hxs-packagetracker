@@ -13,6 +13,7 @@ pkglicense="Apache-2.0"
 pkghomepage="https://openssl-library.org/"
 pkgprovides="system:ssl"
 pkgdeps="musl,zlib"
+pkgmakedeps="perl"
 pkgtriggers="man"
 
 build() {

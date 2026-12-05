@@ -13,7 +13,6 @@ pkglicense="BSD-3-Clause"
 pkghomepage="https://git.sr.ht/~juanvel400/xpt"
 pkgdeps="musl,openssl,libarchive,zstd,sqlite3"
 pkgmakedeps="meson,ninja"
-pkgmakedeps="meson,samurai"
 pkgprovides="system:xpt,libxpt"
 pkgtriggers="man"
 
