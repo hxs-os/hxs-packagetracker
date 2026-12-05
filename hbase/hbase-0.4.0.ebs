@@ -13,6 +13,7 @@ pkglicense="BSD-3-Clause"
 pkghomepage="https://git.sr.ht/~juanvel400/hbase"
 pkgprovides="system:coreutils"
 pkgdeps="musl"
+pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 
 build() {

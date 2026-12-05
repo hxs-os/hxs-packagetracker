@@ -13,6 +13,7 @@ pkglicense="BSD-3-Clause"
 pkghomepage="https://sr.ht/~juanvel400/adam"
 pkgprovides="system:init"
 pkgdeps="musl"
+pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 
 build() {
