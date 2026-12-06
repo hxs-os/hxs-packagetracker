@@ -14,6 +14,7 @@ pkghomepage="https://www.gnu.org/software/gcc"
 pkgdeps="musl,gmp,mpfr,mpc,libisl,zlib,binutils"
 pkgprovides="cc"
 pkgtriggers="man,info"
+pkgprovides="libstdc++,libgcc,libatomic,libcc1"
 
 _triple="${TARGET_TRIPLE:-$(cc -dumpmachine)}"
 
@@ -45,6 +46,7 @@ build() {
 
 package() {
     make -C build install-strip DESTDIR="$pkgdir"
+
     ln -sf gcc "$pkgdir/usr/bin/cc"
     rm -f "$pkgdir/usr/share/info/dir"
 }

@@ -1,0 +1,34 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=git
+pkgver=2.56.1
+pkgsrc=https://www.kernel.org/pub/software/scm/git/git-$pkgver.tar.xz
+pkgchecksum=sha256:f0b0bf89264b9bd2e1c640363e7529643989da76281600473c50745cd34a607f
+pkgdesc="distributed version control system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-only"
+pkghomepage="https://git-scm.com/"
+pkgdeps="musl,zlib,curl,openssl,openssh,perl,python,expat,pcre2"
+pkgmakedeps="meson,ninja"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        -Dgitconfig=/etc/gitconfig -Dgit_gui=disabled -Dpython=enabled \
+        -Dpcre2=enabled -Dgitweb=disabled -Dgettext=disabled -Drust=disabled \
+        -Ddefault_editor=vi -Ddefault_pager=less --buildtype=release \
+        -Dperl=enabled -Dexpat=enabled
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}

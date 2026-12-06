@@ -15,7 +15,9 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-3.0-or-later"
 pkghomepage="https://www.gnu.org/software/binutils"
 pkgdeps="musl,zlib"
+pkgmakedeps="perl"
 pkgtriggers="man,info"
+pkgprovides="libctf,,libbfd,libsframe"
 
 _triple="${TARGET_TRIPLE:-$(cc -dumpmachine)}"
 
@@ -46,6 +48,7 @@ check() {
 
 package() {
     make install-strip DESTDIR="$pkgdir"
+
     rm -f "$pkgdir/usr/share/info/dir"
     rm -rf "$pkgdir/usr/${TARGET_TRIPLE:-${_triple}}"
 }

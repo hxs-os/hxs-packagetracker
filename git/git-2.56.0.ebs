@@ -19,7 +19,7 @@ build() {
     meson setup build ${MESONFLAGS:-} --prefix=/usr --sysconfdir=/etc -Dgitconfig=/etc/gitconfig -Dgit_gui=disabled \
         -Dpython=disabled -Dperl=disabled -Dpcre2=disabled -Dgitweb=disabled -Dgettext=disabled -Drust=disabled \
         -Dexpat=disabled -Ddefault_editor=vi -Ddefault_pager=less --buildtype=release
-    meson compile -C build ${MESON_COMPILE_FLAGS}
+    meson compile -C build
 }
 
 check() {
