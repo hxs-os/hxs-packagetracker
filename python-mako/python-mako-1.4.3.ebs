@@ -1,0 +1,23 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=python-mako
+pkgver=1.4.3
+pkgsrc=https://files.pythonhosted.org/packages/source/m/mako/mako-$pkgver.tar.gz
+pkgchecksum=sha256:cd6537fe88d5fec315c55c2f8529bc4ce7a9a352ad7db3eeaa6a66e2dd4ec37a
+pkgdesc="a template library written in python"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://pypi.org/project/mako/"
+pkgdeps="python"
+pkgmakedeps="python-wheel,python-setuptools"
+
+build() {
+    pip3 wheel -w dist --no-cache-dir --no-build-isolation --no-deps $PWD
+}
+
+package() {
+    pip3 install --no-index --no-deps --ignore-installed --no-compile --find-links dist --prefix=/usr --root "$pkgdir" Mako
+}
