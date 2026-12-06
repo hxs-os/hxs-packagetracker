@@ -1,0 +1,37 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=llvm
+pkgver=23.1.4
+pkgsrc=https://github.com/llvm/llvm-project/releases/download/llvmorg-$pkgver/llvm-project-$pkgver.src.tar.xz
+pkgchecksum=sha256:819ecf7351f1a66f76b2d701d8942faaf5faeb324cb90c9d5b090de142434bb2
+pkgdesc="the llvm compiler infrastructure"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="Apache-2.0 WITH LLVM-exception"
+pkghomepage="https://llvm.org/"
+pkgdeps="musl,libffi,zlib,zstd,ncurses,gcc,libedit"
+pkgmakedeps="cmake,ninja"
+pkgprovides="libllvm,libclang"
+
+_triple="${TARGET_TRIPLE:-$(cc -dumpmachine)}"
+
+build() {
+    cmake -S llvm -B build -G Ninja ${CMAKEFLAGS:-} \
+        -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_SKIP_INSTALL_RPATH=ON -DLLVM_BUILD_LLVM_DYLIB=ON \
+        -DLLVM_LINK_LLVM_DYLIB=ON -DLLVM_ENABLE_RTTI=ON \
+        -DLLVM_ENABLE_FFI=ON -DCLANG_DEFAULT_PIE_ON_LINUX=ON \
+        -DLLVM_INCLUDE_BENCHMARKS=OFF -DLLVM_TARGETS_TO_BUILD="${LLVM_BUILD_ARCH:-X86}" \
+        -DLLVM_ENABLE_PROJECTS="clang;lld" -DLLVM_ENABLE_LIBXML2=OFF \
+        -DCLANG_DEFAULT_LINKER=lld -DLLVM_DEFAULT_TARGET_TRIPLE="${_triple}" \
+        -DCLANG_DEFAULT_CXX_STDLIB="${LLVM_DEFAULT_CXX_STDLIB:-libstdc++}" \
+        -DLLVM_HOST_TRIPLE="${_triple}" -DLLVM_PARALLEL_COMPILE_JOBS="${LLVM_JOBS:-2}" \
+        -DLLVM_PARALLEL_LINK_JOBS="${LLVM_LINK_JOBS:-1}"
+    ninja -C build ${NINJAFLAGS:-}
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install build --strip
+}
