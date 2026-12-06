@@ -18,9 +18,9 @@ prepare() {
 }
 
 build() {
-     make hxs_defconfig
-     make
-     make modules
+    make hxs_defconfig
+    make
+    make modules
 }
 
 package() {
@@ -33,6 +33,6 @@ package() {
     install -m644 System.map "$pkgdir/boot/System.map-linux-$_kernelrelease"
     install -m644 .config "$pkgdir/boot/config-linux-$_kernelrelease"
 
-    MAKEFLAGS="${MAKEFLAGS:-} INSTALL_MOD_PATH=$pkgdir/usr" make modules_install
+    MAKEFLAGS="${MAKEFLAGS:-} INSTALL_MOD_PATH=$pkgdir/usr INSTALL_MOD_STRIP=1" make modules_install
     rm -f "$pkgdir/usr/lib/modules/$_kernelrelease/build"
 }

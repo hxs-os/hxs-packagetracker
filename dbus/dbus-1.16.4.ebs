@@ -1,0 +1,56 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=dbus
+pkgver=1.16.4
+pkgsrc=https://dbus.freedesktop.org/releases/dbus/dbus-$pkgver.tar.xz
+pkgchecksum=sha256:d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac
+pkgdesc="a message bus system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="AFL-2.1 OR GPL-2.0-or-later"
+pkghomepage="https://wiki.freedesktop.org/Software/dbus/"
+pkgdeps="musl,pcre2,glib"
+pkgmakedeps="meson,ninja"
+pkgprovides="libdbus"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release -Dselinux=disabled \
+        -Dsystemd=disabled
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+
+    mkdir -p "$pkgdir/etc/init.d"
+
+    cat <<'EOF' >"$pkgdir/etc/init.d/dbus"
+#!/sbin/openrc-run
+
+description="a message bus system"
+
+command="/usr/sbin/dbus-daemon"
+command_args="--system --nofork --nopidfile"
+command_background=true
+pidfile="/run/${RC_SVCNAME}.pid"
+
+depend() {
+    need localmount
+    before net
+}
+
+start_pre() {
+    checkpath --directory --mode 0755 /run/dbus
+}
+
+EOF
+    chmod +x "$pkgdir/etc/init.d/dbus"
+}
