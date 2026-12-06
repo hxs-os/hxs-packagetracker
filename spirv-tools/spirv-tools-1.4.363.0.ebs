@@ -1,0 +1,27 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=spirv-tools
+pkgver=1.4.363.0
+pkgsrc=https://github.com/KhronosGroup/SPIRV-Tools/archive/vulkan-sdk-$pkgver/SPIRV-Tools-vulkan-sdk-$pkgver.tar.gz
+pkgchecksum=sha256:e6c83a215538fbfd265ccf398d3877985055df1273dbed73912bd05307664688
+pkgdesc="utilities to process SPIR-V modules"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="Apache-2.0"
+pkghomepage="https://github.com/KhronosGroup/SPIRV-Tools"
+pkgdeps="musl,spirv-headers"
+pkgmakedeps="cmake,ninja"
+
+build() {
+    cmake -B build -G Ninja ${CMAKEFLAGS:-} \
+        -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release \
+        -DSPIRV_WERROR=OFF -DBUILD_SHARED_LIBS=ON \
+        -DSPIRV_TOOLS_BUILD_STATIC=OFF -DSPIRV-Headers_SOURCE_DIR=/usr
+    ninja -C build ${NINJAFLAGS:-}
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install build --strip
+}

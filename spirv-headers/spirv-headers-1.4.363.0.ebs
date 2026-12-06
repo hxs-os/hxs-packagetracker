@@ -1,0 +1,25 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=spirv-headers
+pkgver=1.4.363.0
+pkgsrc=https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-$pkgver.tar.gz
+pkgchecksum=sha256:5b3a0d099f5c7649e29c0938476c462e71d66ad89a0bde42fa1ba3eb476956c9
+pkgdesc="headers for the SPIR-V language"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LicenseRef-Khronos AND (LicenseRef-Public-Domain OR MIT) AND CC-BY-4.0"
+pkghomepage="https://github.com/KhronosGroup/SPIRV-Headers"
+pkgdeps="musl"
+pkgmakedeps="cmake,ninja"
+
+build() {
+    cmake -B build -G Ninja ${CMAKEFLAGS:-} \
+        -DCMAKE_INSTALL_PREFIX=/usr
+    ninja -C build ${NINJAFLAGS:-}
+}
+
+package() {
+    DESTDIR="$pkgdir" cmake --install build --strip
+}
