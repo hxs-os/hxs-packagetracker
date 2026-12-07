@@ -14,6 +14,9 @@ pkghomepage="https://github.com/KhronosGroup/SPIRV-Tools"
 pkgdeps="musl,spirv-headers"
 pkgmakedeps="cmake,ninja"
 
+# some packages have mismatches because of the versioning
+_pcver="2026.5.3"
+
 build() {
     cmake -B build -G Ninja ${CMAKEFLAGS:-} \
         -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release \
@@ -24,4 +27,10 @@ build() {
 
 package() {
     DESTDIR="$pkgdir" cmake --install build --strip
+
+    sed "s/^Version:.*/Version: $_pcver/g" "$pkgdir/usr/lib/pkgconfig/SPIRV-Tools.pc" >"$pkgdir/usr/lib/pkgconfig/SPIRV-Tools.pc.tmp"
+    sed "s/^Version:.*/Version: $_pcver/g" "$pkgdir/usr/lib/pkgconfig/SPIRV-Tools-shared.pc" >"$pkgdir/usr/lib/pkgconfig/SPIRV-Tools-shared.pc.tmp"
+
+    mv -f "$pkgdir/usr/lib/pkgconfig/SPIRV-Tools.pc.tmp" "$pkgdir/usr/lib/pkgconfig/SPIRV-Tools.pc"
+    mv -f "$pkgdir/usr/lib/pkgconfig/SPIRV-Tools-shared.pc.tmp" "$pkgdir/usr/lib/pkgconfig/SPIRV-Tools-shared.pc"
 }
