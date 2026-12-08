@@ -799,6 +799,21 @@
     ]
   },
   {
+    "name": "hicolor-icon-theme",
+    "version": "0.18",
+    "homepage": "https://wiki.freedesktop.org/Software/icon-theme/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hicolor-icon-theme/hicolor-icon-theme-0.18.ebs",
+    "source": "https://icon-theme.freedesktop.org/releases/hicolor-icon-theme-0.18.tar.xz",
+    "summary": "a default fallback theme for the icon theme specification",
+    "license": "GPL-2.0-or-later",
+    "license_ids": [
+      "GPL-2.0-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "htop",
     "version": "3.5.3",
     "homepage": "https://htop.dev/",
@@ -1005,6 +1020,36 @@
     "license_ids": [
       "GPL-3.0-or-later",
       "Less"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "libXau",
+    "version": "1.0.12",
+    "homepage": "https://www.x.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libXau/libXau-1.0.12.ebs",
+    "source": "https://xorg.freedesktop.org/archive/individual/lib/libXau-1.0.12.tar.xz",
+    "summary": "the X11 authorization protocol library",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "libXdmcp",
+    "version": "1.1.5",
+    "homepage": "https://www.x.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libXdmcp/libXdmcp-1.1.5.ebs",
+    "source": "https://xorg.freedesktop.org/archive/individual/lib/libXdmcp-1.1.5.tar.xz",
+    "summary": "the X display manager control protocol library",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
     ],
     "maintainers": [
       "me@juanvel400.com"
@@ -1258,6 +1303,21 @@
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libuv/libuv-1.53.0.ebs",
     "source": "https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0-dist.tar.gz",
     "summary": "a multi-platform support library with a focus on asynchronous I/O",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "libxcb",
+    "version": "1.17.0",
+    "homepage": "https://www.x.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libxcb/libxcb-1.17.0.ebs",
+    "source": "https://xorg.freedesktop.org/archive/individual/lib/libxcb-1.17.0.tar.xz",
+    "summary": "an interface to the X11 window protocol",
     "license": "MIT",
     "license_ids": [
       "MIT"
@@ -2503,6 +2563,21 @@
     ]
   },
   {
+    "name": "util-macros",
+    "version": "1.20.2",
+    "homepage": "https://www.x.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/util-macros/util-macros-1.20.2.ebs",
+    "source": "https://xorg.freedesktop.org/pub/individual/util/util-macros-1.20.2.tar.xz",
+    "summary": "a set of m4 macros used by Xorg packages",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "vim",
     "version": "9.2.1345",
     "homepage": "https://www.vim.org/",
@@ -2593,6 +2668,21 @@
     ]
   },
   {
+    "name": "xcb-proto",
+    "version": "1.17.0",
+    "homepage": "https://www.x.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xcb-proto/xcb-proto-1.17.0.ebs",
+    "source": "https://xorg.freedesktop.org/archive/individual/proto/xcb-proto-1.17.0.tar.xz",
+    "summary": "XML-XCB protocol descriptions used by libxcb",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "xkeyboard-config",
     "version": "2.49",
     "homepage": "https://xkeyboard-config.freedesktop.org/",
@@ -2602,6 +2692,24 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "xorgproto",
+    "version": "2026.1",
+    "homepage": "https://www.x.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xorgproto/xorgproto-2026.1.ebs",
+    "source": "https://xorg.freedesktop.org/archive/individual/proto/xorgproto-2026.1.tar.xz",
+    "summary": "C headers for Xorg",
+    "license": "MIT AND HPND AND SGI-B-2.0 AND BSD-2-Clause",
+    "license_ids": [
+      "MIT",
+      "HPND",
+      "SGI-B-2.0",
+      "BSD-2-Clause"
     ],
     "maintainers": [
       "me@juanvel400.com"
