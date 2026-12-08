@@ -1,0 +1,31 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libxcb
+pkgver=1.17.0
+pkgsrc=https://xorg.freedesktop.org/archive/individual/lib/libxcb-$pkgver.tar.xz
+pkgchecksum=sha256:599ebf9996710fea71622e6e184f3a8ad5b43d0e5fa8c4e407123c88a59a6d55
+pkgdesc="an interface to the X11 window protocol"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://www.x.org/"
+pkgdeps="musl,libXau,libXdmcp"
+pkgmakedeps="xcb-proto,xorgproto"
+pkgtriggers="man"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --without-doxygen
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
