@@ -1472,6 +1472,23 @@
     ]
   },
   {
+    "name": "mesa",
+    "version": "26.3.1",
+    "homepage": "https://mesa3d.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mesa/mesa-26.3.1.ebs",
+    "source": "https://archive.mesa3d.org/mesa-26.3.1.tar.xz",
+    "summary": "the mesa 3d graphics library",
+    "license": "MIT AND BSD-3-Clause AND SGI-B-2.0",
+    "license_ids": [
+      "MIT",
+      "BSD-3-Clause",
+      "SGI-B-2.0"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "meson",
     "version": "1.12.1",
     "homepage": "https://mesonbuild.com/",
