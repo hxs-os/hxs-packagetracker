@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libXdmcp
+pkgver=1.1.5
+pkgsrc=https://xorg.freedesktop.org/archive/individual/lib/libXdmcp-$pkgver.tar.xz
+pkgchecksum=sha256:d8a5222828c3adab70adf69a5583f1d32eb5ece04304f7f8392b6a353aa2228c
+pkgdesc="the X display manager control protocol library"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://www.x.org/"
+pkgdeps="musl"
+pkgmakedeps="xorgproto"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-docs
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
