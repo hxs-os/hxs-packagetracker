@@ -11,7 +11,7 @@ pkgdesc="utilities for user and group administration"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://github.com/shadow-maint/shadow"
-pkgdeps="musl"
+pkgdeps="musl,libxcrypt"
 pkgtriggers="man,sysusers"
 pkgprovides="triggers:sysusers"
 
@@ -27,16 +27,14 @@ prepare() {
 }
 
 build() {
-    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr \
-        --sysconfdir=/etc --disable-static \
-        --with-bcrypt --without-libbsd \
-        --disable-logind --libdir=/usr/lib \
-        --with-group-name-max-length=32 \
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-static --with-bcrypt --without-libbsd \
+        --disable-logind --libdir=/usr/lib --sbindir=/usr/sbin \
+        --with-group-name-max-length=32 --bindir=/usr/bin \
         --without-libpam --without-selinux \
-        --without-audit --without-acl \
-        --disable-rpath --bindir=/usr/bin \
-        --sbindir=/usr/sbin
-
+        --without-audit --without-acl --disable-rpath \
+        --with-yescrypt
     make
 }
 
@@ -89,4 +87,21 @@ for f in "$root"/usr/share/sysusers.d/*.conf; do
 done
 EOF
     chmod +x "$pkgdir/usr/share/xpt/triggers/sysusers"
+
+    mkdir -p "$pkgdir/etc/default"
+    cat <<'EOF' >"$pkgdir/etc/default/useradd"
+# default values for useradd(8)
+
+# default shell
+SHELL=/bin/sh
+
+# default home directory
+HOME=/home
+
+# skel directory
+SKEL=/etc/skel
+
+# create mail spool
+CREATE_MAIL_SPOOL=no
+EOF
 }
