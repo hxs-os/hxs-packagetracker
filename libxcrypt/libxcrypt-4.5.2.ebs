@@ -18,7 +18,8 @@ pkgtriggers="man"
 build() {
     ./configure ${CONFIGUREFLAGS:-} \
         --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-        --enable-year2038 --enable-hashes=strong --disable-failure-tokes
+        --enable-year2038 --enable-hashes=strong --disable-failure-tokens \
+        --disable-static
     make
 }
 
