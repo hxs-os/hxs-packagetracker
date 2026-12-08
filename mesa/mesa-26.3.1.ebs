@@ -1,0 +1,42 @@
+#!/bin/sh
+
+# currently only intel drivers are supported
+
+#ebs.formulae
+ebsver=1
+
+pkgname=mesa
+pkgver=26.3.1
+pkgsrc=https://archive.mesa3d.org/mesa-$pkgver.tar.xz
+pkgchecksum=sha256:4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961
+pkgdesc="the mesa 3d graphics library"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT AND BSD-3-Clause AND SGI-B-2.0"
+pkghomepage="https://mesa3d.org/"
+pkgdeps="musl,libdrm,wayland,expat,zlib,zstd,libdisplay-info,gcc"
+pkgmakedeps="wayland-protocols,meson,ninja,cmake,python-pyyaml,python-mako,llvm,python-packaging,spirv-tools,spirv-llvm-translator,python-markupsafe"
+pkgtriggers="man"
+pkgprovides="libegl,libgbm,libgles2,libgles1"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release -Dplatforms=wayland \
+        -Dgallium-drivers=iris,softpipe \
+        -Dvalgrind=disabled -Dlibunwind=disabled -Dzlib=enabled \
+        -Dzstd=enabled -Dvideo-codecs=all_free -Dspirv-tools=enabled \
+        -Dglvnd=disabled -Dperfetto=false -Dwrap_mode=nodownload \
+        -Dvulkan-drivers= -Dllvm=enabled -Dgbm=enabled \
+        -Degl=enabled -Dgles1=enabled -Dgles2=enabled \
+        -Dlmsensors=disabled -Ddisplay-info=enabled \
+        -Dglx=disabled
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}

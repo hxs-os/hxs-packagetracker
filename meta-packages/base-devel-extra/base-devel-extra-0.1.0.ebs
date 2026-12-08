@@ -1,0 +1,20 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=base-devel
+pkgver=0.1.0
+pkgdesc="a collection of extra packages built on base-devel"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="0BSD"
+pkghomepage="https://github.com/hxs-os/hxs-packagetracker"
+pkgdeps="base-devel,llvm,cmake,perl"
+
+build() {
+    :
+}
+
+package() {
+    :
+}
