@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=xcb-proto
+pkgver=1.17.0
+pkgsrc=https://xorg.freedesktop.org/archive/individual/proto/xcb-proto-$pkgver.tar.xz
+pkgchecksum=sha256:2c1bacd2110f4799f74de6ebb714b94cf6f80fb112316b1219480fd22562148c
+pkgdesc="XML-XCB protocol descriptions used by libxcb"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://www.x.org/"
+pkgdeps="musl"
+pkgmakedeps="python"
+pkgcheckdeps="libxml2"
+
+build() {
+    PYTHON=python3 ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
