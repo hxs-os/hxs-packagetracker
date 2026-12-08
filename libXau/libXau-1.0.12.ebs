@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libXau
+pkgver=1.0.12
+pkgsrc=https://xorg.freedesktop.org/archive/individual/lib/libXau-$pkgver.tar.xz
+pkgchecksum=sha256:74d0e4dfa3d39ad8939e99bda37f5967aba528211076828464d2777d477fc0fb
+pkgdesc="the X11 authorization protocol library"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://www.x.org/"
+pkgdeps="musl"
+pkgmakedeps="xorgproto"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-year2038
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
