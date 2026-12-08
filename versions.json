@@ -286,6 +286,22 @@
     ]
   },
   {
+    "name": "dbus",
+    "version": "1.16.4",
+    "homepage": "https://wiki.freedesktop.org/Software/dbus/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/dbus/dbus-1.16.4.ebs",
+    "source": "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.4.tar.xz",
+    "summary": "a message bus system",
+    "license": "AFL-2.1 OR GPL-2.0-or-later",
+    "license_ids": [
+      "AFL-2.1",
+      "GPL-2.0-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "dhcpcd",
     "version": "10.5.2",
     "homepage": "https://roy.marples.name/projects/dhcpcd",
@@ -649,10 +665,10 @@
   },
   {
     "name": "git",
-    "version": "2.56.0",
+    "version": "2.56.1",
     "homepage": "https://git-scm.com/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/git/git-2.56.0.ebs",
-    "source": "https://www.kernel.org/pub/software/scm/git/git-2.56.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/git/git-2.56.1.ebs",
+    "source": "https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz",
     "summary": "distributed version control system",
     "license": "GPL-2.0-only",
     "license_ids": [
@@ -1365,6 +1381,22 @@
     ]
   },
   {
+    "name": "llvm",
+    "version": "23.1.4",
+    "homepage": "https://llvm.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/llvm/llvm-23.1.4.ebs",
+    "source": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.4/llvm-project-23.1.4.src.tar.xz",
+    "summary": "the llvm compiler infrastructure",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "license_ids": [
+      "Apache-2.0",
+      "LLVM-exception"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "lua",
     "version": "5.5.1",
     "homepage": "https://lua.org/",
@@ -1907,6 +1939,36 @@
     ]
   },
   {
+    "name": "python-mako",
+    "version": "1.4.3",
+    "homepage": "https://pypi.org/project/mako/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-mako/python-mako-1.4.3.ebs",
+    "source": "https://files.pythonhosted.org/packages/source/m/mako/mako-1.4.3.tar.gz",
+    "summary": "a template library written in python",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "python-markupsafe",
+    "version": "3.0.4",
+    "homepage": "https://pypi.org/project/MarkupSafe/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-markupsafe/python-markupsafe-3.0.4.ebs",
+    "source": "https://files.pythonhosted.org/packages/source/m/markupsafe/markupsafe-3.0.4.tar.gz",
+    "summary": "safely add untrusted strings to HTML/XML markup",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "python-packaging",
     "version": "26.3",
     "homepage": "https://pypi.org/project/packaging/",
@@ -1917,6 +1979,21 @@
     "license_ids": [
       "Apache-2.0",
       "BSD-2-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "python-pyyaml",
+    "version": "6.0.4",
+    "homepage": "https://pypi.org/project/PyYAML/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-pyyaml/python-pyyaml-6.0.4.ebs",
+    "source": "https://files.pythonhosted.org/packages/source/p/pyyaml/pyyaml-6.0.4.tar.gz",
+    "summary": "yaml parser and emitter for python",
+    "license": "MIT",
+    "license_ids": [
+      "MIT"
     ],
     "maintainers": [
       "me@juanvel400.com"
@@ -2145,6 +2222,54 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "spirv-headers",
+    "version": "1.4.363.0",
+    "homepage": "https://github.com/KhronosGroup/SPIRV-Headers",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-headers/spirv-headers-1.4.363.0.ebs",
+    "source": "https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz",
+    "summary": "headers for the SPIR-V language",
+    "license": "LicenseRef-Khronos AND (LicenseRef-Public-Domain OR MIT) AND CC-BY-4.0",
+    "license_ids": [
+      "LicenseRef-Khronos",
+      "LicenseRef-Public-Domain",
+      "MIT",
+      "CC-BY-4.0"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "spirv-llvm-translator",
+    "version": "23.1.2",
+    "homepage": "https://github.com/KhronosGroup/SPIRV-Tools",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-llvm-translator/spirv-llvm-translator-23.1.2.ebs",
+    "source": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/v23.1.2/SPIRV-LLVM-Translator-23.1.2.tar.gz",
+    "summary": "a bi-directional translation library between LLVM IR and SPIR-V",
+    "license": "NCSA",
+    "license_ids": [
+      "NCSA"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "spirv-tools",
+    "version": "1.4.363.0",
+    "homepage": "https://github.com/KhronosGroup/SPIRV-Tools",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-tools/spirv-tools-1.4.363.0.ebs",
+    "source": "https://github.com/KhronosGroup/SPIRV-Tools/archive/vulkan-sdk-1.4.363.0/SPIRV-Tools-vulkan-sdk-1.4.363.0.tar.gz",
+    "summary": "utilities to process SPIR-V modules",
+    "license": "Apache-2.0",
+    "license_ids": [
+      "Apache-2.0"
     ],
     "maintainers": [
       "me@juanvel400.com"
