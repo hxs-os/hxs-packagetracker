@@ -1,0 +1,22 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=util-macros
+pkgver=1.20.2
+pkgsrc=https://xorg.freedesktop.org/pub/individual/util/util-macros-$pkgver.tar.xz
+pkgchecksum=sha256:9ac269eba24f672d7d7b3574e4be5f333d13f04a7712303b1821b2a51ac82e8e
+pkgdesc="a set of m4 macros used by Xorg packages"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://www.x.org/"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+}
