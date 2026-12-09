@@ -11,7 +11,7 @@ pkgdesc="utilities for user and group administration"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
 pkghomepage="https://github.com/shadow-maint/shadow"
-pkgdeps="musl,libxcrypt"
+pkgdeps="musl"
 pkgtriggers="man,sysusers"
 pkgprovides="triggers:sysusers"
 
@@ -33,8 +33,7 @@ build() {
         --disable-logind --libdir=/usr/lib --sbindir=/usr/sbin \
         --with-group-name-max-length=32 --bindir=/usr/bin \
         --without-libpam --without-selinux \
-        --without-audit --without-acl --disable-rpath \
-        --with-yescrypt
+        --without-audit --without-acl --disable-rpath
     make
 }
 
