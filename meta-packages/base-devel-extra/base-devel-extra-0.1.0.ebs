@@ -3,7 +3,7 @@
 #ebs.formulae
 ebsver=1
 
-pkgname=base-devel
+pkgname=base-devel-extra
 pkgver=0.1.0
 pkgdesc="a collection of extra packages built on base-devel"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
