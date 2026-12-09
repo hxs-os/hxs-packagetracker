@@ -846,10 +846,10 @@
   },
   {
     "name": "hxs-base",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "homepage": "https://sr.ht/~juanvel400/hxs-base",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.3.0.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/hxs-base-0.3.0.tar.gz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.4.0.ebs",
+    "source": "https://github.com/hxs-os/hxs-base/releases/download/v0.4.0/hxs-base-0.4.0.tar.gz",
     "summary": "base files for an HxS system",
     "license": "BSD-3-Clause",
     "license_ids": [
