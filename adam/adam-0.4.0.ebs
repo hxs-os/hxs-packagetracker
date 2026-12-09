@@ -4,9 +4,9 @@
 ebsver=1
 
 pkgname=adam
-pkgver=0.3.0
+pkgver=0.4.0
 pkgsrc=https://dl.juanvel400.com/adam/adam-$pkgver.tar.xz
-pkgchecksum=sha256:82a51115ccd01cc644c0f13ccb58dadadee016c27148ddef3334431589ae5803
+pkgchecksum=sha256:44f1e46f0571552155a515f81b26553475e1c735d9cbb2868fca22f5533d1096
 pkgdesc="a tiny PID 1 implementation"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
