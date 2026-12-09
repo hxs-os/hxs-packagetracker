@@ -57,6 +57,6 @@ The `scripts/` directory contains `python3` scripts used to:
 
 ## License
 
-Formulae and Scripts are licensed under [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](LICENSE).
+Formulae and Scripts are licensed under [BSD-3-Clause](https://spdx.org/licenses/BSD-3-Clause.html), see [LICENSE](./LICENSE).
 
 Patches are subject to the licensing terms of their respective projects, or BSD-3-Clause as a default.

@@ -1,0 +1,22 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=hxs-base
+pkgver=0.4.0
+pkgsrc=https://github.com/hxs-os/hxs-base/releases/download/v$pkgver/hxs-base-$pkgver.tar.gz
+pkgchecksum=sha256:1b10719ff1a8677d659fac33da2cdffff75bb4ffa9c2bc55ff6852a2d41c8311
+pkgdesc="base files for an HxS system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/hxs-base"
+pkgprovides="triggers:shells,filesystem"
+
+build() {
+    :
+}
+
+package() {
+    make install DESTDIR="$pkgdir" prefix=/usr sysconfdir=/etc
+}
