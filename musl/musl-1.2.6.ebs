@@ -16,6 +16,7 @@ pkgprovides="system:libc"
 prepare() {
     patch -Np1 <"$filesdir/cve-2026-40200.patch"
     patch -Np1 <"$filesdir/cve-2026-6042.patch"
+    patch -Np1 <"$filesdir/cve-2026-107891.patch"
 }
 
 build() {
