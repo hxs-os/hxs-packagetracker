@@ -15,11 +15,14 @@ pkgdeps="kmod"
 
 prepare() {
     cp "$filesdir/config-$pkgver-hxs" "arch/x86/configs/hxs_defconfig"
+    make hxs_defconfig
 }
 
 build() {
-    make hxs_defconfig
-    make
+    SOURCE_DATE_EPOCH=1794787200 KBUILD_BUILD_VERSION=1 \
+        KBUILD_BUILD_TIMESTAMP="2026-11-16 00:00:00 UTC" \
+        KBUILD_BUILD_USER="hxs" KBUILD_BUILD_HOST="builder" \
+        make
     make modules
 }
 
