@@ -1327,21 +1327,6 @@
     ]
   },
   {
-    "name": "libxcrypt",
-    "version": "4.5.2",
-    "homepage": "https://github.com/besser82/libxcrypt",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libxcrypt/libxcrypt-4.5.2.ebs",
-    "source": "https://github.com/besser82/libxcrypt/releases/download/v4.5.2/libxcrypt-4.5.2.tar.xz",
-    "summary": "a modern library for one-way hashing of passwords",
-    "license": "LGPL-2.1-or-later",
-    "license_ids": [
-      "LGPL-2.1-or-later"
-    ],
-    "maintainers": [
-      "me@juanvel400.com"
-    ]
-  },
-  {
     "name": "libxkbcommon",
     "version": "1.13.2",
     "homepage": "https://xkbcommon.org/",
