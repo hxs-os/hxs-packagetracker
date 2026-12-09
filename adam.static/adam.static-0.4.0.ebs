@@ -1,0 +1,26 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=adam.static
+pkgver=0.4.0
+pkgsrc=https://dl.juanvel400.com/adam/adam-$pkgver.tar.xz
+pkgchecksum=sha256:44f1e46f0571552155a515f81b26553475e1c735d9cbb2868fca22f5533d1096
+pkgdesc="a static build of adam"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/adam"
+pkgprovides="system:init,adam"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release -Dstatic=true --libdir=lib
+    meson compile -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}
