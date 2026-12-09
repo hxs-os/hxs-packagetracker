@@ -1,10 +1,10 @@
 [
   {
     "name": "adam",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "homepage": "https://sr.ht/~juanvel400/adam",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/adam/adam-0.3.0.ebs",
-    "source": "https://dl.juanvel400.com/adam/adam-0.3.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/adam/adam-0.4.0.ebs",
+    "source": "https://dl.juanvel400.com/adam/adam-0.4.0.tar.xz",
     "summary": "a tiny PID 1 implementation",
     "license": "BSD-3-Clause",
     "license_ids": [
