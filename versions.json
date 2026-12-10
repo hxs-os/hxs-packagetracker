@@ -1806,10 +1806,10 @@
   },
   {
     "name": "openssl",
-    "version": "4.0.3",
+    "version": "4.1.1",
     "homepage": "https://openssl-library.org/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openssl/openssl-4.0.3.ebs",
-    "source": "https://github.com/openssl/openssl/releases/download/openssl-4.0.3/openssl-4.0.3.tar.gz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openssl/openssl-4.1.1.ebs",
+    "source": "https://github.com/openssl/openssl/releases/download/openssl-4.1.1/openssl-4.1.1.tar.gz",
     "summary": "robust, commercial-grade, full-featured, TLS toolkit",
     "license": "Apache-2.0",
     "license_ids": [
