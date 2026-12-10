@@ -1,0 +1,32 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=openssl
+pkgver=4.1.1
+pkgsrc=https://github.com/openssl/openssl/releases/download/openssl-$pkgver/openssl-$pkgver.tar.gz
+pkgchecksum=sha256:cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62
+pkgdesc="robust, commercial-grade, full-featured, TLS toolkit"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="Apache-2.0"
+pkghomepage="https://openssl-library.org/"
+pkgprovides="system:ssl"
+pkgdeps="musl,zlib"
+pkgmakedeps="perl"
+pkgtriggers="man"
+
+build() {
+    perl ./Configure ${SSLCONFIGUREFLAGS:-} \
+		--prefix=/usr --openssldir=/etc/ssl \
+		--libdir=lib shared zlib-dynamic
+    make
+}
+
+check() {
+    make test
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+}

@@ -19,9 +19,7 @@ prepare() {
     find man -name Makefile.in -exec sed -i 's/getspnam\.3 / /' {} \;
     find man -name Makefile.in -exec sed -i 's/passwd\.5 / /' {} \;
 
-    sed -e 's|^#ISSUE_FILE.*|ISSUE_FILE /etc/issue|' \
-        -e 's|^MAIL_CHECK_ENAB.*|#MAIL_CHECK_ENAB yes|' \
-        etc/login.defs >etc/login.defs.tmp
+    sed 's|^MAIL_CHECK_ENAB.*|#MAIL_CHECK_ENAB yes|' etc/login.defs >etc/login.defs.tmp
 
     mv etc/login.defs.tmp etc/login.defs
 }
