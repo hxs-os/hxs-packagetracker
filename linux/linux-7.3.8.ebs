@@ -1,0 +1,42 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=linux
+pkgver=7.3.8
+pkgsrc=https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-$pkgver.tar.xz
+pkgchecksum=sha256:92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec
+pkgdesc="A monolithic Unix-like kernel"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-only WITH Linux-syscall-note"
+pkghomepage="https://www.kernel.org"
+pkgmakedeps="bc,flex,bison,perl"
+pkgdeps="kmod"
+
+prepare() {
+    cp "$filesdir/config-$pkgver-hxs" "arch/x86/configs/hxs_defconfig"
+}
+
+build() {
+    make hxs_defconfig
+    SOURCE_DATE_EPOCH=1794787200 KBUILD_BUILD_VERSION=1 \
+        KBUILD_BUILD_TIMESTAMP="2026-11-16 00:00:00 UTC" \
+        KBUILD_BUILD_USER="hxs" KBUILD_BUILD_HOST="builder" \
+        make
+    make modules
+}
+
+package() {
+    _kernelrelease=$(make -s kernelrelease)
+
+    install -d "$pkgdir/boot" \
+        "$pkgdir/usr/lib/modules/$_kernelrelease"
+
+    install -m644 "arch/x86/boot/bzImage" "$pkgdir/boot/vmlinuz-linux-$_kernelrelease"
+    install -m644 System.map "$pkgdir/boot/System.map-linux-$_kernelrelease"
+    install -m644 .config "$pkgdir/boot/config-linux-$_kernelrelease"
+
+    MAKEFLAGS="${MAKEFLAGS:-} INSTALL_MOD_PATH=$pkgdir/usr INSTALL_MOD_STRIP=1" make modules_install
+    rm -f "$pkgdir/usr/lib/modules/$_kernelrelease/build"
+}

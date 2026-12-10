@@ -17,7 +17,7 @@ pkghomepage="https://www.gnu.org/software/binutils"
 pkgdeps="musl,zlib"
 pkgmakedeps="perl"
 pkgtriggers="man,info"
-pkgprovides="libctf,,libbfd,libsframe"
+pkgprovides="libctf,libbfd,libsframe"
 
 _triple="${TARGET_TRIPLE:-$(cc -dumpmachine)}"
 

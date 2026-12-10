@@ -1,0 +1,23 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=linux-headers
+pkgver=7.3.8
+pkgsrc=https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-$pkgver.tar.xz
+pkgchecksum=sha256:92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec
+pkgdesc="headers for linux kernel interfaces"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-only WITH Linux-syscall-note"
+pkghomepage="https://kernel.org"
+
+build() {
+    make headers
+}
+
+package() {
+    find usr/include -type f ! -name '*.h' -delete
+    mkdir -p "$pkgdir/usr"
+    cp -rv usr/include "$pkgdir/usr"
+}
