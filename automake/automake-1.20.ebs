@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=automake
+pkgver=1.20
+pkgsrc=https://ftp.gnu.org/gnu/automake/automake-$pkgver.tar.xz
+pkgchecksum=sha256:f6f34dad4cbe395715762b0710f7c511e39bd5cf777e6b95818ccbecf7714248
+pkgdesc="m4 macros to generate Makefile.in files"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-3.0-or-later"
+pkghomepage="https://www.gnu.org/software/automake"
+pkgdeps="musl,m4,perl"
+pkgmakedeps="autoconf"
+pkgtriggers="man,info"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+    rm -f "$pkgdir/usr/share/info/dir"
+}
