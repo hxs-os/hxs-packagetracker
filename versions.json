@@ -2594,10 +2594,10 @@
   },
   {
     "name": "vim",
-    "version": "9.2.1345",
+    "version": "9.2.1514",
     "homepage": "https://www.vim.org/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/vim/vim-9.2.1345.ebs",
-    "source": "https://github.com/vim/vim/archive/refs/tags/v9.2.1345.tar.gz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/vim/vim-9.2.1514.ebs",
+    "source": "https://github.com/vim/vim/archive/refs/tags/v9.2.1514.tar.gz",
     "summary": "vi improved",
     "license": "Vim",
     "license_ids": [
