@@ -61,10 +61,10 @@
   },
   {
     "name": "automake",
-    "version": "1.19",
+    "version": "1.20",
     "homepage": "https://www.gnu.org/software/automake",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/automake/automake-1.19.ebs",
-    "source": "https://ftp.gnu.org/gnu/automake/automake-1.19.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/automake/automake-1.20.ebs",
+    "source": "https://ftp.gnu.org/gnu/automake/automake-1.20.tar.xz",
     "summary": "m4 macros to generate Makefile.in files",
     "license": "GPL-3.0-or-later",
     "license_ids": [
@@ -181,10 +181,10 @@
   },
   {
     "name": "ca-certificates",
-    "version": "2026.09.25",
+    "version": "2026.12.03",
     "homepage": "https://curl.se/docs/caextract.html",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ca-certificates/ca-certificates-2026.09.25.ebs",
-    "source": "https://curl.se/ca/cacert-2026-09-25.pem",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ca-certificates/ca-certificates-2026.12.03.ebs",
+    "source": "https://curl.se/ca/cacert-2026-12-03.pem",
     "summary": "Mozilla CA certificate bundle",
     "license": "MPL-2.0",
     "license_ids": [
