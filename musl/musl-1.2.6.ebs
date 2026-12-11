@@ -1,5 +1,11 @@
 #!/bin/sh
 
+# this formula includes patches for
+#
+# CVE-2026-40200
+# CVE-2026-6042
+# CVE-2026-107891
+
 #ebs.formulae
 ebsver=1
 

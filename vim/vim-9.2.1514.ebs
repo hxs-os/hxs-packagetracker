@@ -1,0 +1,34 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=vim
+pkgver=9.2.1514
+pkgsrc=https://github.com/vim/vim/archive/refs/tags/v$pkgver.tar.gz
+pkgchecksum=sha256:64e9ac6cd9e3901dd52580ea813cb6e3ff4ae4ecb8eec02a291425777fac0a6b
+pkgdesc="vi improved"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="Vim"
+pkghomepage="https://www.vim.org/"
+pkgdeps="musl,ncurses"
+pkgtriggers="man"
+
+prepare() {
+    echo "#define SYS_VIMRC_FILE \"/etc/vimrc\"" >>src/feature.h
+}
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-year2038 --disable-selinux
+    make
+}
+
+check() {
+    make test
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
