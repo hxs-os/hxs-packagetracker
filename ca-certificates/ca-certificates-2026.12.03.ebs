@@ -1,0 +1,27 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=ca-certificates
+pkgver=2026.12.03
+pkgsrc=https://curl.se/ca/cacert-2026-12-03.pem
+pkgsrcformat=raw
+pkgchecksum=sha256:e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12
+pkgdesc="Mozilla CA certificate bundle"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MPL-2.0"
+pkghomepage="https://curl.se/docs/caextract.html"
+pkgprovides="ssl-certificates"
+
+build() {
+    :
+}
+
+package() {
+    install -Dm644 \
+        "$(basename "${pkgsrc:-cacert.pem}")" \
+        "$pkgdir/etc/ssl/certs/ca-certificates.crt"
+
+    ln -sf "certs/ca-certificates.crt" "$pkgdir/etc/ssl/cert.pem"
+}
