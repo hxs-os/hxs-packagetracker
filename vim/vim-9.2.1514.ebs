@@ -30,5 +30,7 @@ check() {
 }
 
 package() {
-    make install-strip DESTDIR="$pkgdir"
+    make install DESTDIR="$pkgdir"
+
+	strip -s "$pkgdir/usr/bin/vim" "$pkgdir/usr/bin/xxd"
 }
