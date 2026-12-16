@@ -1,0 +1,22 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=man-pages-posix
+pkgver=2017-a
+pkgsrc=https://www.kernel.org/pub/linux/docs/man-pages/man-pages-posix/man-pages-posix-$pkgver.tar.xz
+pkgchecksum=sha256:ce67bb25b5048b20dad772e405a83f4bc70faf051afa289361c81f9660318bc3
+pkgdesc="POSIX.1-2017 manual pages"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LicenseRef-POSIX"
+pkghomepage="https://pubs.opengroup.org/onlinepubs/9699919799/"
+pkgtriggers="man"
+
+build() {
+    :
+}
+
+package() {
+    make install DESTDIR="$pkgdir" prefix=/usr
+}
