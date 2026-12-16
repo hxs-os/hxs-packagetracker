@@ -2002,10 +2002,10 @@
   },
   {
     "name": "python",
-    "version": "3.15.2",
+    "version": "3.15.3",
     "homepage": "https://www.python.org",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python/python-3.15.2.ebs",
-    "source": "https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python/python-3.15.3.ebs",
+    "source": "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz",
     "summary": "Python programming language",
     "license": "PSF-2.0",
     "license_ids": [
