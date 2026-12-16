@@ -38,7 +38,8 @@ build() {
         --disable-symvers --enable-libstdcxx-time \
         --build="${BUILD_TRIPLE:-${_triple}}" \
         --host="${HOST_TRIPLE:-${_triple}}" \
-        --target="${TARGET_TRIPLE:-${_triple}}"
+        --target="${TARGET_TRIPLE:-${_triple}}" \
+        ${CONFIGUREFLAGS_SFX:-}
     make || return 1
     cd .. || return 1
 }

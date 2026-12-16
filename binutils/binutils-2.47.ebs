@@ -27,18 +27,17 @@ prepare() {
 }
 
 build() {
-
     mkdir build
     cd build || return 1
 
     ../configure ${CONFIGUREFLAGS:-} \
-        --prefix=/usr --enable-static \
-        --disable-rpath --enable-year2038 \
-        --with-system-zlib --disable-werror \
+        --prefix=/usr --enable-static -disable-rpath \
+        --enable-year2038 --with-system-zlib --disable-werror \
         --with-system-getopt --enable-shared \
         --build="${BUILD_TRIPLE:-${_triple}}" \
         --host="${HOST_TRIPLE:-${_triple}}" \
-        --target="${TARGET_TRIPLE:-${_triple}}"
+        --target="${TARGET_TRIPLE:-${_triple}}" \
+        ${CONFIGUREFLAGS_SFX:-}
     make
 }
 
