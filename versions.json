@@ -1532,6 +1532,21 @@
     ]
   },
   {
+    "name": "man-pages-posix",
+    "version": "2017-a",
+    "homepage": "https://pubs.opengroup.org/onlinepubs/9699919799/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/man-pages-posix/man-pages-posix-2017-a.ebs",
+    "source": "https://www.kernel.org/pub/linux/docs/man-pages/man-pages-posix/man-pages-posix-2017-a.tar.xz",
+    "summary": "POSIX.1-2017 manual pages",
+    "license": "LicenseRef-POSIX",
+    "license_ids": [
+      "LicenseRef-POSIX"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "mandoc",
     "version": "1.14.6",
     "homepage": "https://mandoc.bsd.lv/",
