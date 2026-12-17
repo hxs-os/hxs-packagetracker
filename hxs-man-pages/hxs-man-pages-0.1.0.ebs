@@ -1,0 +1,22 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=hxs-man-pages
+pkgver=0.1.0
+pkgsrc=https://github.com/hxs-os/hxs-man-pages/releases/download/v$pkgver/hxs-man-pages-$pkgver.tar.xz
+pkgchecksum=sha256:040a3eae84a605a8bf0f373be156b7d757f069b6014878d1a02918fd3e2c7c9f
+pkgdesc="reference documentation for HxS systems"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://github.com/hxs-os/hxs-man-pages"
+pkgtriggers="man"
+
+build() {
+    :
+}
+
+package() {
+    make install DESTDIR="$pkgdir" prefix="/usr"
+}
