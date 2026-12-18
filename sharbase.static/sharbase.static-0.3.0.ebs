@@ -1,0 +1,29 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=sharbase.static
+pkgver=0.3.0
+pkgsrc=https://dl.juanvel400.com/sharbase/sharbase-$pkgver.tar.xz
+pkgchecksum=sha256:289c2f7603262881d458c6e5f57e3dd876bb96bbb42c70c77c60848d522199b1
+pkgdesc="a static build of sharbase"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/sharbase"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release -Dstatic=true
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}

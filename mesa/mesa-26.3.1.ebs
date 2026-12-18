@@ -22,14 +22,13 @@ build() {
     meson setup build ${MESONFLAGS:-} \
         --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
         --libdir=lib --buildtype=release -Dplatforms=wayland \
-        -Dgallium-drivers=iris,softpipe \
+        -Dgallium-drivers=iris,softpipe -Dglx=disabled \
         -Dvalgrind=disabled -Dlibunwind=disabled -Dzlib=enabled \
         -Dzstd=enabled -Dvideo-codecs=all_free -Dspirv-tools=enabled \
         -Dglvnd=disabled -Dperfetto=false -Dwrap_mode=nodownload \
         -Dvulkan-drivers= -Dllvm=enabled -Dgbm=enabled \
         -Degl=enabled -Dgles1=enabled -Dgles2=enabled \
-        -Dlmsensors=disabled -Ddisplay-info=enabled \
-        -Dglx=disabled
+        -Dlmsensors=disabled -Ddisplay-info=enabled
     meson compile -C build
 }
 
