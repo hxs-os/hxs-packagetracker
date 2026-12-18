@@ -1,0 +1,22 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=hxsbootstrap
+pkgver=0.3.0
+pkgsrc=https://main.hxs.juanvel400.com/source/hxsbootstrap-$pkgver.tar.xz
+pkgchecksum=sha256:b65d23c9af9f9ff09163d40bed6e627606391bae1c5a7c5410a5adcef8a265d4
+pkgdesc="a simple set of scripts to bootstrap an HxS system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/hxsbootstrap"
+pkgtriggers="man"
+
+build() {
+    :
+}
+
+package() {
+    make install DESTDIR="$pkgdir" PREFIX=/usr
+}
