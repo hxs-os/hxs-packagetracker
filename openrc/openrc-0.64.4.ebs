@@ -1,0 +1,42 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=openrc
+pkgver=0.64.4
+pkgsrc=https://github.com/OpenRC/openrc/archive/$pkgver/openrc-$pkgver.tar.gz
+pkgchecksum=sha256:98248166607003d06ecb8d323d2f2da3e29d90fad39b1ffa4799a9e3eb87205c
+pkgdesc="the OpenRC init system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-2-Clause"
+pkghomepage="https://github.com/OpenRC/openrc"
+pkgdeps="musl,libcap"
+pkgmakedeps="meson,ninja"
+pkgtriggers="man"
+pkgprovides="librc,libeinfo"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release --bindir=/usr/bin \
+        --sbindir=/usr/sbin -Dbranding=\"HxS\" -Dshell=/bin/sh \
+        -Dselinux=disabled -Dsysvinit=true -Dpam=false \
+        -Daudit=disabled
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+
+    rm -f "$pkgdir/usr/sbin/init" "$pkgdir/usr/sbin/halt" \
+        "$pkgdir/usr/sbin/poweroff" "$pkgdir/usr/sbin/shutdown" \
+        "$pkgdir/usr/sbin/reboot" "$pkgdir/usr/sbin/openrc-init" \
+        "$pkgdir/etc/conf.d/agetty" "$pkgdir"/etc/init.d/agetty* \
+        "$pkgdir"/etc/runlevels/default/agetty* \
+        "$pkgdir/usr/share/man/man8/openrc-init.8"
+}
