@@ -921,10 +921,10 @@
   },
   {
     "name": "hxsbootstrap",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "homepage": "https://sr.ht/~juanvel400/hxsbootstrap",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxsbootstrap/hxsbootstrap-0.2.0.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/hxsbootstrap-0.2.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxsbootstrap/hxsbootstrap-0.3.0.ebs",
+    "source": "https://main.hxs.juanvel400.com/source/hxsbootstrap-0.3.0.tar.xz",
     "summary": "a simple set of scripts to bootstrap an HxS system",
     "license": "BSD-3-Clause",
     "license_ids": [
