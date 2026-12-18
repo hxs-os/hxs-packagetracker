@@ -876,10 +876,10 @@
   },
   {
     "name": "hxs-base",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "homepage": "https://sr.ht/~juanvel400/hxs-base",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.4.0.ebs",
-    "source": "https://github.com/hxs-os/hxs-base/releases/download/v0.4.0/hxs-base-0.4.0.tar.gz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.4.1.ebs",
+    "source": "https://github.com/hxs-os/hxs-base/releases/download/v0.4.1/hxs-base-0.4.1.tar.gz",
     "summary": "base files for an HxS system",
     "license": "BSD-3-Clause",
     "license_ids": [
@@ -2337,7 +2337,7 @@
   {
     "name": "shush",
     "version": "0.2.0",
-    "homepage": "https://git.sr.ht/~juanvel400/shush",
+    "homepage": "https://sr.ht/~juanvel400/shush",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/shush/shush-0.2.0.ebs",
     "source": "https://dl.juanvel400.com/shush/shush-0.2.0.tar.xz",
     "summary": "a minimal POSIX sh implementation",
@@ -2793,7 +2793,7 @@
   {
     "name": "xpt",
     "version": "0.14.1",
-    "homepage": "https://git.sr.ht/~juanvel400/xpt",
+    "homepage": "https://sr.ht/~juanvel400/xpt",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt/xpt-0.14.1.ebs",
     "source": "https://dl.juanvel400.com/xpt/xpt-0.14.1.tar.xz",
     "summary": "the xpt package-management suite",
