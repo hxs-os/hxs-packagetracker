@@ -1,0 +1,21 @@
+# /etc/default/grub configuration for GRUB 2.14 provided by the grub-efi package
+
+GRUB_DEFAULT=0
+GRUB_TIMEOUT=5
+
+# kernel cmdline
+GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 quiet"
+GRUB_CMDLINE_LINUX=""
+
+GRUB_DISTRIBUTOR="HxS"
+
+GRUB_PRELOAD_MODULES="part_gpt part_msdos"
+
+GRUB_TIMEOUT_STYLE=menu
+
+# grub creates recovery entries, which are mostly useless for HxS
+GRUB_DISABLE_RECOVERY=true
+
+GRUB_GFXMODE=auto
+GRUB_GFXPAYLOAD_LINUX=keep
+GRUB_TERMINAL_INPUT=console
