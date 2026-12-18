@@ -14,6 +14,7 @@ pkghomepage="https://sr.ht/~kennylevinsen/seatd/"
 pkgdeps="musl"
 pkgmakedeps="meson,ninja"
 pkgprovides="libseat"
+pkgtriggers="sysusers"
 
 build() {
     meson setup build ${MESONFLAGS:-} \
@@ -30,4 +31,29 @@ check() {
 
 package() {
     meson install -C build --strip --destdir "$pkgdir"
+
+    install -d "$pkgdir/etc/init.d" "$pkgdir/usr/share/sysusers.d"
+
+    cat <<'EOF' >"$pkgdir/etc/init.d/seatd"
+#!/sbin/openrc-run
+
+description="seat management daemon"
+
+command="/usr/bin/seatd"
+command_args="-g seat"
+command_background=true
+pidfile="/run/${RC_SVCNAME}.pid"
+
+depend() {
+    need localmount
+    after bootmisc
+}
+EOF
+
+    chmod +x "$pkgdir/etc/init.d/seatd"
+
+    cat <<'EOF' >"$pkgdir/usr/share/sysusers.d/seatd.conf"
+# seatd group
+g seatd
+EOF
 }
