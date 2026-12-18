@@ -10,7 +10,7 @@ pkgchecksum=sha256:1ebfc087f90180426dcc2dc5e7dc6909167edf059411e697d7ede42744302
 pkgdesc="a static build of xpt, lacking the networking subsystem"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
-pkghomepage="https://git.sr.ht/~juanvel400/xpt"
+pkghomepage="https://sr.ht/~juanvel400/xpt"
 pkgmakedeps="meson,ninja"
 pkgprovides="system:xpt,libxpt"
 
