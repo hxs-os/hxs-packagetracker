@@ -1821,10 +1821,10 @@
   },
   {
     "name": "openrc",
-    "version": "0.64.1",
+    "version": "0.64.4",
     "homepage": "https://github.com/OpenRC/openrc",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openrc/openrc-0.64.1.ebs",
-    "source": "https://github.com/OpenRC/openrc/archive/0.64.1/openrc-0.64.1.tar.gz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openrc/openrc-0.64.4.ebs",
+    "source": "https://github.com/OpenRC/openrc/archive/0.64.4/openrc-0.64.4.tar.gz",
     "summary": "the OpenRC init system",
     "license": "BSD-2-Clause",
     "license_ids": [
