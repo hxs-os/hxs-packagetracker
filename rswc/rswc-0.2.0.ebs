@@ -1,0 +1,27 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=rswc
+pkgver=0.2.0
+pkgsrc=https://dl.juanvel400.com/rswc/rswc-$pkgver.tar.xz
+pkgchecksum=sha256:e3cfb9c46fab5363e0673563058d6039aff0bfc50ef59c4e6fc5b1176014eea5
+pkgdesc="a tiny utility to download files from the network"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/rswc"
+pkgdeps="musl,openssl"
+pkgmakedeps="meson,ninja"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release
+    meson compile -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}

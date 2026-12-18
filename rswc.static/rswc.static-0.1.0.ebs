@@ -14,7 +14,10 @@ pkghomepage="https://sr.ht/~juanvel400/rswc"
 pkgtriggers="man"
 
 build() {
-    LDFLAGS="${LDFLAGS:-} -static" meson setup build ${MESONFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/var --buildtype=release -Dprefer_static=true -Ddefault_library=static
+    LDFLAGS="${LDFLAGS:-} -static" \
+        meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release -Dprefer_static=true -Ddefault_library=static
     meson compile -C build
 }
 

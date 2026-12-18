@@ -1,0 +1,26 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=rswc.static
+pkgver=0.2.0
+pkgsrc=https://dl.juanvel400.com/rswc/rswc-$pkgver.tar.xz
+pkgchecksum=sha256:e3cfb9c46fab5363e0673563058d6039aff0bfc50ef59c4e6fc5b1176014eea5
+pkgdesc="a static build of rswc"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/rswc"
+pkgtriggers="man"
+
+build() {
+    LDFLAGS="${LDFLAGS:-} -static" \
+        meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release -Dprefer_static=true -Ddefault_library=static
+    meson compile -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}
