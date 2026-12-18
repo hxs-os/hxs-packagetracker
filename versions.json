@@ -1149,7 +1149,7 @@
   {
     "name": "libdrm",
     "version": "2.4.134",
-    "homepage": "https://github.com/aleksander0m/libdrm",
+    "homepage": "https://dri.freedesktop.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libdrm/libdrm-2.4.134.ebs",
     "source": "https://dri.freedesktop.org/libdrm/libdrm-2.4.134.tar.xz",
     "summary": "a userspace library for accessing the direct rendering manager",
@@ -2183,10 +2183,10 @@
   },
   {
     "name": "rswc",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "homepage": "https://sr.ht/~juanvel400/rswc",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rswc/rswc-0.1.0.ebs",
-    "source": "https://dl.juanvel400.com/rswc/rswc-0.1.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rswc/rswc-0.2.0.ebs",
+    "source": "https://dl.juanvel400.com/rswc/rswc-0.2.0.tar.xz",
     "summary": "a tiny utility to download files from the network",
     "license": "BSD-3-Clause",
     "license_ids": [
