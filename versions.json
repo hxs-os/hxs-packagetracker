@@ -814,6 +814,21 @@
     ]
   },
   {
+    "name": "help2man",
+    "version": "1.49.3",
+    "homepage": "http://gnu.org/software/help2man",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/help2man/help2man-1.49.3.ebs",
+    "source": "https://ftp.gnu.org/gnu/help2man/help2man-1.49.3.tar.xz",
+    "summary": "produces manual pages from --help output",
+    "license": "GPL-3.0-or-later",
+    "license_ids": [
+      "GPL-3.0-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "hicolor-icon-theme",
     "version": "0.18",
     "homepage": "https://wiki.freedesktop.org/Software/icon-theme/",
@@ -2306,10 +2321,10 @@
   },
   {
     "name": "sharbase",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "homepage": "https://sr.ht/~juanvel400/sharbase",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sharbase/sharbase-0.2.0.ebs",
-    "source": "https://dl.juanvel400.com/sharbase/sharbase-0.2.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sharbase/sharbase-0.3.0.ebs",
+    "source": "https://dl.juanvel400.com/sharbase/sharbase-0.3.0.tar.xz",
     "summary": "a suite of shar(1)-related utilities",
     "license": "BSD-3-Clause",
     "license_ids": [
