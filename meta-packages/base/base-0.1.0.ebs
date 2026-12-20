@@ -1,0 +1,21 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=base
+pkgver=0.1.0
+pkgdesc="a meta-package that installs the base system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="0BSD"
+pkghomepage="https://github.com/hxs-os/hxs-packagetracker"
+pkgdeps="hxs-base,ca-certificates,iana-etc,tzdata,hwdata,musl,mandoc,musl-bins,zlib,ncurses,less,adam,pxbase,libedit,dash,sharbase,shadow,zstd,xz,bzip2,gzip,util-linux,openssl,libarchive,libarchive-compat,sqlite3,xpt,rswc,e2fsprogs,dosfstools,kbd,iproute2,procps-ng"
+
+build() {
+    :
+}
+
+package() {
+    install -d "$pkgdir/etc"
+    echo "standard" >"$pkgdir/etc/hxs-set"
+}
