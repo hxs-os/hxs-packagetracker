@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=zstd
+pkgver=1.6.0
+pkgsrc=https://github.com/meta/zstd/releases/download/v$pkgver/zstd-$pkgver.tar.gz
+pkgchecksum=sha256:2ba599ae2a257976278e7e71e998433a387bfd18aa7b78678229fd5d84f5e9b8
+pkgdesc="fast real-time compression algorithm"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause OR GPL-2.0-only"
+pkghomepage="http://www.zstd.net/"
+pkgdeps="musl,zlib,xz"
+pkgprovides="libzstd"
+pkgtriggers="man"
+
+build() {
+    make PREFIX=/usr
+}
+
+check() {
+    make PREFIX=/usr check
+}
+
+package() {
+    make install DESTDIR="$pkgdir" PREFIX=/usr
+    strip -s "$pkgdir/usr/bin/zstd"
+    strip --strip-unneeded "$pkgdir/usr/lib/libzstd.so.$pkgver"
+}
