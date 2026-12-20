@@ -257,10 +257,10 @@
   },
   {
     "name": "curl",
-    "version": "8.22.0",
+    "version": "8.24.0",
     "homepage": "https://curl.se",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/curl/curl-8.22.0.ebs",
-    "source": "https://curl.se/download/curl-8.22.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/curl/curl-8.24.0.ebs",
+    "source": "https://curl.se/download/curl-8.24.0.tar.xz",
     "summary": "URL transfer utility and library",
     "license": "curl",
     "license_ids": [
@@ -438,10 +438,10 @@
   },
   {
     "name": "expat",
-    "version": "2.10.0",
+    "version": "2.11.0",
     "homepage": "https://libexpat.github.io/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/expat/expat-2.10.0.ebs",
-    "source": "https://github.com/libexpat/libexpat/releases/download/R_2_10_0/expat-2.10.0.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/expat/expat-2.11.0.ebs",
+    "source": "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz",
     "summary": "a stream-oriented XML parser library",
     "license": "MIT",
     "license_ids": [
@@ -2806,6 +2806,21 @@
     ]
   },
   {
+    "name": "xpt.bootstrapper",
+    "version": "0.14.1",
+    "homepage": "https://sr.ht/~juanvel400/xpt",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt.bootstrapper/xpt.bootstrapper-0.14.1.ebs",
+    "source": "https://dl.juanvel400.com/xpt/xpt-0.14.1.tar.xz",
+    "summary": "a static build of xpt used for bootstrapping",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "xz",
     "version": "5.8.4",
     "homepage": "https://tukaani.org/xz",
@@ -2852,10 +2867,10 @@
   },
   {
     "name": "zstd",
-    "version": "1.5.7",
-    "homepage": "https://facebook.github.io/zstd",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/zstd/zstd-1.5.7.ebs",
-    "source": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+    "version": "1.6.0",
+    "homepage": "http://www.zstd.net/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/zstd/zstd-1.6.0.ebs",
+    "source": "https://github.com/meta/zstd/releases/download/v1.6.0/zstd-1.6.0.tar.gz",
     "summary": "fast real-time compression algorithm",
     "license": "BSD-3-Clause OR GPL-2.0-only",
     "license_ids": [
