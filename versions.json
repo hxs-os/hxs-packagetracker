@@ -106,10 +106,10 @@
   },
   {
     "name": "bc",
-    "version": "1.08.1",
+    "version": "1.08.2",
     "homepage": "https://www.gnu.org/software/bc/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bc/bc-1.08.1.ebs",
-    "source": "https://ftp.gnu.org/gnu/bc/bc-1.08.1.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bc/bc-1.08.2.ebs",
+    "source": "https://ftp.gnu.org/gnu/bc/bc-1.08.2.tar.gz",
     "summary": "an arbitrary precision numeric processing language",
     "license": "GPL-3.0-or-later",
     "license_ids": [
