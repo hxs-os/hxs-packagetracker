@@ -14,10 +14,18 @@ pkghomepage="https://www.gnu.org/software/bash/"
 pkgdeps="musl,ncurses"
 pkgtriggers="man,info,shells"
 
+prepare() {
+    for p in "$filesdir/$pkgver-patches"/*; do
+        patch -p0 -E <"$p" || return 1
+    done
+}
+
 build() {
-    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
-        --with-curses --enable-year2038 --disable-rpath --enable-readline --enable-history \
-        --enable-multibyte --enable-job-control --without-bash-malloc
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --with-curses --enable-year2038 --disable-rpath \
+        --enable-readline --enable-history --enable-multibyte \
+        --enable-job-control --without-bash-malloc --disable-nls
     make
 }
 
