@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=expat
+pkgver=2.11.0
+pkgsrc=https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-$pkgver.tar.xz
+pkgchecksum=sha256:61e7614b602201c28a189dafee78f5bceaee192bbde46a930752ff09cf5542fa
+pkgdesc="a stream-oriented XML parser library"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT"
+pkghomepage="https://libexpat.github.io/"
+pkgdeps="musl"
+pkgtriggers="man"
+pkgprovides="libexpat"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
