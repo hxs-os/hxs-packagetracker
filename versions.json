@@ -1440,7 +1440,7 @@
     "name": "linux-firmware-intel",
     "version": "20261124",
     "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware-intel/linux-firmware-intel-20261124.ebs",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware/linux-firmware-intel/linux-firmware-intel-20261124.ebs",
     "source": "https://kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
     "summary": "firmware blobs for intel drivers",
     "license": "LicenseRef-Firmware-iwlwifi AND LicenseRef-Firmware-i915 AND LicenseRef-Firmware-ibt",
@@ -1457,7 +1457,7 @@
     "name": "linux-firmware-realtek",
     "version": "20261124",
     "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware-realtek/linux-firmware-realtek-20261124.ebs",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware/linux-firmware-realtek/linux-firmware-realtek-20261124.ebs",
     "source": "https://kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz",
     "summary": "firmware blobs for realtek",
     "license": "LicenseRef-Firmware-r8169 AND LicenseRef-Firmware-rtlwifi",
@@ -2245,21 +2245,6 @@
     ]
   },
   {
-    "name": "sbase",
-    "version": "c546c3a",
-    "homepage": "https://core.suckless.org/sbase/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sbase/sbase-c546c3a.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/sbase-c546c3a.tar.gz",
-    "summary": "collection of unix tools",
-    "license": "MIT",
-    "license_ids": [
-      "MIT"
-    ],
-    "maintainers": [
-      "me@juanvel400.com"
-    ]
-  },
-  {
     "name": "scdoc",
     "version": "1.11.5",
     "homepage": "https://sr.ht/~sircmpwn/scdoc/",
@@ -2344,21 +2329,6 @@
     "license": "BSD-3-Clause",
     "license_ids": [
       "BSD-3-Clause"
-    ],
-    "maintainers": [
-      "me@juanvel400.com"
-    ]
-  },
-  {
-    "name": "sinit",
-    "version": "28c44b6",
-    "homepage": "https://core.suckless.org/sinit/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sinit/sinit-28c44b6.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/sinit-28c44b6.tar.gz",
-    "summary": "suckless init",
-    "license": "MIT",
-    "license_ids": [
-      "MIT"
     ],
     "maintainers": [
       "me@juanvel400.com"
@@ -2572,21 +2542,6 @@
     "license": "LicenseRef-Public-Domain",
     "license_ids": [
       "LicenseRef-Public-Domain"
-    ],
-    "maintainers": [
-      "me@juanvel400.com"
-    ]
-  },
-  {
-    "name": "ubase",
-    "version": "e8249b4",
-    "homepage": "https://core.suckless.org/ubase/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ubase/ubase-e8249b4.ebs",
-    "source": "https://main.hxs.juanvel400.com/source/ubase-e8249b4.tar.gz",
-    "summary": "collection of unportable tools, similar in spirit to util-linux",
-    "license": "MIT",
-    "license_ids": [
-      "MIT"
     ],
     "maintainers": [
       "me@juanvel400.com"
