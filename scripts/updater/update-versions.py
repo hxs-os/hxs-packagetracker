@@ -56,7 +56,7 @@ def parse_formula(p: Path) -> dict:
     return d
 
 
-def format_entry(d: dict) -> dict:
+def format_entry(d: dict, path: Path) -> dict:
     name = d["pkgname"]
 
     if name.endswith(".static") or name in PACKAGE_FILTERS:
@@ -72,7 +72,7 @@ def format_entry(d: dict) -> dict:
         "name": name,
         "version": d["pkgver"],
         "homepage": d["pkghomepage"],
-        "recipe": f"https://github.com/hxs-os/hxs-packagetracker/blob/main/{d['pkgname']!s}/{d['pkgname']!s}-{d['pkgver']!s}.ebs",
+        "recipe": f"https://github.com/hxs-os/hxs-packagetracker/blob/main/{path.as_posix()}",
         "source": d["pkgsrc"],
         "summary": d["pkgdesc"],
         "license": license["expression"],
@@ -85,7 +85,7 @@ def create_tree(tracker_root: Path) -> list:
     best = {}
 
     for formula in sorted(tracker_root.rglob("*.ebs")):
-        ent = format_entry(parse_formula(formula))
+        ent = format_entry(parse_formula(formula), formula.relative_to(tracker_root))
         if not ent:
             continue
 
