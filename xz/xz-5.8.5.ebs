@@ -1,0 +1,29 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=xz
+pkgver=5.8.5
+pkgsrc=https://github.com/tukaani-project/xz/releases/download/v$pkgver/xz-$pkgver.tar.xz
+pkgchecksum=sha256:753b33d20371fc0765e202763ef7771000b255fcb0b73951cf8c2baa86be47d2
+pkgdesc="C89 implementation of the .xz file format"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-or-later"
+pkghomepage="https://tukaani.org/xz"
+pkgdeps="musl"
+pkgprovides="liblzma"
+pkgtriggers="man"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} --prefix=/usr --enable-year2038 --disable-rpath --disable-static
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
