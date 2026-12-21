@@ -1,6 +1,7 @@
 [
   {
     "name": "adam",
+    "basename": "adam",
     "version": "0.4.0",
     "homepage": "https://sr.ht/~juanvel400/adam",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/adam/adam-0.4.0.ebs",
@@ -16,6 +17,7 @@
   },
   {
     "name": "apr",
+    "basename": "apr",
     "version": "1.7.6",
     "homepage": "https://apr.apache.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/apr/apr-1.7.6.ebs",
@@ -31,6 +33,7 @@
   },
   {
     "name": "apr-util",
+    "basename": "apr-util",
     "version": "1.6.6",
     "homepage": "https://apr.apache.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/apr-util/apr-util-1.6.6.ebs",
@@ -46,6 +49,7 @@
   },
   {
     "name": "autoconf",
+    "basename": "autoconf",
     "version": "2.73",
     "homepage": "https://www.gnu.org/software/autoconf",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/autoconf/autoconf-2.73.ebs",
@@ -61,6 +65,7 @@
   },
   {
     "name": "automake",
+    "basename": "automake",
     "version": "1.20",
     "homepage": "https://www.gnu.org/software/automake",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/automake/automake-1.20.ebs",
@@ -76,6 +81,7 @@
   },
   {
     "name": "awk",
+    "basename": "awk",
     "version": "20261106",
     "homepage": "https://github.com/onetrueawk/awk",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/awk/awk-20261106.ebs",
@@ -91,6 +97,7 @@
   },
   {
     "name": "bash",
+    "basename": "bash",
     "version": "5.3",
     "homepage": "https://www.gnu.org/software/bash/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bash/bash-5.3.ebs",
@@ -106,6 +113,7 @@
   },
   {
     "name": "bc",
+    "basename": "bc",
     "version": "1.08.2",
     "homepage": "https://www.gnu.org/software/bc/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bc/bc-1.08.2.ebs",
@@ -121,6 +129,7 @@
   },
   {
     "name": "binutils",
+    "basename": "binutils",
     "version": "2.47",
     "homepage": "https://www.gnu.org/software/binutils",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/binutils/binutils-2.47.ebs",
@@ -136,6 +145,7 @@
   },
   {
     "name": "bison",
+    "basename": "bison",
     "version": "3.8.2",
     "homepage": "https://www.gnu.org/software/bison",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bison/bison-3.8.2.ebs",
@@ -151,6 +161,7 @@
   },
   {
     "name": "btrfs-progs",
+    "basename": "btrfs-progs",
     "version": "7.3",
     "homepage": "https://github.com/kdave/btrfs-progs/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/btrfs-progs/btrfs-progs-7.3.ebs",
@@ -166,6 +177,7 @@
   },
   {
     "name": "bzip2",
+    "basename": "bzip2",
     "version": "1.0.8",
     "homepage": "https://sourceware.org/git/?p=bzip2.git;a=summary",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bzip2/bzip2-1.0.8.ebs",
@@ -181,6 +193,7 @@
   },
   {
     "name": "ca-certificates",
+    "basename": "ca-certificates",
     "version": "2026.12.03",
     "homepage": "https://curl.se/docs/caextract.html",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ca-certificates/ca-certificates-2026.12.03.ebs",
@@ -196,6 +209,7 @@
   },
   {
     "name": "cairo",
+    "basename": "cairo",
     "version": "1.18.6",
     "homepage": "https://www.cairographics.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/cairo/cairo-1.18.6.ebs",
@@ -212,6 +226,7 @@
   },
   {
     "name": "cmake",
+    "basename": "cmake",
     "version": "4.5.1",
     "homepage": "https://cmake.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/cmake/cmake-4.5.1.ebs",
@@ -227,6 +242,7 @@
   },
   {
     "name": "coreutils",
+    "basename": "coreutils",
     "version": "9.12",
     "homepage": "https://www.gnu.org/software/coreutils/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/coreutils/coreutils-9.12.ebs",
@@ -242,6 +258,7 @@
   },
   {
     "name": "cpio",
+    "basename": "cpio",
     "version": "2.15",
     "homepage": "https://www.gnu.org/software/cpio/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/cpio/cpio-2.15.ebs",
@@ -257,6 +274,7 @@
   },
   {
     "name": "curl",
+    "basename": "curl",
     "version": "8.24.0",
     "homepage": "https://curl.se",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/curl/curl-8.24.0.ebs",
@@ -272,6 +290,7 @@
   },
   {
     "name": "dash",
+    "basename": "dash",
     "version": "0.5.13.5",
     "homepage": "http://gondor.apana.org.au/~herbert/dash/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/dash/dash-0.5.13.5.ebs",
@@ -287,6 +306,7 @@
   },
   {
     "name": "dbus",
+    "basename": "dbus",
     "version": "1.16.4",
     "homepage": "https://wiki.freedesktop.org/Software/dbus/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/dbus/dbus-1.16.4.ebs",
@@ -303,6 +323,7 @@
   },
   {
     "name": "dhcpcd",
+    "basename": "dhcpcd",
     "version": "10.5.2",
     "homepage": "https://roy.marples.name/projects/dhcpcd",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/dhcpcd/dhcpcd-10.5.2.ebs",
@@ -318,6 +339,7 @@
   },
   {
     "name": "diffutils",
+    "basename": "diffutils",
     "version": "3.12",
     "homepage": "https://www.gnu.org/software/diffutils",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/diffutils/diffutils-3.12.ebs",
@@ -333,6 +355,7 @@
   },
   {
     "name": "dosfstools",
+    "basename": "dosfstools",
     "version": "4.2",
     "homepage": "https://github.com/dosfstools/dosfstools/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/dosfstools/dosfstools-4.2.ebs",
@@ -348,6 +371,7 @@
   },
   {
     "name": "dwl",
+    "basename": "dwl",
     "version": "0.9",
     "homepage": "https://codeberg.org/dwl/dwl",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/dwl/dwl-0.9.ebs",
@@ -363,6 +387,7 @@
   },
   {
     "name": "e2fsprogs",
+    "basename": "e2fsprogs",
     "version": "1.47.4",
     "homepage": "https://e2fsprogs.sourceforge.net/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/e2fsprogs/e2fsprogs-1.47.4.ebs",
@@ -378,6 +403,7 @@
   },
   {
     "name": "ed",
+    "basename": "ed",
     "version": "1.22.6",
     "homepage": "https://www.gnu.org/software/ed/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ed/ed-1.22.6.ebs",
@@ -393,6 +419,7 @@
   },
   {
     "name": "efibootmgr",
+    "basename": "efibootmgr",
     "version": "18",
     "homepage": "https://github.com/rhboot/efibootmgr",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/efibootmgr/efibootmgr-18.ebs",
@@ -408,6 +435,7 @@
   },
   {
     "name": "efivar",
+    "basename": "efivar",
     "version": "39",
     "homepage": "https://github.com/rhboot/efivar/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/efivar/efivar-39.ebs",
@@ -423,6 +451,7 @@
   },
   {
     "name": "eudev",
+    "basename": "eudev",
     "version": "3.3.0",
     "homepage": "https://github.com/eudev-project/eudev",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/eudev/eudev-3.3.0.ebs",
@@ -438,6 +467,7 @@
   },
   {
     "name": "expat",
+    "basename": "expat",
     "version": "2.11.0",
     "homepage": "https://libexpat.github.io/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/expat/expat-2.11.0.ebs",
@@ -453,6 +483,7 @@
   },
   {
     "name": "fakeroot",
+    "basename": "fakeroot",
     "version": "2.1.4",
     "homepage": "https://wiki.debian.org/FakeRoot",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fakeroot/fakeroot-2.1.4.ebs",
@@ -468,6 +499,7 @@
   },
   {
     "name": "fastfetch",
+    "basename": "fastfetch",
     "version": "2.72.0",
     "homepage": "https://github.com/fastfetch-cli/fastfetch",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fastfetch/fastfetch-2.72.0.ebs",
@@ -483,6 +515,7 @@
   },
   {
     "name": "fcft",
+    "basename": "fcft",
     "version": "3.3.3",
     "homepage": "https://codeberg.org/dnkl/fcft",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fcft/fcft-3.3.3.ebs",
@@ -498,6 +531,7 @@
   },
   {
     "name": "file",
+    "basename": "file",
     "version": "5.48",
     "homepage": "https://www.darwinsys.com/file/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/file/file-5.48.ebs",
@@ -513,6 +547,7 @@
   },
   {
     "name": "findutils",
+    "basename": "findutils",
     "version": "4.11.0",
     "homepage": "https://www.gnu.org/software/findutils",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/findutils/findutils-4.11.0.ebs",
@@ -528,6 +563,7 @@
   },
   {
     "name": "flex",
+    "basename": "flex",
     "version": "2.6.4",
     "homepage": "https://github.com/westes/flex",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/flex/flex-2.6.4.ebs",
@@ -543,6 +579,7 @@
   },
   {
     "name": "fontconfig",
+    "basename": "fontconfig",
     "version": "2.18.4",
     "homepage": "https://wiki.freedesktop.org/Software/fontconfig/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fontconfig/fontconfig-2.18.4.ebs",
@@ -558,6 +595,7 @@
   },
   {
     "name": "foot",
+    "basename": "foot",
     "version": "1.28.0",
     "homepage": "https://codeberg.org/dnkl/foot",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/foot/foot-1.28.0.ebs",
@@ -573,6 +611,7 @@
   },
   {
     "name": "freetype",
+    "basename": "freetype",
     "version": "2.15.0",
     "homepage": "https://freetype.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/freetype/freetype-2.15.0.ebs",
@@ -589,6 +628,7 @@
   },
   {
     "name": "fribidi",
+    "basename": "fribidi",
     "version": "1.0.18",
     "homepage": "https://github.com/fribidi/fribidi",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fribidi/fribidi-1.0.18.ebs",
@@ -604,6 +644,7 @@
   },
   {
     "name": "fuzzel",
+    "basename": "fuzzel",
     "version": "1.15.0",
     "homepage": "https://codeberg.org/dnkl/fuzzel",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/fuzzel/fuzzel-1.15.0.ebs",
@@ -619,6 +660,7 @@
   },
   {
     "name": "gawk",
+    "basename": "gawk",
     "version": "5.4.1",
     "homepage": "https://www.gnu.org/software/gawk",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gawk/gawk-5.4.1.ebs",
@@ -634,6 +676,7 @@
   },
   {
     "name": "gcc",
+    "basename": "gcc",
     "version": "16.2.0",
     "homepage": "https://www.gnu.org/software/gcc",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gcc/gcc-16.2.0.ebs",
@@ -650,6 +693,7 @@
   },
   {
     "name": "gdbm",
+    "basename": "gdbm",
     "version": "1.26",
     "homepage": "https://www.gnu.org.ua/software/gdbm/gdbm.html",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gdbm/gdbm-1.26.ebs",
@@ -665,6 +709,7 @@
   },
   {
     "name": "gettext",
+    "basename": "gettext",
     "version": "1.0",
     "homepage": "https://www.gnu.org/software/gettext",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gettext/gettext-1.0.ebs",
@@ -680,6 +725,7 @@
   },
   {
     "name": "git",
+    "basename": "git",
     "version": "2.56.1",
     "homepage": "https://git-scm.com/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/git/git-2.56.1.ebs",
@@ -695,6 +741,7 @@
   },
   {
     "name": "glib",
+    "basename": "glib",
     "version": "2.90.1",
     "homepage": "https://docs.gtk.org/glib/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/glib/glib-2.90.1.ebs",
@@ -710,6 +757,7 @@
   },
   {
     "name": "gmp",
+    "basename": "gmp",
     "version": "6.3.0",
     "homepage": "https://gmplib.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gmp/gmp-6.3.0.ebs",
@@ -725,6 +773,7 @@
   },
   {
     "name": "gperf",
+    "basename": "gperf",
     "version": "3.3",
     "homepage": "https://www.gnu.org/software/gperf/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gperf/gperf-3.3.ebs",
@@ -740,6 +789,7 @@
   },
   {
     "name": "grep",
+    "basename": "grep",
     "version": "3.12",
     "homepage": "https://www.gnu.org/software/grep",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/grep/grep-3.12.ebs",
@@ -755,6 +805,7 @@
   },
   {
     "name": "grub-efi",
+    "basename": "grub-efi",
     "version": "2.14",
     "homepage": "https://www.gnu.org/software/grub",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/grub-efi/grub-efi-2.14.ebs",
@@ -770,6 +821,7 @@
   },
   {
     "name": "gzip",
+    "basename": "gzip",
     "version": "1.15",
     "homepage": "https://www.gnu.org/software/gzip",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gzip/gzip-1.15.ebs",
@@ -785,6 +837,7 @@
   },
   {
     "name": "harfbuzz",
+    "basename": "harfbuzz",
     "version": "15.2.0",
     "homepage": "http://harfbuzz.github.io/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/harfbuzz/harfbuzz-15.2.0.ebs",
@@ -800,6 +853,7 @@
   },
   {
     "name": "hello",
+    "basename": "hello",
     "version": "0.1.5",
     "homepage": "https://sr.ht/~juanvel400/hello",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hello/hello-0.1.5.ebs",
@@ -815,6 +869,7 @@
   },
   {
     "name": "help2man",
+    "basename": "help2man",
     "version": "1.49.3",
     "homepage": "http://gnu.org/software/help2man",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/help2man/help2man-1.49.3.ebs",
@@ -830,6 +885,7 @@
   },
   {
     "name": "hicolor-icon-theme",
+    "basename": "hicolor-icon-theme",
     "version": "0.18",
     "homepage": "https://wiki.freedesktop.org/Software/icon-theme/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hicolor-icon-theme/hicolor-icon-theme-0.18.ebs",
@@ -845,6 +901,7 @@
   },
   {
     "name": "htop",
+    "basename": "htop",
     "version": "3.5.3",
     "homepage": "https://htop.dev/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/htop/htop-3.5.3.ebs",
@@ -860,6 +917,7 @@
   },
   {
     "name": "hwdata",
+    "basename": "hwdata",
     "version": "0.413",
     "homepage": "https://github.com/vcrhonek/hwdata",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hwdata/hwdata-0.413.ebs",
@@ -876,6 +934,7 @@
   },
   {
     "name": "hxs-base",
+    "basename": "hxs-base",
     "version": "0.4.1",
     "homepage": "https://sr.ht/~juanvel400/hxs-base",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.4.1.ebs",
@@ -891,6 +950,7 @@
   },
   {
     "name": "hxs-man-pages",
+    "basename": "hxs-man-pages",
     "version": "0.1.0",
     "homepage": "https://github.com/hxs-os/hxs-man-pages",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-man-pages/hxs-man-pages-0.1.0.ebs",
@@ -906,6 +966,7 @@
   },
   {
     "name": "hxs-xpt-scripts",
+    "basename": "hxs-xpt-scripts",
     "version": "0.1.0",
     "homepage": "https://github.com/hxs-os/hxs-xpt-scripts",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-xpt-scripts/hxs-xpt-scripts-0.1.0.ebs",
@@ -921,6 +982,7 @@
   },
   {
     "name": "hxsbootstrap",
+    "basename": "hxsbootstrap",
     "version": "0.3.0",
     "homepage": "https://sr.ht/~juanvel400/hxsbootstrap",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxsbootstrap/hxsbootstrap-0.3.0.ebs",
@@ -936,6 +998,7 @@
   },
   {
     "name": "iana-etc",
+    "basename": "iana-etc",
     "version": "20261009",
     "homepage": "https://github.com/Mic92/iana-etc",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/iana-etc/iana-etc-20261009.ebs",
@@ -951,6 +1014,7 @@
   },
   {
     "name": "inetutils",
+    "basename": "inetutils",
     "version": "2.8",
     "homepage": "https://gnu.org/software/inetutils",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/inetutils/inetutils-2.8.ebs",
@@ -966,6 +1030,7 @@
   },
   {
     "name": "iproute2",
+    "basename": "iproute2",
     "version": "7.3.0",
     "homepage": "https://wiki.linuxfoundation.org/networking/iproute2",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/iproute2/iproute2-7.3.0.ebs",
@@ -981,6 +1046,7 @@
   },
   {
     "name": "jq",
+    "basename": "jq",
     "version": "1.8.2",
     "homepage": "https://jqlang.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/jq/jq-1.8.2.ebs",
@@ -996,6 +1062,7 @@
   },
   {
     "name": "json-c",
+    "basename": "json-c",
     "version": "0.19",
     "homepage": "https://github.com/json-c/json-c/wiki",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/json-c/json-c-0.19.ebs",
@@ -1011,6 +1078,7 @@
   },
   {
     "name": "jsoncpp",
+    "basename": "jsoncpp",
     "version": "1.9.8",
     "homepage": "https://github.com/open-source-parsers/jsoncpp",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/jsoncpp/jsoncpp-1.9.8.ebs",
@@ -1026,6 +1094,7 @@
   },
   {
     "name": "kbd",
+    "basename": "kbd",
     "version": "2.10.0",
     "homepage": "https://github.com/legionus/kbd",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/kbd/kbd-2.10.0.ebs",
@@ -1041,6 +1110,7 @@
   },
   {
     "name": "kmod",
+    "basename": "kmod",
     "version": "34.2",
     "homepage": "https://git.kernel.org/pub/scm/utils/kernel/kmod/kmod.git",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/kmod/kmod-34.2.ebs",
@@ -1056,6 +1126,7 @@
   },
   {
     "name": "less",
+    "basename": "less",
     "version": "710",
     "homepage": "https://www.greenwoodsoftware.com/less/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/less/less-710.ebs",
@@ -1072,6 +1143,7 @@
   },
   {
     "name": "libXau",
+    "basename": "libXau",
     "version": "1.0.12",
     "homepage": "https://www.x.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libXau/libXau-1.0.12.ebs",
@@ -1087,6 +1159,7 @@
   },
   {
     "name": "libXdmcp",
+    "basename": "libXdmcp",
     "version": "1.1.5",
     "homepage": "https://www.x.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libXdmcp/libXdmcp-1.1.5.ebs",
@@ -1102,6 +1175,7 @@
   },
   {
     "name": "libarchive",
+    "basename": "libarchive",
     "version": "3.8.9",
     "homepage": "https://libarchive.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libarchive/libarchive-3.8.9.ebs",
@@ -1117,6 +1191,7 @@
   },
   {
     "name": "libcap",
+    "basename": "libcap",
     "version": "2.78",
     "homepage": "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libcap/libcap-2.78.ebs",
@@ -1133,6 +1208,7 @@
   },
   {
     "name": "libdisplay-info",
+    "basename": "libdisplay-info",
     "version": "0.4.0",
     "homepage": "https://gitlab.freedesktop.org/emersion/libdisplay-info",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libdisplay-info/libdisplay-info-0.4.0.ebs",
@@ -1148,6 +1224,7 @@
   },
   {
     "name": "libdrm",
+    "basename": "libdrm",
     "version": "2.4.134",
     "homepage": "https://dri.freedesktop.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libdrm/libdrm-2.4.134.ebs",
@@ -1163,6 +1240,7 @@
   },
   {
     "name": "libedit",
+    "basename": "libedit",
     "version": "20260512-3.1",
     "homepage": "https://www.thrysoee.dk/editline/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libedit/libedit-20260512-3.1.ebs",
@@ -1178,6 +1256,7 @@
   },
   {
     "name": "libevdev",
+    "basename": "libevdev",
     "version": "1.11.0",
     "homepage": "https://wiki.freedesktop.org/Software/libevdev/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libevdev/libevdev-1.11.0.ebs",
@@ -1193,6 +1272,7 @@
   },
   {
     "name": "libevent",
+    "basename": "libevent",
     "version": "2.1.13",
     "homepage": "https://libevent.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libevent/libevent-2.1.13.ebs",
@@ -1208,6 +1288,7 @@
   },
   {
     "name": "libffi",
+    "basename": "libffi",
     "version": "3.8.1",
     "homepage": "https://github.com/libffi/libffi/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libffi/libffi-3.8.1.ebs",
@@ -1223,6 +1304,7 @@
   },
   {
     "name": "libinput",
+    "basename": "libinput",
     "version": "1.32.0",
     "homepage": "https://wayland.freedesktop.org/libinput/doc/latest/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libinput/libinput-1.32.0.ebs",
@@ -1238,6 +1320,7 @@
   },
   {
     "name": "libisl",
+    "basename": "libisl",
     "version": "0.28",
     "homepage": "https://libisl.sourceforge.io",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libisl/libisl-0.28.ebs",
@@ -1253,6 +1336,7 @@
   },
   {
     "name": "libjpeg",
+    "basename": "libjpeg",
     "version": "10",
     "homepage": "https://ijg.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libjpeg/libjpeg-10.ebs",
@@ -1268,6 +1352,7 @@
   },
   {
     "name": "libnl",
+    "basename": "libnl",
     "version": "3.12.0",
     "homepage": "https://github.com/thom311/libnl",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libnl/libnl-3.12.0.ebs",
@@ -1283,6 +1368,7 @@
   },
   {
     "name": "libpciaccess",
+    "basename": "libpciaccess",
     "version": "0.19",
     "homepage": "https://gitlab.freedesktop.org/xorg/lib/libpciaccess",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libpciaccess/libpciaccess-0.19.ebs",
@@ -1298,6 +1384,7 @@
   },
   {
     "name": "libpng",
+    "basename": "libpng",
     "version": "1.6.59",
     "homepage": "https://www.libpng.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libpng/libpng-1.6.59.ebs",
@@ -1313,6 +1400,7 @@
   },
   {
     "name": "libpsl",
+    "basename": "libpsl",
     "version": "0.23.3",
     "homepage": "https://rockdaboot.github.io/libpsl",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libpsl/libpsl-0.23.3.ebs",
@@ -1328,6 +1416,7 @@
   },
   {
     "name": "libtool",
+    "basename": "libtool",
     "version": "2.6.2",
     "homepage": "https://www.gnu.org/software/libtool",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libtool/libtool-2.6.2.ebs",
@@ -1343,6 +1432,7 @@
   },
   {
     "name": "libuv",
+    "basename": "libuv",
     "version": "1.53.0",
     "homepage": "https://libuv.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libuv/libuv-1.53.0.ebs",
@@ -1358,6 +1448,7 @@
   },
   {
     "name": "libxcb",
+    "basename": "libxcb",
     "version": "1.17.0",
     "homepage": "https://www.x.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libxcb/libxcb-1.17.0.ebs",
@@ -1373,6 +1464,7 @@
   },
   {
     "name": "libxkbcommon",
+    "basename": "libxkbcommon",
     "version": "1.13.2",
     "homepage": "https://xkbcommon.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libxkbcommon/libxkbcommon-1.13.2.ebs",
@@ -1392,6 +1484,7 @@
   },
   {
     "name": "libxml2",
+    "basename": "libxml2",
     "version": "2.15.4",
     "homepage": "https://gitlab.gnome.org/GNOME/libxml2",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libxml2/libxml2-2.15.4.ebs",
@@ -1407,6 +1500,7 @@
   },
   {
     "name": "libyaml",
+    "basename": "libyaml",
     "version": "0.2.7",
     "homepage": "http://pyyaml.org/wiki/LibYAML",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libyaml/libyaml-0.2.7.ebs",
@@ -1422,6 +1516,7 @@
   },
   {
     "name": "linux",
+    "basename": "linux",
     "version": "7.3.8",
     "homepage": "https://www.kernel.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux/linux-7.3.8.ebs",
@@ -1438,6 +1533,7 @@
   },
   {
     "name": "linux-firmware-intel",
+    "basename": "linux-firmware",
     "version": "20261124",
     "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware/linux-firmware-intel/linux-firmware-intel-20261124.ebs",
@@ -1455,6 +1551,7 @@
   },
   {
     "name": "linux-firmware-realtek",
+    "basename": "linux-firmware",
     "version": "20261124",
     "homepage": "https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-firmware/linux-firmware-realtek/linux-firmware-realtek-20261124.ebs",
@@ -1471,6 +1568,7 @@
   },
   {
     "name": "linux-headers",
+    "basename": "linux-headers",
     "version": "7.3.8",
     "homepage": "https://kernel.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-headers/linux-headers-7.3.8.ebs",
@@ -1487,6 +1585,7 @@
   },
   {
     "name": "llvm",
+    "basename": "llvm",
     "version": "23.1.4",
     "homepage": "https://llvm.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/llvm/llvm-23.1.4.ebs",
@@ -1503,6 +1602,7 @@
   },
   {
     "name": "lua",
+    "basename": "lua",
     "version": "5.5.1",
     "homepage": "https://lua.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/lua/lua-5.5.1.ebs",
@@ -1518,6 +1618,7 @@
   },
   {
     "name": "m4",
+    "basename": "m4",
     "version": "1.4.21",
     "homepage": "https://www.gnu.org/software/m4",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/m4/m4-1.4.21.ebs",
@@ -1533,6 +1634,7 @@
   },
   {
     "name": "make",
+    "basename": "make",
     "version": "4.4.1",
     "homepage": "https://www.gnu.org/software/make",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/make/make-4.4.1.ebs",
@@ -1548,6 +1650,7 @@
   },
   {
     "name": "man-pages",
+    "basename": "man-pages",
     "version": "6.20",
     "homepage": "https://www.kernel.org/doc/man-pages/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/man-pages/man-pages-6.20.ebs",
@@ -1563,6 +1666,7 @@
   },
   {
     "name": "man-pages-posix",
+    "basename": "man-pages-posix",
     "version": "2017-a",
     "homepage": "https://pubs.opengroup.org/onlinepubs/9699919799/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/man-pages-posix/man-pages-posix-2017-a.ebs",
@@ -1578,6 +1682,7 @@
   },
   {
     "name": "mandoc",
+    "basename": "mandoc",
     "version": "1.14.6",
     "homepage": "https://mandoc.bsd.lv/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mandoc/mandoc-1.14.6.ebs",
@@ -1593,6 +1698,7 @@
   },
   {
     "name": "mesa",
+    "basename": "mesa",
     "version": "26.3.1",
     "homepage": "https://mesa3d.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mesa/mesa-26.3.1.ebs",
@@ -1610,6 +1716,7 @@
   },
   {
     "name": "meson",
+    "basename": "meson",
     "version": "1.12.1",
     "homepage": "https://mesonbuild.com/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/meson/meson-1.12.1.ebs",
@@ -1625,6 +1732,7 @@
   },
   {
     "name": "mksh",
+    "basename": "mksh",
     "version": "R59c",
     "homepage": "http://www.mirbsd.org/mksh.htm",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mksh/mksh-R59c.ebs",
@@ -1641,6 +1749,7 @@
   },
   {
     "name": "mpc",
+    "basename": "mpc",
     "version": "1.4.1",
     "homepage": "https://www.multiprecision.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mpc/mpc-1.4.1.ebs",
@@ -1656,6 +1765,7 @@
   },
   {
     "name": "mpfr",
+    "basename": "mpfr",
     "version": "4.2.2",
     "homepage": "https://mpfr.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mpfr/mpfr-4.2.2.ebs",
@@ -1671,6 +1781,7 @@
   },
   {
     "name": "mtdev",
+    "basename": "mtdev",
     "version": "1.1.7",
     "homepage": "https://bitmath.se/org/code/mtdev/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/mtdev/mtdev-1.1.7.ebs",
@@ -1686,6 +1797,7 @@
   },
   {
     "name": "musl",
+    "basename": "musl",
     "version": "1.2.6",
     "homepage": "https://musl.libc.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/musl/musl-1.2.6.ebs",
@@ -1701,6 +1813,7 @@
   },
   {
     "name": "musl-bins",
+    "basename": "musl-bins",
     "version": "0.1.0",
     "homepage": "https://sr.ht/~juanvel400/musl-bins",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/musl-bins/musl-bins-0.1.0.ebs",
@@ -1716,6 +1829,7 @@
   },
   {
     "name": "nano",
+    "basename": "nano",
     "version": "9.3",
     "homepage": "https://www.nano-editor.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nano/nano-9.3.ebs",
@@ -1731,6 +1845,7 @@
   },
   {
     "name": "nasm",
+    "basename": "nasm",
     "version": "3.02",
     "homepage": "https://www.nasm.us/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nasm/nasm-3.02.ebs",
@@ -1746,6 +1861,7 @@
   },
   {
     "name": "ncurses",
+    "basename": "ncurses",
     "version": "6.6",
     "homepage": "https://invisible-island.net/ncurses/ncurses.html",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ncurses/ncurses-6.6.ebs",
@@ -1761,6 +1877,7 @@
   },
   {
     "name": "nghttp2",
+    "basename": "nghttp2",
     "version": "1.71.0",
     "homepage": "https://nghttp2.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nghttp2/nghttp2-1.71.0.ebs",
@@ -1776,6 +1893,7 @@
   },
   {
     "name": "ninja",
+    "basename": "ninja",
     "version": "1.13.2",
     "homepage": "https://ninja-build.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ninja/ninja-1.13.2.ebs",
@@ -1791,6 +1909,7 @@
   },
   {
     "name": "opendoas",
+    "basename": "opendoas",
     "version": "6.8.2",
     "homepage": "https://github.com/Duncaen/OpenDoas/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/opendoas/opendoas-6.8.2.ebs",
@@ -1806,6 +1925,7 @@
   },
   {
     "name": "openntpd",
+    "basename": "openntpd",
     "version": "7.9p1",
     "homepage": "https://www.openntpd.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openntpd/openntpd-7.9p1.ebs",
@@ -1821,6 +1941,7 @@
   },
   {
     "name": "openrc",
+    "basename": "openrc",
     "version": "0.64.4",
     "homepage": "https://github.com/OpenRC/openrc",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openrc/openrc-0.64.4.ebs",
@@ -1836,6 +1957,7 @@
   },
   {
     "name": "openssh",
+    "basename": "openssh",
     "version": "10.6p2",
     "homepage": "https://www.openssh.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openssh/openssh-10.6p2.ebs",
@@ -1851,6 +1973,7 @@
   },
   {
     "name": "openssl",
+    "basename": "openssl",
     "version": "4.1.1",
     "homepage": "https://openssl-library.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openssl/openssl-4.1.1.ebs",
@@ -1866,6 +1989,7 @@
   },
   {
     "name": "openvi",
+    "basename": "openvi",
     "version": "7.9.33",
     "homepage": "https://github.com/johnsonjh/OpenVi",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/openvi/openvi-7.9.33.ebs",
@@ -1881,6 +2005,7 @@
   },
   {
     "name": "otf-ibm-plex-mono",
+    "basename": "otf-ibm-plex-mono",
     "version": "2.5.0",
     "homepage": "https://www.ibm.com/plex/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/otf-ibm-plex-mono/otf-ibm-plex-mono-2.5.0.ebs",
@@ -1896,6 +2021,7 @@
   },
   {
     "name": "pango",
+    "basename": "pango",
     "version": "1.58.2",
     "homepage": "https://gitlab.gnome.org/GNOME/pango",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pango/pango-1.58.2.ebs",
@@ -1911,6 +2037,7 @@
   },
   {
     "name": "patch",
+    "basename": "patch",
     "version": "2.8.1",
     "homepage": "https://www.gnu.org/software/patch",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/patch/patch-2.8.1.ebs",
@@ -1926,6 +2053,7 @@
   },
   {
     "name": "pcre2",
+    "basename": "pcre2",
     "version": "10.49",
     "homepage": "http://www.pcre2.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pcre2/pcre2-10.49.ebs",
@@ -1942,6 +2070,7 @@
   },
   {
     "name": "perl",
+    "basename": "perl",
     "version": "5.44.0",
     "homepage": "https://www.perl.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/perl/perl-5.44.0.ebs",
@@ -1957,6 +2086,7 @@
   },
   {
     "name": "pfetch",
+    "basename": "pfetch",
     "version": "0.6.0",
     "homepage": "https://github.com/dylanaraps/pfetch",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pfetch/pfetch-0.6.0.ebs",
@@ -1972,6 +2102,7 @@
   },
   {
     "name": "pixman",
+    "basename": "pixman",
     "version": "0.46.4",
     "homepage": "https://www.pixman.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pixman/pixman-0.46.4.ebs",
@@ -1987,6 +2118,7 @@
   },
   {
     "name": "pkgconf",
+    "basename": "pkgconf",
     "version": "3.0.11",
     "homepage": "https://github.com/pkgconf/pkgconf",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pkgconf/pkgconf-3.0.11.ebs",
@@ -2002,6 +2134,7 @@
   },
   {
     "name": "popt",
+    "basename": "popt",
     "version": "1.19",
     "homepage": "https://github.com/rpm-software-management/popt",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/popt/popt-1.19.ebs",
@@ -2017,6 +2150,7 @@
   },
   {
     "name": "procps-ng",
+    "basename": "procps-ng",
     "version": "4.0.7",
     "homepage": "https://gitlab.com/procps-ng/procps/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/procps-ng/procps-ng-4.0.7.ebs",
@@ -2032,6 +2166,7 @@
   },
   {
     "name": "pxbase",
+    "basename": "pxbase",
     "version": "0.6.0",
     "homepage": "https://sr.ht/~juanvel400/pxbase",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/pxbase/pxbase-0.6.0.ebs",
@@ -2047,6 +2182,7 @@
   },
   {
     "name": "python",
+    "basename": "python",
     "version": "3.15.3",
     "homepage": "https://www.python.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python/python-3.15.3.ebs",
@@ -2062,6 +2198,7 @@
   },
   {
     "name": "python-flit-core",
+    "basename": "python-flit-core",
     "version": "4.0.2",
     "homepage": "https://pypi.org/project/flit-core/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-flit-core/python-flit-core-4.0.2.ebs",
@@ -2077,6 +2214,7 @@
   },
   {
     "name": "python-mako",
+    "basename": "python-mako",
     "version": "1.4.3",
     "homepage": "https://pypi.org/project/mako/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-mako/python-mako-1.4.3.ebs",
@@ -2092,6 +2230,7 @@
   },
   {
     "name": "python-markupsafe",
+    "basename": "python-markupsafe",
     "version": "3.0.4",
     "homepage": "https://pypi.org/project/MarkupSafe/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-markupsafe/python-markupsafe-3.0.4.ebs",
@@ -2107,6 +2246,7 @@
   },
   {
     "name": "python-packaging",
+    "basename": "python-packaging",
     "version": "26.3",
     "homepage": "https://pypi.org/project/packaging/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-packaging/python-packaging-26.3.ebs",
@@ -2123,6 +2263,7 @@
   },
   {
     "name": "python-pyyaml",
+    "basename": "python-pyyaml",
     "version": "6.0.4",
     "homepage": "https://pypi.org/project/PyYAML/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-pyyaml/python-pyyaml-6.0.4.ebs",
@@ -2138,6 +2279,7 @@
   },
   {
     "name": "python-setuptools",
+    "basename": "python-setuptools",
     "version": "84.0.0",
     "homepage": "https://pypi.org/project/setuptools/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-setuptools/python-setuptools-84.0.0.ebs",
@@ -2153,6 +2295,7 @@
   },
   {
     "name": "python-wheel",
+    "basename": "python-wheel",
     "version": "0.48.0",
     "homepage": "https://pypi.org/project/wheel/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/python-wheel/python-wheel-0.48.0.ebs",
@@ -2168,6 +2311,7 @@
   },
   {
     "name": "rhash",
+    "basename": "rhash",
     "version": "1.4.6",
     "homepage": "https://rhash.sourceforge.io/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rhash/rhash-1.4.6.ebs",
@@ -2183,6 +2327,7 @@
   },
   {
     "name": "rswc",
+    "basename": "rswc",
     "version": "0.2.0",
     "homepage": "https://sr.ht/~juanvel400/rswc",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rswc/rswc-0.2.0.ebs",
@@ -2198,6 +2343,7 @@
   },
   {
     "name": "rsync",
+    "basename": "rsync",
     "version": "3.5.2",
     "homepage": "https://rsync.samba.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rsync/rsync-3.5.2.ebs",
@@ -2213,6 +2359,7 @@
   },
   {
     "name": "ruby",
+    "basename": "ruby",
     "version": "4.0.10",
     "homepage": "https://www.ruby-lang.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ruby/ruby-4.0.10.ebs",
@@ -2229,6 +2376,7 @@
   },
   {
     "name": "samurai",
+    "basename": "samurai",
     "version": "1.3",
     "homepage": "https://git.sr.ht/~mcf/samurai",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/samurai/samurai-1.3.ebs",
@@ -2246,6 +2394,7 @@
   },
   {
     "name": "scdoc",
+    "basename": "scdoc",
     "version": "1.11.5",
     "homepage": "https://sr.ht/~sircmpwn/scdoc/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/scdoc/scdoc-1.11.5.ebs",
@@ -2261,6 +2410,7 @@
   },
   {
     "name": "seatd",
+    "basename": "seatd",
     "version": "0.9.3",
     "homepage": "https://sr.ht/~kennylevinsen/seatd/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/seatd/seatd-0.9.3.ebs",
@@ -2276,6 +2426,7 @@
   },
   {
     "name": "sed",
+    "basename": "sed",
     "version": "4.10",
     "homepage": "https://www.gnu.org/software/sed",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sed/sed-4.10.ebs",
@@ -2291,6 +2442,7 @@
   },
   {
     "name": "shadow",
+    "basename": "shadow",
     "version": "4.20.3",
     "homepage": "https://github.com/shadow-maint/shadow",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/shadow/shadow-4.20.3.ebs",
@@ -2306,6 +2458,7 @@
   },
   {
     "name": "sharbase",
+    "basename": "sharbase",
     "version": "0.3.0",
     "homepage": "https://sr.ht/~juanvel400/sharbase",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sharbase/sharbase-0.3.0.ebs",
@@ -2321,6 +2474,7 @@
   },
   {
     "name": "shush",
+    "basename": "shush",
     "version": "0.2.0",
     "homepage": "https://sr.ht/~juanvel400/shush",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/shush/shush-0.2.0.ebs",
@@ -2336,6 +2490,7 @@
   },
   {
     "name": "spirv-headers",
+    "basename": "spirv-headers",
     "version": "1.4.363.0",
     "homepage": "https://github.com/KhronosGroup/SPIRV-Headers",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-headers/spirv-headers-1.4.363.0.ebs",
@@ -2354,6 +2509,7 @@
   },
   {
     "name": "spirv-llvm-translator",
+    "basename": "spirv-llvm-translator",
     "version": "23.1.2",
     "homepage": "https://github.com/KhronosGroup/SPIRV-Tools",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-llvm-translator/spirv-llvm-translator-23.1.2.ebs",
@@ -2369,6 +2525,7 @@
   },
   {
     "name": "spirv-tools",
+    "basename": "spirv-tools",
     "version": "1.4.363.0",
     "homepage": "https://github.com/KhronosGroup/SPIRV-Tools",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-tools/spirv-tools-1.4.363.0.ebs",
@@ -2384,6 +2541,7 @@
   },
   {
     "name": "sqlite3",
+    "basename": "sqlite3",
     "version": "3.53.4",
     "homepage": "https://www.sqlite.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sqlite3/sqlite3-3.53.4.ebs",
@@ -2399,6 +2557,7 @@
   },
   {
     "name": "sway",
+    "basename": "sway",
     "version": "1.12",
     "homepage": "https://swaywm.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sway/sway-1.12.ebs",
@@ -2414,6 +2573,7 @@
   },
   {
     "name": "swaybg",
+    "basename": "swaybg",
     "version": "1.2.2",
     "homepage": "https://github.com/swaywm/swaybg",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/swaybg/swaybg-1.2.2.ebs",
@@ -2429,6 +2589,7 @@
   },
   {
     "name": "sysklogd",
+    "basename": "sysklogd",
     "version": "2.8.0",
     "homepage": "https://github.com/troglobit/sysklogd/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sysklogd/sysklogd-2.8.0.ebs",
@@ -2444,6 +2605,7 @@
   },
   {
     "name": "tar",
+    "basename": "tar",
     "version": "1.35",
     "homepage": "https://www.gnu.org/software/tar/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tar/tar-1.35.ebs",
@@ -2459,6 +2621,7 @@
   },
   {
     "name": "tcc",
+    "basename": "tcc",
     "version": "0.9.27",
     "homepage": "https://bellard.org/tcc/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tcc/tcc-0.9.27.ebs",
@@ -2474,6 +2637,7 @@
   },
   {
     "name": "texinfo",
+    "basename": "texinfo",
     "version": "7.3",
     "homepage": "https://www.gnu.org/software/texinfo",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/texinfo/texinfo-7.3.ebs",
@@ -2489,6 +2653,7 @@
   },
   {
     "name": "tllist",
+    "basename": "tllist",
     "version": "1.1.0",
     "homepage": "https://codeberg.org/dnkl/tllist",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tllist/tllist-1.1.0.ebs",
@@ -2504,6 +2669,7 @@
   },
   {
     "name": "tmux",
+    "basename": "tmux",
     "version": "3.8",
     "homepage": "https://tmux.app/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tmux/tmux-3.8.ebs",
@@ -2519,6 +2685,7 @@
   },
   {
     "name": "tree",
+    "basename": "tree",
     "version": "2.3.2",
     "homepage": "https://github.com/Old-Man-Programmer/tree",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tree/tree-2.3.2.ebs",
@@ -2534,6 +2701,7 @@
   },
   {
     "name": "tzdata",
+    "basename": "tzdata",
     "version": "2026f",
     "homepage": "https://www.iana.org/time-zones",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tzdata/tzdata-2026f.ebs",
@@ -2549,6 +2717,7 @@
   },
   {
     "name": "utf8proc",
+    "basename": "utf8proc",
     "version": "2.12.0",
     "homepage": "https://juliastrings.github.io/utf8proc/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/utf8proc/utf8proc-2.12.0.ebs",
@@ -2564,6 +2733,7 @@
   },
   {
     "name": "util-linux",
+    "basename": "util-linux",
     "version": "2.42.4",
     "homepage": "https://github.com/util-linux/util-linux",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/util-linux/util-linux-2.42.4.ebs",
@@ -2579,6 +2749,7 @@
   },
   {
     "name": "util-macros",
+    "basename": "util-macros",
     "version": "1.20.2",
     "homepage": "https://www.x.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/util-macros/util-macros-1.20.2.ebs",
@@ -2594,6 +2765,7 @@
   },
   {
     "name": "vim",
+    "basename": "vim",
     "version": "9.2.1514",
     "homepage": "https://www.vim.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/vim/vim-9.2.1514.ebs",
@@ -2609,6 +2781,7 @@
   },
   {
     "name": "wayland",
+    "basename": "wayland",
     "version": "1.26.0",
     "homepage": "https://wayland.freedesktop.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/wayland/wayland-1.26.0.ebs",
@@ -2624,6 +2797,7 @@
   },
   {
     "name": "wayland-protocols",
+    "basename": "wayland-protocols",
     "version": "1.49",
     "homepage": "https://wayland.freedesktop.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/wayland-protocols/wayland-protocols-1.49.ebs",
@@ -2639,6 +2813,7 @@
   },
   {
     "name": "wbg",
+    "basename": "wbg",
     "version": "1.3.0",
     "homepage": "https://codeberg.org/dnkl/wbg",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/wbg/wbg-1.3.0.ebs",
@@ -2654,6 +2829,7 @@
   },
   {
     "name": "which",
+    "basename": "which",
     "version": "2.25",
     "homepage": "https://carlowood.github.io/which/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/which/which-2.25.ebs",
@@ -2669,6 +2845,7 @@
   },
   {
     "name": "wlroots",
+    "basename": "wlroots",
     "version": "0.20.2",
     "homepage": "https://gitlab.freedesktop.org/wlroots/wlroots/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/wlroots/wlroots-0.20.2.ebs",
@@ -2684,6 +2861,7 @@
   },
   {
     "name": "xcb-proto",
+    "basename": "xcb-proto",
     "version": "1.17.0",
     "homepage": "https://www.x.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xcb-proto/xcb-proto-1.17.0.ebs",
@@ -2699,6 +2877,7 @@
   },
   {
     "name": "xkeyboard-config",
+    "basename": "xkeyboard-config",
     "version": "2.49",
     "homepage": "https://xkeyboard-config.freedesktop.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xkeyboard-config/xkeyboard-config-2.49.ebs",
@@ -2714,6 +2893,7 @@
   },
   {
     "name": "xorgproto",
+    "basename": "xorgproto",
     "version": "2026.1",
     "homepage": "https://www.x.org/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xorgproto/xorgproto-2026.1.ebs",
@@ -2732,6 +2912,7 @@
   },
   {
     "name": "xorriso",
+    "basename": "xorriso",
     "version": "1.5.9",
     "homepage": "https://www.gnu.org/software/xorriso/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xorriso/xorriso-1.5.9.ebs",
@@ -2747,6 +2928,7 @@
   },
   {
     "name": "xpt",
+    "basename": "xpt",
     "version": "0.14.1",
     "homepage": "https://sr.ht/~juanvel400/xpt",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt/xpt-0.14.1.ebs",
@@ -2762,6 +2944,7 @@
   },
   {
     "name": "xpt.bootstrapper",
+    "basename": "xpt",
     "version": "0.14.1",
     "homepage": "https://sr.ht/~juanvel400/xpt",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt.bootstrapper/xpt.bootstrapper-0.14.1.ebs",
@@ -2777,6 +2960,7 @@
   },
   {
     "name": "xz",
+    "basename": "xz",
     "version": "5.8.5",
     "homepage": "https://tukaani.org/xz",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xz/xz-5.8.5.ebs",
@@ -2792,6 +2976,7 @@
   },
   {
     "name": "zlib",
+    "basename": "zlib",
     "version": "1.4",
     "homepage": "https://zlib.net",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/zlib/zlib-1.4.ebs",
@@ -2807,6 +2992,7 @@
   },
   {
     "name": "zsh",
+    "basename": "zsh",
     "version": "5.9.2",
     "homepage": "https://zsh.sourceforge.io/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/zsh/zsh-5.9.2.ebs",
@@ -2822,6 +3008,7 @@
   },
   {
     "name": "zstd",
+    "basename": "zstd",
     "version": "1.6.0",
     "homepage": "http://www.zstd.net/",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/zstd/zstd-1.6.0.ebs",
