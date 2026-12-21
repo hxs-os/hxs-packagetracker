@@ -11,6 +11,12 @@ spdx = get_spdx_licensing()
 # packages to filter
 PACKAGE_FILTERS = {"hbase", "libarchive-compat"}
 
+BASENAMES = {
+    "linux-firmware-intel": "linux-firmware",
+    "linux-firmware-realtek": "linux-firmware",
+    "xpt.bootstrapper": "xpt",
+}
+
 
 def vkey(v: str) -> list:
     return [int(n) for n in re.findall(r"\d+", v)]
@@ -70,6 +76,7 @@ def format_entry(d: dict, path: Path) -> dict:
 
     return {
         "name": name,
+        "basename": BASENAMES.get(name, name),
         "version": d["pkgver"],
         "homepage": d["pkghomepage"],
         "recipe": f"https://github.com/hxs-os/hxs-packagetracker/blob/main/{path.as_posix()}",
