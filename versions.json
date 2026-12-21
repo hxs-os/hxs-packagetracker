@@ -800,10 +800,10 @@
   },
   {
     "name": "hello",
-    "version": "0.1.3",
+    "version": "0.1.5",
     "homepage": "https://sr.ht/~juanvel400/hello",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hello/hello-0.1.3.ebs",
-    "source": "https://dl.juanvel400.com/hello/hello-0.1.3.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hello/hello-0.1.5.ebs",
+    "source": "https://dl.juanvel400.com/hello/hello-0.1.5.tar.xz",
     "summary": "simple hello world program",
     "license": "BSD-3-Clause",
     "license_ids": [
@@ -1911,10 +1911,10 @@
   },
   {
     "name": "patch",
-    "version": "2.8",
+    "version": "2.8.1",
     "homepage": "https://www.gnu.org/software/patch",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/patch/patch-2.8.ebs",
-    "source": "https://ftp.gnu.org/gnu/patch/patch-2.8.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/patch/patch-2.8.1.ebs",
+    "source": "https://ftp.gnu.org/gnu/patch/patch-2.8.1.tar.xz",
     "summary": "applies textual changes to files",
     "license": "GPL-3.0-or-later",
     "license_ids": [
@@ -2822,10 +2822,10 @@
   },
   {
     "name": "xz",
-    "version": "5.8.4",
+    "version": "5.8.5",
     "homepage": "https://tukaani.org/xz",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xz/xz-5.8.4.ebs",
-    "source": "https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xz/xz-5.8.5.ebs",
+    "source": "https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.xz",
     "summary": "C89 implementation of the .xz file format",
     "license": "GPL-2.0-or-later",
     "license_ids": [
