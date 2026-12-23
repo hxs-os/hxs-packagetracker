@@ -1,0 +1,36 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=nettle
+pkgver=4.0
+pkgsrc=https://gnu.mirror.constant.com/nettle/nettle-$pkgver.tar.gz
+pkgchecksum=sha256:3addbc00da01846b232fb3bc453538ea5468da43033f21bb345cb1e9073f5094
+pkgdesc="a low-level cryptographic library"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-or-later OR LGPL-3.0-or-later"
+pkghomepage="https://www.lysator.liu.se/~nisse/nettle/"
+pkgdeps="musl,gmp,openssl"
+pkgtriggers="info"
+pkgprovides="libnettle"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-rpath
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+    rm -f "$pkgdir/usr/share/info/dir"
+
+    strip -s "$pkgdir/usr/bin/nettle-hash" \
+        "$pkgdir/usr/bin/nettle-pbkdf2" "$pkgdir/usr/bin/nettle-lfib-stream" \
+        "$pkgdir/usr/bin/pkcs1-conv" "$pkgdir/usr/bin/sexp-conv"
+}
