@@ -1,0 +1,38 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=tcsh
+pkgver=6.24.16
+pkgsrc=https://astron.com/pub/tcsh/tcsh-$pkgver.tar.gz
+pkgchecksum=sha256:4208cf4630fb64d91d81987f854f9570a5a0e8a001a92827def37d0ed8f37364
+pkgdesc="the TENEX C shell"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://www.tcsh.org/"
+pkgdeps="musl,ncurses"
+pkgtriggers="man,shells"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-rpath
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install DESTDIR="$pkgdir"
+
+    strip -s "$pkgdir/usr/bin/tcsh"
+
+    ln -sf tcsh "$pkgdir/usr/bin/csh"
+    ln -sf tcsh.1 "$pkgdir/usr/share/man/man1/csh.1"
+
+    mkdir -p "$pkgdir/usr/share/shells.d"
+    printf "/usr/bin/tcsh\n/bin/tcsh\n\n/bin/csh\n/usr/bin/csh" >"$pkgdir/usr/share/shells.d/tcsh"
+}
