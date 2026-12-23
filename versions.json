@@ -1613,10 +1613,10 @@
   {
     "name": "linux",
     "basename": "linux",
-    "version": "7.3.8",
+    "version": "7.4",
     "homepage": "https://www.kernel.org",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux/linux-7.3.8.ebs",
-    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux/linux-7.4.ebs",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz",
     "summary": "A monolithic Unix-like kernel",
     "license": "GPL-2.0-only WITH Linux-syscall-note",
     "license_ids": [
@@ -1665,10 +1665,10 @@
   {
     "name": "linux-headers",
     "basename": "linux-headers",
-    "version": "7.3.8",
+    "version": "7.4",
     "homepage": "https://kernel.org",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-headers/linux-headers-7.3.8.ebs",
-    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/linux-headers/linux-headers-7.4.ebs",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.4.tar.xz",
     "summary": "headers for linux kernel interfaces",
     "license": "GPL-2.0-only WITH Linux-syscall-note",
     "license_ids": [
