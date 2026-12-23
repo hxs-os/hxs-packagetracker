@@ -1351,6 +1351,38 @@
     ]
   },
   {
+    "name": "libmnl",
+    "basename": "libmnl",
+    "version": "1.0.5",
+    "homepage": "https://netfilter.org/projects/libmnl/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libmnl/libmnl-1.0.5.ebs",
+    "source": "https://netfilter.org/projects/libmnl/files/libmnl-1.0.5.tar.bz2",
+    "summary": "a minimalistic user-space library oriented to Netlink developers",
+    "license": "LGPL-2.1-or-later",
+    "license_ids": [
+      "LGPL-2.1-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "libnftnl",
+    "basename": "libnftnl",
+    "version": "1.3.2",
+    "homepage": "https://netfilter.org/projects/libnftnl/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libnftnl/libnftnl-1.3.2.ebs",
+    "source": "https://netfilter.org/projects/libnftnl/files/libnftnl-1.3.2.tar.xz",
+    "summary": "a user-space library providing a low-level netlink API",
+    "license": "GPL-2.0-or-later",
+    "license_ids": [
+      "GPL-2.0-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "libnl",
     "basename": "libnl",
     "version": "3.12.0",
@@ -1870,6 +1902,22 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "nftables",
+    "basename": "nftables",
+    "version": "1.1.7",
+    "homepage": "https://netfilter.org/projects/nftables",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nftables/nftables-1.1.7.ebs",
+    "source": "https://netfilter.org/projects/nftables/files/nftables-1.1.7.tar.xz",
+    "summary": "Netfilter tables user-space tools",
+    "license": "GPL-2.0-only",
+    "license_ids": [
+      "GPL-2.0-only"
     ],
     "maintainers": [
       "me@juanvel400.com"
