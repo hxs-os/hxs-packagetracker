@@ -772,6 +772,22 @@
     ]
   },
   {
+    "name": "go",
+    "basename": "go",
+    "version": "1.27.5",
+    "homepage": "https://go.dev",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/go/go-1.27.5.ebs",
+    "source": "https://go.dev/dl/go1.27.5.src.tar.gz",
+    "summary": "An open-source programming language supported by Google.",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "gperf",
     "basename": "gperf",
     "version": "3.3",
@@ -1495,6 +1511,22 @@
     ]
   },
   {
+    "name": "libusb",
+    "basename": "libusb",
+    "version": "1.0.30",
+    "homepage": "https://libusb.info/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libusb/libusb-1.0.30.ebs",
+    "source": "https://github.com/libusb/libusb/releases/download/v1.0.30/libusb-1.0.30.tar.bz2",
+    "summary": "A cross-platform library to access USB devices.",
+    "license": "LGPL-2.1-or-later",
+    "license_ids": [
+      "LGPL-2.1-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "libuv",
     "basename": "libuv",
     "version": "1.53.0",
@@ -1934,6 +1966,23 @@
     "license": "MIT",
     "license_ids": [
       "MIT"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "nettle",
+    "basename": "nettle",
+    "version": "4.0",
+    "homepage": "https://www.lysator.liu.se/~nisse/nettle/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/nettle/nettle-4.0.ebs",
+    "source": "https://gnu.mirror.constant.com/nettle/nettle-4.0.tar.gz",
+    "summary": "a low-level cryptographic library",
+    "license": "GPL-2.0-or-later OR LGPL-3.0-or-later",
+    "license_ids": [
+      "GPL-2.0-or-later",
+      "LGPL-3.0-or-later"
     ],
     "maintainers": [
       "me@juanvel400.com"
@@ -2775,6 +2824,22 @@
     "license": "LGPL-2.1-or-later",
     "license_ids": [
       "LGPL-2.1-or-later"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "tcsh",
+    "basename": "tcsh",
+    "version": "6.24.16",
+    "homepage": "https://www.tcsh.org/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/tcsh/tcsh-6.24.16.ebs",
+    "source": "https://astron.com/pub/tcsh/tcsh-6.24.16.tar.gz",
+    "summary": "the TENEX C shell",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
     ],
     "maintainers": [
       "me@juanvel400.com"
