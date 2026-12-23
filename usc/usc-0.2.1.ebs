@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=usc
+pkgver=0.2.1
+pkgsrc=https://dl.juanvel400.com/usc/usc-$pkgver.tar.xz
+pkgchecksum=sha256:47fad2268784fe77f491a8281fe8948fce9c25dc6c68d19871256cb607743849
+pkgdesc="CGI link shortener"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/usc"
+pkgdeps="musl,gdbm,libbsd"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}
