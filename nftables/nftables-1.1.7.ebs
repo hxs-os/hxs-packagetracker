@@ -1,0 +1,31 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=nftables
+pkgver=1.1.7
+pkgsrc=https://netfilter.org/projects/nftables/files/nftables-$pkgver.tar.xz
+pkgchecksum=sha256:a6fbf060d8d4fff001517a2b94f356bb4366bfbf0ba366366f9d27cc38caa58f
+pkgdesc="Netfilter tables user-space tools"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-only"
+pkghomepage="https://netfilter.org/projects/nftables"
+pkgdeps="musl,libmnl,libnftnl,libedit,gmp"
+pkgtriggers="man"
+pkgprovides="libnftables"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --with-cli=editline
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
