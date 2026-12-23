@@ -1,0 +1,28 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=rust-mdbook
+pkgver=0.5.4
+pkgsrc=https://github.com/rust-lang/mdBook/archive/refs/tags/v$pkgver/mdbook-$pkgver.tar.gz
+pkgchecksum=sha256:107614330c35c77d53b6f6ce7826c50eed087650efe5646a4d0a16ca6bf5544b
+pkgdesc="a utility to create modern online books from Markdown files."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MPL-2.0"
+pkghomepage="https://rust-lang.github.io/mdBook/"
+pkgdeps="musl"
+pkgmakedeps="rustc"
+
+build() {
+    cargo build --release
+}
+
+check() {
+    cargo test --release
+}
+
+package() {
+    install -d "$pkgdir/usr/bin"
+    install -s -m755 "target/release/mdbook" "$pkgdir/usr/bin/mdbook"
+}
