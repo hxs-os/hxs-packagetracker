@@ -2471,6 +2471,38 @@
     ]
   },
   {
+    "name": "rust-bindgen",
+    "basename": "rust-bindgen",
+    "version": "0.73.2",
+    "homepage": "https://rust-lang.github.io/rust-bindgen/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rust-bindgen/rust-bindgen-0.73.2.ebs",
+    "source": "https://github.com/rust-lang/rust-bindgen/archive/refs/tags/v0.73.2/rust-bindgen-0.73.2.tar.gz",
+    "summary": "automatically generates Rust FFI bindings to C (and some C++) libraries.",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
+    "name": "rust-mdbook",
+    "basename": "rust-mdbook",
+    "version": "0.5.4",
+    "homepage": "https://rust-lang.github.io/mdBook/",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rust-mdbook/rust-mdbook-0.5.4.ebs",
+    "source": "https://github.com/rust-lang/mdBook/archive/refs/tags/v0.5.4/mdbook-0.5.4.tar.gz",
+    "summary": "a utility to create modern online books from Markdown files.",
+    "license": "MPL-2.0",
+    "license_ids": [
+      "MPL-2.0"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "rustc",
     "basename": "rustc",
     "version": "1.100.1",
