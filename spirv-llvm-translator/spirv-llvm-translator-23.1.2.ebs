@@ -10,7 +10,7 @@ pkgchecksum=sha256:b657254b5e0a2dda7914a8cb1eace467f22847d75d877b83829026c1452f8
 pkgdesc="a bi-directional translation library between LLVM IR and SPIR-V"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="NCSA"
-pkghomepage="https://github.com/KhronosGroup/SPIRV-Tools"
+pkghomepage="https://github.com/KhronosGroup/SPIRV-LLVM-Translator"
 pkgdeps="musl,spirv-tools,llvm,libxml2"
 pkgmakedeps="cmake,ninja"
 

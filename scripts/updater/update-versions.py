@@ -15,6 +15,10 @@ BASENAMES = {
     "linux-firmware-intel": "linux-firmware",
     "linux-firmware-realtek": "linux-firmware",
     "xpt.bootstrapper": "xpt",
+    "grub-efi": "grub",
+    "sqlite3": "sqlite",
+    "libisl": "isl",
+    "rustc": "rust",
 }
 
 

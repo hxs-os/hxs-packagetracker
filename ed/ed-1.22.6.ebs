@@ -1,5 +1,10 @@
 #!/bin/sh
 
+# The 'ed-1.22.6.tar.xz` source is a repackage of the lz-compressed tarball available in
+# https://ftp.gnu.org/gnu/ed/ed-1.22.6.tar.lz
+# inner tar checksum:
+# sha256:83aed76c84884344c5ccea39f6f9f2b4cde43e78e2078b4a09e38edbbd9d5f7a
+
 #ebs.formulae
 ebsver=1
 
