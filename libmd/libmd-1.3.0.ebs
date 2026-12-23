@@ -1,0 +1,29 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libmd
+pkgver=1.3.0
+pkgsrc=https://libbsd.freedesktop.org/releases/libmd-$pkgver.tar.xz
+pkgchecksum=sha256:fc0f1eb6b6766470326f2c014693809190e67dba84274a6fbae9d4912d066706
+pkgdesc="message digest functions from BSD systems"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://libbsd.freedesktop.org"
+pkgdeps="musl"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-year2038
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
