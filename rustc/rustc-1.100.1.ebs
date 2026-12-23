@@ -1,0 +1,37 @@
+#!/bin/sh
+
+export LIBSQLITE3_SYS_USE_PKG_CONFIG=1
+
+#ebs.formulae
+ebsver=1
+
+pkgname=rustc
+pkgver=1.100.1
+pkgsrc=https://static.rust-lang.org/dist/rustc-$pkgver-src.tar.xz
+pkgchecksum=sha256:0478d9d8c0e462dfc51bc277c77dab80de8f93d83a39ad8f258bf92e6678a5ad
+pkgdesc="a compiler for the Rust programming language"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="MIT OR Apache-2.0"
+pkghomepage="https://rust-lang.org"
+pkgdeps="musl,llvm,curl,sqlite3,openssl,zlib,gcc"
+pkgmakedeps="cmake"
+pkgcheckdeps="git"
+pkgprovides="librustc"
+
+prepare() {
+    cp "$filesdir/$pkgver-bootstrap.toml" ./bootstrap.toml
+}
+
+build() {
+    ./x.py build ${BUILDFLAGS:-}
+}
+
+check() {
+    ./x.py test --no-fail-fast
+}
+
+package() {
+    DESTDIR="$pkgdir" ./x.py install
+    rm -f "$pkgdir/usr/lib/rustlib/install.log" "$pkgdir/usr/lib/rustlib/uninstall.sh" \
+        "$pkgdir/usr/lib/rustlib/manifest-"*
+}
