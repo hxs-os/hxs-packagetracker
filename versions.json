@@ -714,7 +714,7 @@
     "homepage": "https://www.gnu.org/software/gettext",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/gettext/gettext-1.0.ebs",
     "source": "https://ftp.gnu.org/pub/gnu/gettext/gettext-1.0.tar.xz",
-    "summary": "utilities for internalization and localization",
+    "summary": "utilities for internationalization and localization",
     "license": "GPL-3.0-or-later",
     "license_ids": [
       "GPL-3.0-or-later"
@@ -821,7 +821,7 @@
   },
   {
     "name": "grub-efi",
-    "basename": "grub-efi",
+    "basename": "grub",
     "version": "2.14",
     "homepage": "https://www.gnu.org/software/grub",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/grub-efi/grub-efi-2.14.ebs",
@@ -1352,7 +1352,7 @@
   },
   {
     "name": "libisl",
-    "basename": "libisl",
+    "basename": "isl",
     "version": "0.28",
     "homepage": "https://libisl.sourceforge.io",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/libisl/libisl-0.28.ebs",
@@ -2553,7 +2553,7 @@
   },
   {
     "name": "rustc",
-    "basename": "rustc",
+    "basename": "rust",
     "version": "1.100.1",
     "homepage": "https://rust-lang.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rustc/rustc-1.100.1.ebs",
@@ -2705,7 +2705,7 @@
     "name": "spirv-llvm-translator",
     "basename": "spirv-llvm-translator",
     "version": "23.1.2",
-    "homepage": "https://github.com/KhronosGroup/SPIRV-Tools",
+    "homepage": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/spirv-llvm-translator/spirv-llvm-translator-23.1.2.ebs",
     "source": "https://github.com/KhronosGroup/SPIRV-LLVM-Translator/archive/v23.1.2/SPIRV-LLVM-Translator-23.1.2.tar.gz",
     "summary": "a bi-directional translation library between LLVM IR and SPIR-V",
@@ -2735,7 +2735,7 @@
   },
   {
     "name": "sqlite3",
-    "basename": "sqlite3",
+    "basename": "sqlite",
     "version": "3.53.4",
     "homepage": "https://www.sqlite.org",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/sqlite3/sqlite3-3.53.4.ebs",
