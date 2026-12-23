@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="LGPL-2.1-or-later"
 pkghomepage="https://docs.gtk.org/glib/"
 pkgdeps="musl,util-linux"
-pkgmakedeps="meson,ninja"
 
 build() {
     meson setup build ${MESONFLAGS:-} \

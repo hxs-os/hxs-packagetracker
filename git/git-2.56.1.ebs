@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="GPL-2.0-only"
 pkghomepage="https://git-scm.com/"
 pkgdeps="musl,zlib,curl,openssl,openssh,perl,python,expat,pcre2"
-pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 
 build() {

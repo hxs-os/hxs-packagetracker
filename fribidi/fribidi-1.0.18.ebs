@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="LGPL-2.1-or-later"
 pkghomepage="https://github.com/fribidi/fribidi"
 pkgdeps="musl"
-pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 pkgprovides="libfribidi"
 

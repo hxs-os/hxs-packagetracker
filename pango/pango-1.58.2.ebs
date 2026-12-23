@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="LGPL-2.0-only"
 pkghomepage="https://gitlab.gnome.org/GNOME/pango"
 pkgdeps="musl,freetype,fontconfig,pixman,cairo,pcre2,glib,harfbuzz,fribidi"
-pkgmakedeps="meson,ninja"
 pkgprovides="libpango"
 
 build() {

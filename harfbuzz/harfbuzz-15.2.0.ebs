@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="http://harfbuzz.github.io/"
 pkgdeps="musl,libpng,glib,cairo,freetype"
-pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 pkgprovides="libharfbuzz"
 

@@ -55,7 +55,6 @@ pkgmaintainer=""
 pkglicense=""
 pkghomepage=""
 pkgdeps="musl"
-pkgmakedeps="meson,ninja"
 # pkgtriggers="man"
 # pkgprovides="lib$LIBNAME"
 

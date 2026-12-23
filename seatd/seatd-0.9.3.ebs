@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://sr.ht/~kennylevinsen/seatd/"
 pkgdeps="musl"
-pkgmakedeps="meson,ninja"
 pkgprovides="libseat"
 pkgtriggers="sysusers"
 

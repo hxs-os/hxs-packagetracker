@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://wiki.freedesktop.org/Software/fontconfig/"
 pkgdeps="musl,freetype,libxml2"
-pkgmakedeps="meson,ninja"
 
 build() {
     meson setup build ${MESONFLAGS:-} \

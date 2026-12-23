@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="AFL-2.1 OR GPL-2.0-or-later"
 pkghomepage="https://wiki.freedesktop.org/Software/dbus/"
 pkgdeps="musl,pcre2,glib"
-pkgmakedeps="meson,ninja"
 pkgprovides="libdbus"
 
 build() {

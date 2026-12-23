@@ -13,7 +13,6 @@ pkglicense="pkgconf"
 pkghomepage="https://github.com/pkgconf/pkgconf"
 pkgprovides="pkg-config"
 pkgdeps="musl"
-pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 
 build() {

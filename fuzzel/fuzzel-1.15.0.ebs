@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://codeberg.org/dnkl/fuzzel"
 pkgdeps="musl,libpng,tllist,fcft"
-pkgmakedeps="meson,ninja"
 pkgtriggers="man"
 
 build() {

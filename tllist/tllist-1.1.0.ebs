@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://codeberg.org/dnkl/tllist"
 pkgdeps="musl"
-pkgmakedeps="meson,ninja"
 
 build() {
     meson setup build ${MESONFLAGS:-} \

@@ -12,7 +12,6 @@ pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="MIT"
 pkghomepage="https://xkeyboard-config.freedesktop.org/"
 pkgdeps="musl,libxkbcommon"
-pkgmakedeps="meson,ninja"
 
 build() {
     meson setup build ${MESONFLAGS:-} \
