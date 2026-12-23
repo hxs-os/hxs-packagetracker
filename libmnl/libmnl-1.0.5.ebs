@@ -1,0 +1,28 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libmnl
+pkgver=1.0.5
+pkgsrc=https://netfilter.org/projects/libmnl/files/libmnl-$pkgver.tar.bz2
+pkgchecksum=sha256:274b9b919ef3152bfb3da3a13c950dd60d6e2bcd54230ffeca298d03b40d0525
+pkgdesc="a minimalistic user-space library oriented to Netlink developers"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LGPL-2.1-or-later"
+pkghomepage="https://netfilter.org/projects/libmnl/"
+pkgdeps="musl"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
