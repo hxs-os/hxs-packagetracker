@@ -2796,6 +2796,22 @@
     ]
   },
   {
+    "name": "usc",
+    "basename": "usc",
+    "version": "0.2.1",
+    "homepage": "https://sr.ht/~juanvel400/usc",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/usc/usc-0.2.1.ebs",
+    "source": "https://dl.juanvel400.com/usc/usc-0.2.1.tar.xz",
+    "summary": "CGI link shortener",
+    "license": "BSD-3-Clause",
+    "license_ids": [
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "utf8proc",
     "basename": "utf8proc",
     "version": "2.12.0",
