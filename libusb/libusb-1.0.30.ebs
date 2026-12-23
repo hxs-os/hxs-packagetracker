@@ -1,0 +1,29 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libusb
+pkgver=1.0.30
+pkgsrc=https://github.com/libusb/libusb/releases/download/v$pkgver/libusb-$pkgver.tar.bz2
+pkgchecksum=sha256:fea36f34f9156400209595e300840767ab1a385ede1dc7ee893015aea9c6dbaf
+pkgdesc="A cross-platform library to access USB devices."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LGPL-2.1-or-later"
+pkghomepage="https://libusb.info/"
+pkgdeps="musl,eudev"
+pkgtriggers="man"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
