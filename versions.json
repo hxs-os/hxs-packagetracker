@@ -935,10 +935,10 @@
   {
     "name": "hxs-base",
     "basename": "hxs-base",
-    "version": "0.4.1",
-    "homepage": "https://sr.ht/~juanvel400/hxs-base",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.4.1.ebs",
-    "source": "https://github.com/hxs-os/hxs-base/releases/download/v0.4.1/hxs-base-0.4.1.tar.gz",
+    "version": "0.5.0",
+    "homepage": "https://github.com/hxs-os/hxs-base",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/hxs-base/hxs-base-0.5.0.ebs",
+    "source": "https://github.com/hxs-os/hxs-base/releases/download/v0.5.0/hxs-base-0.5.0.tar.gz",
     "summary": "base files for an HxS system",
     "license": "BSD-3-Clause",
     "license_ids": [
