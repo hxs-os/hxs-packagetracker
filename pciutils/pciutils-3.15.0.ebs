@@ -1,0 +1,25 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=pciutils
+pkgver=3.15.0
+pkgsrc=https://github.com/pciutils/pciutils/releases/download/v$pkgver/pciutils-$pkgver.tar.gz
+pkgchecksum=sha256:a42e6e3f76fb6b1f6ac2e08cdd151f6bf78bc4f6312c591f4b6ec197582ede3a
+pkgdesc="PCI bus configuration space access library and tools."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-or-later"
+pkghomepage="https://mj.ucw.cz/sw/pciutils/"
+pkgdeps="musl,hwdata,zlib,eudev,kmod"
+pkgtriggers="man"
+
+build() {
+    make PREFIX=/usr
+}
+
+package() {
+    make install DESTDIR="$pkgdir" PREFIX=/usr
+    strip -s "$pkgdir/usr/bin/lspci" "$pkgdir/usr/sbin/pcilmr" \
+        "$pkgdir/usr/sbin/setpci"
+}
