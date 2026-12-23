@@ -1,0 +1,58 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=go
+pkgver=1.27.5
+pkgsrc=https://go.dev/dl/go$pkgver.src.tar.gz
+pkgchecksum=sha256:72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
+pkgdesc="An open-source programming language supported by Google."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://go.dev"
+pkgdeps="musl"
+pkgmakedeps="rswc,bash"
+
+build() {
+    case "$(uname -m)" in
+    x86_64)
+        ;;
+    *)
+        echo "! the go-$pkgver formula only supports x86_64" >&2
+        return 1
+        ;;
+    esac
+
+    workdir="$(pwd)"
+
+    echo "* rswc is downloading go$pkgver.linux-amd64.tar.gz"
+    rswc -o "go$pkgver.linux-amd64.tar.gz" "https://go.dev/dl/go$pkgver.linux-amd64.tar.gz"
+    mkdir -p "./go-bin"
+    tar -xf "go$pkgver.linux-amd64.tar.gz" -C "./go-bin"
+
+    (
+        export GOROOT_FINAL=/usr/lib/go
+        export GOROOT_BOOTSTRAP="$workdir/go-bin/go"
+        cd src || return 1
+        ./make.bash -v
+    )
+}
+
+check() {
+    (
+        cd src || return 1
+        PATH="$(pwd)/../bin:$PATH" ./run.bash -no-rebuild
+    )
+}
+
+package() {
+    install -d "$pkgdir/usr/lib/go" "$pkgdir/usr/bin"
+
+    cp -a bin doc lib misc pkg src go.mod "$pkgdir/usr/lib/go/" 2>/dev/null || cp -Rp . "$pkgdir/usr/lib/go/"
+
+    rm -rf "$pkgdir/usr/lib/go/go-bin" "$pkgdir/usr/lib/go"/go*.tar.gz
+
+    ln -sf ../lib/go/bin/go "$pkgdir/usr/bin/go"
+    ln -sf ../lib/go/bin/gofmt "$pkgdir/usr/bin/gofmt"
+}
