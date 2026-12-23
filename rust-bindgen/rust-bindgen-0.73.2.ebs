@@ -1,0 +1,27 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=rust-bindgen
+pkgver=0.73.2
+pkgsrc=https://github.com/rust-lang/rust-bindgen/archive/refs/tags/v$pkgver/rust-bindgen-$pkgver.tar.gz
+pkgchecksum=sha256:5fc3277dd334e4bbbd7bdb8cad5d4fb87a667b2e95a2bae350a8d5424c280629
+pkgdesc="automatically generates Rust FFI bindings to C (and some C++) libraries."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://rust-lang.github.io/rust-bindgen/"
+pkgdeps="musl,rustc"
+
+build() {
+    cargo build --release
+}
+
+check() {
+    cargo test --release
+}
+
+package() {
+    install -d "$pkgdir/usr/bin"
+    install -s -m755 target/release/bindgen "$pkgdir/usr/bin/bindgen"
+}
