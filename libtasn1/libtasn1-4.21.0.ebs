@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libtasn1
+pkgver=4.21.0
+pkgsrc=https://ftpmirror.gnu.org/libtasn1/libtasn1-$pkgver.tar.gz
+pkgchecksum=sha256:1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87
+pkgdesc="a small ASN.1 library"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="LGPL-2.1-or-later"
+pkghomepage="https://www.gnu.org/software/libtasn1"
+pkgdeps="musl"
+pkgtriggers="man,info"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --enable-year2038
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
