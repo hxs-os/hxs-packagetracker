@@ -26,7 +26,6 @@ check() {
 
 package() {
     make install DESTDIR="$pkgdir"
-    rm -f "$pkgdir/usr/share/info/dir"
 
     mkdir -p "$pkgdir/usr/share/xpt/triggers"
     cat <<EOF >"$pkgdir/usr/share/xpt/triggers/info"

@@ -28,7 +28,6 @@ check() {
 
 package() {
     make install DESTDIR="$pkgdir"
-    rm -f "$pkgdir/usr/share/info/dir"
 
     strip -s "$pkgdir/usr/bin/nettle-hash" \
         "$pkgdir/usr/bin/nettle-pbkdf2" "$pkgdir/usr/bin/nettle-lfib-stream" \

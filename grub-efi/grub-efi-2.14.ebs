@@ -39,7 +39,6 @@ check() {
 
 package() {
     make install-strip DESTDIR="$pkgdir"
-    rm -f "$pkgdir/usr/share/info/dir"
 
     install -d "$pkgdir/etc/default"
     install -m644 "$filesdir/default-$pkgver" "$pkgdir/etc/default/grub"
