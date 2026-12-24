@@ -1,0 +1,31 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libgpg-error
+pkgver=1.62
+pkgsrc=https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-$pkgver.tar.bz2
+pkgchecksum=sha256:d83366a8b18ed79fcd8225bf5711bf7091edde40728b6a490b8ad0a7c012efd7
+pkgdesc="a small library that defines common error values for all GnuPG components"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-or-later"
+pkghomepage="https://gnupg.org/software/libgpg-error"
+pkgdeps="musl"
+pkgtriggers="man,info"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --disable-rpath --enable-year2038 --disable-nls
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+    rm -f "$pkgdir/usr/share/info/dir"
+}
