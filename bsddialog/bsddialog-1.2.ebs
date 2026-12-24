@@ -32,4 +32,7 @@ package() {
     strip -s "$pkgdir/usr/bin/bsddialog"
     strip -S "$pkgdir/usr/lib/libbsddialog.so.$pkgver"
 
+    install -d "$pkgdir/usr/lib/pkgconfig"
+    install -m644 "$filesdir/$pkgver.pc" "$pkgdir/usr/lib/pkgconfig/bsddialog.pc"
+
 }

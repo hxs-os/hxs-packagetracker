@@ -1,0 +1,10 @@
+prefix=/usr
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: bsddialog
+Description: TUI Dialogs and Widgets
+Version: 1.2
+Requires.private: ncurses
+Libs: -L${libdir} -lbsddialog
+Cflags: -I${includedir}
