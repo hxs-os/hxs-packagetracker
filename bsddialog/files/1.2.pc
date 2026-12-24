@@ -5,6 +5,6 @@ libdir=${prefix}/lib
 Name: bsddialog
 Description: TUI Dialogs and Widgets
 Version: 1.2
-Requires.private: ncurses
+Requires.private: ncursesw
 Libs: -L${libdir} -lbsddialog
 Cflags: -I${includedir}
