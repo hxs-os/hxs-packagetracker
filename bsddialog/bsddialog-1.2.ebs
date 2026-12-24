@@ -1,0 +1,35 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=bsddialog
+pkgver=1.2
+pkgsrc=https://gitlab.com/alfix/bsddialog/-/archive/$pkgver/bsddialog-$pkgver.tar.gz
+pkgchecksum=sha256:09beefe5a74c63a975e0e5d53f6f4a0d65b6be832bdfb81862a1c3f423a68eda
+pkgdesc="TUI Dialogs and Widgets"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-2-Clause"
+pkghomepage="https://gitlab.com/alfix/bsddialog"
+pkgdeps="musl,ncurses"
+pkgprovides="libbsddialog"
+
+prepare() {
+    sed "s/-ltinfo/-ltinfow/g" lib/GNUmakefile >lib/GNUmakefile.tmp
+    mv lib/GNUmakefile.tmp lib/GNUmakefile
+
+    sed "s/-ltinfo/-ltinfow/g" utility/GNUmakefile >utility/GNUmakefile.tmp
+    mv utility/GNUmakefile.tmp utility/GNUmakefile
+}
+
+build() {
+    CC=${CC:-gcc} make
+}
+
+package() {
+    CC=${CC:-gcc} make install DESTDIR="$pkgdir" PREFIX=/usr
+
+    strip -s "$pkgdir/usr/bin/bsddialog"
+    strip -S "$pkgdir/usr/lib/libbsddialog.so.$pkgver"
+
+}

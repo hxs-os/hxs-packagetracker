@@ -5,7 +5,7 @@ ebsver=1
 
 pkgname=ncurses
 pkgver=6.6
-pkgsrc=https://ftp.gnu.org/gnu/ncurses/ncurses-$pkgver.tar.gz
+pkgsrc=https://ftpmirror.gnu.org/gnu/ncurses/ncurses-$pkgver.tar.gz
 pkgchecksum=sha256:355b4cbbed880b0381a04c46617b7656e362585d52e9cf84a67e2009b749ff11
 pkgdesc="software emulation of curses"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
@@ -29,9 +29,8 @@ build() {
 package() {
     make install DESTDIR="$pkgdir"
 
-    for lib in ncurses ncurses++ form panel menu tinfo; do
-        ln -sf lib${lib}w.so "$pkgdir/usr/lib/lib${lib}.so"
-    done
-
-    ln -sf libcurses.so "$pkgdir/usr/lib/libncursesw.so"
+    strip -s "$pkgdir/usr/bin/reset" \
+        "$pkgdir/usr/bin/tset" "$pkgdir/usr/bin/tput" "$pkgdir/usr/bin/tabs" \
+        "$pkgdir/usr/bin/clear" "$pkgdir/usr/bin/infocmp" "$pkgdir/usr/bin/captoinfo" \
+        "$pkgdir/usr/bin/infotocap" "$pkgdir/usr/bin/toe" "$pkgdir/usr/bin/tic"
 }
