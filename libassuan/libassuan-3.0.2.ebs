@@ -1,0 +1,29 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=libassuan
+pkgver=3.0.2
+pkgsrc=https://gnupg.org/ftp/gcrypt/libassuan/libassuan-$pkgver.tar.bz2
+pkgchecksum=sha256:d2931cdad266e633510f9970e1a2f346055e351bb19f9b78912475b8074c36f6
+pkgdesc="A small library implementing the Assuan protocol"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-3.0-or-later"
+pkghomepage="https://gnupg.org/software/libassuan"
+pkgdeps="musl,libgpg-error"
+pkgtriggers="info"
+
+build() {
+    ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
