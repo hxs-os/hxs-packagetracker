@@ -160,6 +160,22 @@
     ]
   },
   {
+    "name": "bsddialog",
+    "basename": "bsddialog",
+    "version": "1.2",
+    "homepage": "https://gitlab.com/alfix/bsddialog",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/bsddialog/bsddialog-1.2.ebs",
+    "source": "https://gitlab.com/alfix/bsddialog/-/archive/1.2/bsddialog-1.2.tar.gz",
+    "summary": "TUI Dialogs and Widgets",
+    "license": "BSD-2-Clause",
+    "license_ids": [
+      "BSD-2-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "btrfs-progs",
     "basename": "btrfs-progs",
     "version": "7.3",
@@ -1961,7 +1977,7 @@
     "version": "6.6",
     "homepage": "https://invisible-island.net/ncurses/ncurses.html",
     "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/ncurses/ncurses-6.6.ebs",
-    "source": "https://ftp.gnu.org/gnu/ncurses/ncurses-6.6.tar.gz",
+    "source": "https://ftpmirror.gnu.org/gnu/ncurses/ncurses-6.6.tar.gz",
     "summary": "software emulation of curses",
     "license": "MIT",
     "license_ids": [
