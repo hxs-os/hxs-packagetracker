@@ -15,7 +15,7 @@ pkgdeps="musl,gmp,mpfr,mpc,libisl,zlib,binutils"
 pkgtriggers="man,info"
 pkgprovides="libstdc++,libgcc,libatomic,libcc1"
 
-_triple="${TARGET_TRIPLE:-$(cc -dumpmachine)}"
+_triple="${TARGET_TRIPLE:-$(gcc -dumpmachine)}"
 
 prepare() {
     case $(uname -m) in
@@ -46,4 +46,5 @@ build() {
 
 package() {
     make -C build install-strip DESTDIR="$pkgdir"
+    ln -sf gcc "$pkgdir/usr/bin/cc"
 }
