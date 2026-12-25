@@ -1,0 +1,30 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=iputils
+pkgver=20250605
+pkgsrc=https://github.com/iputils/iputils/releases/download/$pkgver/iputils-$pkgver.tar.xz
+pkgchecksum=sha256:6f213700dbf96b5cc4499ca70cb15ecd69c09f405b06785bb4a1a10b572b6276
+pkgdesc="A set of small useful utilities for Linux networking."
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-2.0-or-later AND BSD-3-Clause"
+pkghomepage="https://github.com/iputils/iputils"
+pkgdeps="musl,libcap"
+pkgtriggers="man"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --libdir=lib --buildtype=release -DUSE_IDN=false
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}

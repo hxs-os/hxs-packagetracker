@@ -4,9 +4,9 @@
 ebsver=1
 
 pkgname=xpt.bootstrapper
-pkgver=0.14.1
+pkgver=0.15.0
 pkgsrc=https://dl.juanvel400.com/xpt/xpt-$pkgver.tar.xz
-pkgchecksum=sha256:2decdd7077bdc7838487cb9d730ee10713d93821fd697fd60cc69635cb584783
+pkgchecksum=sha256:1ae31492cf4c74cc7d257066a47b66e2f0dfa3faa1e32a52a981bd8755ecaadd
 pkgdesc="a static build of xpt used for bootstrapping"
 pkgmaintainer="juanvel400 <me@juanvel400.com>"
 pkglicense="BSD-3-Clause"
@@ -19,8 +19,8 @@ build() {
         --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
         --buildtype=release -Dtests=enabled -Ddoxygen=disabled \
         -Debt=enabled -Debt_only=disabled -Dlibxpt=enabled \
-        -Dnetworking=enabled -Ddoc=enabled -Dshell_completions=enabled \
-        -Dstatic=true -Dxpt=enabled -Ddefault_library=static --libdir=lib
+        -Dnetworking=enabled -Ddoc=enabled --libdir=lib \
+        -Dstatic=true -Dxpt=enabled -Ddefault_library=static
     meson compile -C build
 }
 
