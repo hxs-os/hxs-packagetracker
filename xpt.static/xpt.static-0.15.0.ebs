@@ -1,0 +1,33 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=xpt.static
+pkgver=0.15.0
+pkgsrc=https://dl.juanvel400.com/xpt/xpt-$pkgver.tar.xz
+pkgchecksum=sha256:1ae31492cf4c74cc7d257066a47b66e2f0dfa3faa1e32a52a981bd8755ecaadd
+pkgdesc="a static build of xpt, lacking the networking subsystem"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="BSD-3-Clause"
+pkghomepage="https://sr.ht/~juanvel400/xpt"
+pkgmakedeps="sqlite3,libarchive"
+pkgprovides="system:xpt,libxpt"
+
+build() {
+    meson setup build ${MESONFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --buildtype=release -Dtests=enabled -Ddoxygen=disabled \
+        -Debt=enabled -Debt_only=disabled -Dlibxpt=enabled \
+        -Dnetworking=disabled -Ddoc=enabled -Dshell_completions=enabled \
+        -Dstatic=true -Dxpt=enabled -Ddefault_library=static --libdir=lib
+    meson compile -C build
+}
+
+check() {
+    meson test -C build
+}
+
+package() {
+    meson install -C build --strip --destdir "$pkgdir"
+}
