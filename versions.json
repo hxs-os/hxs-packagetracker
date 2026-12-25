@@ -3251,10 +3251,10 @@
   {
     "name": "xpt",
     "basename": "xpt",
-    "version": "0.14.1",
+    "version": "0.15.0",
     "homepage": "https://sr.ht/~juanvel400/xpt",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt/xpt-0.14.1.ebs",
-    "source": "https://dl.juanvel400.com/xpt/xpt-0.14.1.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt/xpt-0.15.0.ebs",
+    "source": "https://dl.juanvel400.com/xpt/xpt-0.15.0.tar.xz",
     "summary": "the xpt package-management suite",
     "license": "BSD-3-Clause",
     "license_ids": [
