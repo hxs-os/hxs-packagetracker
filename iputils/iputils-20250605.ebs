@@ -13,6 +13,7 @@ pkglicense="GPL-2.0-or-later AND BSD-3-Clause"
 pkghomepage="https://github.com/iputils/iputils"
 pkgdeps="musl,libcap"
 pkgtriggers="man"
+pkgprovides="system:iputils"
 
 build() {
     meson setup build ${MESONFLAGS:-} \

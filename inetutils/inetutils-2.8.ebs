@@ -13,6 +13,7 @@ pkglicense="GPL-3.0-or-later"
 pkghomepage="https://gnu.org/software/inetutils"
 pkgdeps="musl"
 pkgtriggers="man,info"
+pkgprovides="system:iputils"
 
 build() {
     ./configure ${CONFIGUREFLAGS:-} \
