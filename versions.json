@@ -259,10 +259,10 @@
   {
     "name": "coreutils",
     "basename": "coreutils",
-    "version": "9.12",
+    "version": "9.13",
     "homepage": "https://www.gnu.org/software/coreutils/",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/coreutils/coreutils-9.12.ebs",
-    "source": "https://ftp.gnu.org/gnu/coreutils/coreutils-9.12.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/coreutils/coreutils-9.13.ebs",
+    "source": "https://ftp.gnu.org/gnu/coreutils/coreutils-9.13.tar.xz",
     "summary": "standard file, shell, and text manipulation utilities of the GNU system",
     "license": "GPL-3.0-or-later",
     "license_ids": [
@@ -2650,10 +2650,10 @@
   {
     "name": "rustc",
     "basename": "rust",
-    "version": "1.100.1",
+    "version": "1.101.0",
     "homepage": "https://rust-lang.org",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rustc/rustc-1.100.1.ebs",
-    "source": "https://static.rust-lang.org/dist/rustc-1.100.1-src.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/rustc/rustc-1.101.0.ebs",
+    "source": "https://static.rust-lang.org/dist/rustc-1.101.0-src.tar.xz",
     "summary": "a compiler for the Rust programming language",
     "license": "MIT OR Apache-2.0",
     "license_ids": [
