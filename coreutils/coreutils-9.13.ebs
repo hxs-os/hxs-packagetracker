@@ -1,0 +1,33 @@
+#!/bin/sh
+
+#ebs.formulae
+ebsver=1
+
+pkgname=coreutils
+pkgver=9.13
+pkgsrc=https://ftp.gnu.org/gnu/coreutils/coreutils-$pkgver.tar.xz
+pkgchecksum=sha256:10eecd69e248a3c78c8103acbedb28eaa40e8d411f0f2bc779ba1c016daa78f9
+pkgdesc="standard file, shell, and text manipulation utilities of the GNU system"
+pkgmaintainer="juanvel400 <me@juanvel400.com>"
+pkglicense="GPL-3.0-or-later"
+pkghomepage="https://www.gnu.org/software/coreutils/"
+pkgdeps="musl"
+pkgtriggers="man,info"
+pkgprovides="system:coreutils"
+
+build() {
+    FORCE_UNSAFE_CONFIGURE=1 ./configure ${CONFIGUREFLAGS:-} \
+        --prefix=/usr --sysconfdir=/etc --localstatedir=/var \
+        --without-selinux --with-openssl=no --disable-rpath \
+        --enable-no-install-program=kill,uptime,su --disable-libcap \
+        --enable-install-program=hostname
+    make
+}
+
+check() {
+    make check
+}
+
+package() {
+    make install-strip DESTDIR="$pkgdir"
+}
