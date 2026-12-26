@@ -1077,6 +1077,23 @@
     ]
   },
   {
+    "name": "iputils",
+    "basename": "iputils",
+    "version": "20250605",
+    "homepage": "https://github.com/iputils/iputils",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/iputils/iputils-20250605.ebs",
+    "source": "https://github.com/iputils/iputils/releases/download/20250605/iputils-20250605.tar.xz",
+    "summary": "A set of small useful utilities for Linux networking.",
+    "license": "GPL-2.0-or-later AND BSD-3-Clause",
+    "license_ids": [
+      "GPL-2.0-or-later",
+      "BSD-3-Clause"
+    ],
+    "maintainers": [
+      "me@juanvel400.com"
+    ]
+  },
+  {
     "name": "jq",
     "basename": "jq",
     "version": "1.8.2",
@@ -3267,10 +3284,10 @@
   {
     "name": "xpt.bootstrapper",
     "basename": "xpt",
-    "version": "0.14.1",
+    "version": "0.15.0",
     "homepage": "https://sr.ht/~juanvel400/xpt",
-    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt.bootstrapper/xpt.bootstrapper-0.14.1.ebs",
-    "source": "https://dl.juanvel400.com/xpt/xpt-0.14.1.tar.xz",
+    "recipe": "https://github.com/hxs-os/hxs-packagetracker/blob/main/xpt.bootstrapper/xpt.bootstrapper-0.15.0.ebs",
+    "source": "https://dl.juanvel400.com/xpt/xpt-0.15.0.tar.xz",
     "summary": "a static build of xpt used for bootstrapping",
     "license": "BSD-3-Clause",
     "license_ids": [
